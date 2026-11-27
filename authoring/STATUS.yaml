@@ -1,0 +1,49 @@
+# Progress of the book.
+# Topic states: planned -> researched -> drafted -> reviewed -> fixed -> validated
+# Section states: not_started -> in_progress -> awaiting_approval -> approved
+# A section moves to awaiting_approval when all its topics are validated.
+# Only Jimmy or Michael move a section to approved. The next section starts after that.
+
+sections:
+  statistics:
+    state: in_progress
+    topics:
+      descriptive_statistics: planned
+      inferential_statistics: planned
+      hypothesis_testing: planned
+      anova: planned
+      correlation_and_regression: planned
+  probability:
+    state: not_started
+    topics:
+      basic_probability_rules: planned
+      conditional_probability: planned
+      random_variables: planned
+      probability_distributions: planned
+      limit_theorems: planned
+  time_series: {state: not_started}
+  bayesian: {state: not_started}
+  stochastic_proc: {state: not_started}
+  non_param_stats: {state: not_started}
+  num_methods: {state: not_started}
+  num_linear_algebra: {state: not_started}
+  optimization: {state: not_started}
+  odes: {state: not_started}
+  pdes: {state: not_started}
+  classification_ml: {state: not_started}
+  regression_ml: {state: not_started}
+  deep_learning: {state: not_started}
+  reinforcement_learn: {state: not_started}
+  clustering: {state: not_started}
+  dim_reduction: {state: not_started}
+  information_theory: {state: not_started}
+  graph_theory: {state: not_started}
+  game_theory: {state: not_started}
+  fourier: {state: not_started}
+  nlp: {state: not_started}
+  generative: {state: not_started}
+  operations_research: {state: not_started}
+  scientific_computing: {state: not_started}
+  app_biology: {state: not_started}
+  app_finance: {state: not_started}
+  app_physics: {state: not_started}
