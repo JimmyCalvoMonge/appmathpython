@@ -122,7 +122,8 @@ Real data and real stories are a core part of the book, not a garnish.
 
 - Each notebook has at least one real scenario with real data: a lab measurement, a historical experiment, a public dataset. Tell the story: who measured what, why it mattered, what they concluded.
 - Pose the questions an engineer would ask of that data: Can we predict? How wrong will we be? Is this difference real or noise? What happens if the assumption fails?
-- Prefer historical and scientific datasets with a story (Michelson's speed of light, Cavendish's density of the Earth, Galton's heights, NIST certified datasets) over anonymous toy data. Synthetic data is fine to isolate an idea, as Gradient Descent does with $x^3-3x^2+2x-1$, but the notebook should not end on toy data alone.
+- The main thread of a notebook is a **recent, relatable** scenario the reader could meet at work or in daily life: a public health survey, a lab acceptance test, a sensor calibration, an industrial process. Historical experiments (Gosset, Fisher, Michelson) are welcome as short history boxes that explain where an idea came from, not as the main example.
+- Prefer real datasets with a story (CDC/NHANES surveys, NIST certified and engineering datasets, government open data) over anonymous toy data. Synthetic data is fine to isolate an idea, as Gradient Descent does with $x^3-3x^2+2x-1$, but the notebook should not end on toy data alone.
 
 ## Callout boxes
 
@@ -140,7 +141,7 @@ At the end of each notebook, under `## Exercises`. A mix of conceptual questions
 
 These make text sound machine-written. Reviewers flag every occurrence.
 
-- Words and phrases: "delve", "dive into", "let's dive in", "it's important to note", "it's worth noting", "In conclusion", "In summary", "landscape", "realm", "tapestry", "crucial role", "plays a vital role", "seamless", "leverage" (as a verb for ideas), "robust" (unless it is the statistical term), "navigate the complexities", "unlock", "empower", "a testament to", "whether you're a … or a …".
+- Words and phrases: "delve", "dive into", "let's dive in", "it's important to note", "it's worth noting", "In conclusion", "In summary", "landscape", "realm", "tapestry", "crucial role", "plays a vital role", "seamless", "leverage" (as a verb for ideas; the regression term is fine), "robust" (unless it is the statistical term), "navigate the complexities", "unlock", "empower", "a testament to", "whether you're a … or a …".
 - Structures:
   - Three adjectives or three clauses in a row just for rhythm ("clear, concise, and powerful").
   - A paragraph that restates the previous paragraph.
@@ -149,5 +150,6 @@ These make text sound machine-written. Reviewers flag every occurrence.
   - Chains of em dashes.
   - Hedging every claim ("can potentially help to").
   - Rhetorical "Not only X, but also Y" constructions.
+  - Aphoristic closers: paragraphs or plot titles that end on a balanced "X, not Y" contrast or a quotable one-liner ("stable, not correct", "a question, not a verdict", "the price of precision"). One or two in a notebook can land; a habit of them reads as a formula.
   - Opening a section with a definition the reader has no reason yet to care about.
 - Generic examples with no story ("Consider a dataset of values").

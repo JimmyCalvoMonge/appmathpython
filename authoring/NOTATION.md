@@ -35,6 +35,12 @@ Shared across the whole book so that a reader moving between sections never has 
 | i.i.d. sample | $X_1, \dots, X_n$ |
 | Hypotheses | $H_0$, $H_1$; significance level $\alpha$; p-value $p$ |
 
+| Sums of squares and cross-products | $S_{xx} = \sum (x_i-\bar{x})^2$, $S_{xy} = \sum (x_i-\bar{x})(y_i-\bar{y})$ |
+| Model errors, residuals | $\varepsilon_i$ (unobserved), $e_i = y_i - \hat{y}_i$ |
+| Regression sums of squares | $\mathrm{SST} = \mathrm{SSR} + \mathrm{SSE}$ (total, regression, error) |
+| Hat value (leverage) | $h_{ii}$ |
+| Rank, Spearman correlation | $R(x_i)$, $r_s$ |
+
 When the data matrix $X$ and a random variable $X$ could be confused in the same notebook, say which is meant in the text.
 
 ## Differential equations and numerics

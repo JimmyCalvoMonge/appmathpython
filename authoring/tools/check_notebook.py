@@ -23,6 +23,9 @@ from pathlib import Path
 
 import nbformat
 import requests
+import urllib3
+
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 from nbclient import NotebookClient
 
 REPO = Path(__file__).resolve().parents[2]
@@ -38,7 +41,7 @@ REQUIRED_HEADINGS = [
 BANNED = [
     r"\bdelve", r"\bdive into\b", r"let'?s dive in", r"it'?s important to note", r"it is important to note",
     r"it'?s worth noting", r"it is worth noting", r"\bin conclusion\b", r"\bin summary\b", r"\blandscape\b",
-    r"\brealm\b", r"\btapestry\b", r"crucial role", r"vital role", r"\bseamless", r"\bleverag(e|es|ing)\b",
+    r"\brealm\b", r"\btapestry\b", r"crucial role", r"vital role", r"\bseamless", r"\bleverag(e|es|ing) (the|our|your|this|these|its|ai|it)\b",
     r"navigate the complexit", r"\bunlock", r"\bempower", r"a testament to", r"whether you'?re a",
     r"not only .{1,60} but also",
 ]
@@ -106,6 +109,14 @@ def check_links(nb):
                 unverified.append(f"{url} ({r.status_code})")
             elif r.status_code >= 400:
                 failures.append(f"{url} ({r.status_code})")
+        except requests.exceptions.SSLError:
+            # Some servers send an incomplete certificate chain; browsers cope, requests does not.
+            try:
+                r = requests.get(url, headers=headers, timeout=20, allow_redirects=True, stream=True, verify=False)
+                bucket = failures if r.status_code >= 400 and r.status_code not in (401, 403, 429) else unverified
+                bucket.append(f"{url} (certificate not verifiable by requests; status {r.status_code})")
+            except requests.RequestException as exc:
+                failures.append(f"{url} ({type(exc).__name__})")
         except requests.RequestException as exc:
             failures.append(f"{url} ({type(exc).__name__})")
     return failures, unverified, len(urls)

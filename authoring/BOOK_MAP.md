@@ -20,7 +20,7 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 ### 1.2 Inferential Statistics (`inferential_statistics.ipynb`)
 - **Prerequisites:** 1.1; random variables, normal distribution, Central Limit Theorem (recalled in a bubble, owned by 2.5).
 - **Owns:** population vs sample, sampling distributions, standard error, point estimation (bias, variance, consistency), confidence intervals (z and t), the t-distribution, bootstrap intervals only as a pointer to Non-Parametric Statistics.
-- **Story and data:** Cavendish's 1798 measurements of the density of the Earth (29 values). Does his 95% interval contain the modern value? William Gosset at the Guinness brewery and why small samples needed a new distribution (the t-distribution).
+- **Story and data:** main thread on NHANES (CDC National Health and Nutrition Examination Survey, recent cycle, public domain): how does the CDC know the average height or blood pressure of US adults, and how sure are they? Our own t-interval against the CDC's published estimate. NHANES adult heights also serve as the known population for replaying Gosset's 1908 experiment (shuffle into samples of 4). A second, shorter application from an engineering lab: certifying a batch from a handful of strength test specimens (NIST public-domain data). Gosset at Guinness appears as a short history box (why small samples needed the t-distribution); Cavendish at most as a brief historical aside.
 - **Simulation:** repeated sampling to show that "95%" is a property of the procedure, not of one interval.
 
 ### 1.3 Hypothesis Testing (`hypothesis_testing.ipynb`)
