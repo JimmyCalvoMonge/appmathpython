@@ -5,7 +5,6 @@ Technical rules for every topic notebook. `STYLE_GUIDE.md` covers the voice; thi
 ## Files and names
 
 - One notebook per topic: `src/<section>/<topic_slug>.ipynb`, with a lowercase slug (`hypothesis_testing.ipynb`).
-- Each section has a landing page `src/<section>/index.md`: a few paragraphs on what the section covers, why it matters, and how its topics connect, followed by the table of contents directive (see the end of this file).
 - Data files live in `src/<section>/data/`. Images live in `_static/<section>/`.
 - Notebooks use the `appmath` kernel (the `.venv` described in `PLAN.md`).
 
@@ -105,29 +104,16 @@ A callout can have a more specific title after the emoji, for example `🌍 Real
 - Every external link must be live when the notebook is validated.
 - Prefer stable sources: university course notes, official documentation, Wikipedia, well-known authors and channels.
 
-## Section landing page
-
-```
-# <Section title>
-
-<a few paragraphs>
-
-```{tableofcontents}
-```
-```
-
 ## Table of contents
 
-When a section is done, its entry in `_toc.yml` points to `index.md` and lists the topic notebooks in reading order:
+When a section is done, its entry in `_toc.yml` lists the topic notebooks in reading order, each as a chapter of the section's part (as in Optimization):
 
 ```yaml
   - caption: General Statistics
     numbered: true
     chapters:
-      - file: src/statistics/index
-        sections:
-          - file: src/statistics/descriptive_statistics
-          - file: src/statistics/inferential_statistics
+      - file: src/statistics/descriptive_statistics
+      - file: src/statistics/inferential_statistics
 ```
 
 The placeholder `sample_notebook.ipynb` of that section is deleted at the same time.

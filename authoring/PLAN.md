@@ -19,13 +19,12 @@ The Optimization section already shows the layout: one notebook per topic.
 
 ```
 src/statistics/
-  index.md                      # short section intro: what it covers, how the topics connect
   descriptive_statistics.ipynb
   hypothesis_testing.ipynb
   ...
 ```
 
-`_toc.yml` lists each section's `index.md` as the section landing page, with its topic notebooks under it.
+`_toc.yml` lists each section's topic notebooks as chapters of the section's part, in reading order, as Optimization does.
 
 There is no length target for a notebook. A topic is done when a reader who goes through it end to end is left with few questions. Some topics need much more than others.
 

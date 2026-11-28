@@ -18,7 +18,7 @@ The main session orchestrates; each step runs in its own agent from `.claude/age
 4. the same `topic-writer`, resumed with SendMessage, applies the fixes
 5. `topic-validator` → `authoring/reviews/<section>/<topic>.validation.md`
 
-Topics of one section run in parallel; they touch different files. The orchestrator alone edits `_toc.yml`, `STATUS.yaml` and the section's `index.md`, and commits each validated topic. When every topic of a section is validated, the section is `awaiting_approval`: stop and ask Jimmy. Do not start the next section until he approves. His corrections go into the foundation files.
+Topics of one section run in parallel; they touch different files. The orchestrator alone edits `_toc.yml` and `STATUS.yaml`, and commits each validated topic. When every topic of a section is validated, the section is `awaiting_approval`: stop and ask Jimmy. Do not start the next section until he approves. His corrections go into the foundation files.
 
 ## Environment
 
