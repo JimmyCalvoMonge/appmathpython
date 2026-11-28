@@ -1,0 +1,13 @@
+year,day_type,delivery_method,births
+2023,weekend,vaginal,580650
+2023,weekend,cesarean,185619
+2023,weekend,unknown,704
+2023,weekday,vaginal,1850850
+2023,weekday,cesarean,976277
+2023,weekday,unknown,1917
+2024,weekend,vaginal,584939
+2024,weekend,cesarean,186826
+2024,weekend,unknown,1227
+2024,weekday,vaginal,1865580
+2024,weekday,cesarean,986565
+2024,weekday,unknown,3797

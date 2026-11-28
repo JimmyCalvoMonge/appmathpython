@@ -1,0 +1,5 @@
+population,arm,evaluable_n,at_risk_n,surveillance_time_1000_person_years,covid19_cases
+no_prior_infection,BNT162b2,18198,17411,2.214,8
+no_prior_infection,placebo,18325,17511,2.222,162
+with_or_without_prior_infection,BNT162b2,19965,18559,2.332,9
+with_or_without_prior_infection,placebo,20172,18708,2.345,169

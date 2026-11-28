@@ -10,7 +10,7 @@ sections:
     topics:
       descriptive_statistics: validated
       inferential_statistics: validated
-      hypothesis_testing: planned  # rework research (brief v2) running
+      hypothesis_testing: validated
       anova: validated
       correlation_and_regression: validated
   probability:
