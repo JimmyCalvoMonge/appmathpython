@@ -51,3 +51,10 @@ coverage.xml
 docs/_build/
 target/
 .ipynb_checkpoints
+# Authoring environment
+.venv/
+_build/
+
+# Pipeline working files (kept locally, not versioned)
+authoring/briefs/
+authoring/reviews/

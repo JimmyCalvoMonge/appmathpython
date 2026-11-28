@@ -1,0 +1,160 @@
+# Book map
+
+The outline of the book: sections in reading order, the topics (one notebook each) of every section, what each topic owns, and how topics refer to each other. A concept is taught in exactly one topic and cross-referenced everywhere else. Each real-world story and dataset belongs to one topic.
+
+The first sections are detailed (scope, prerequisites, candidate stories and data). Later sections list their topics and ownership rules. Each gets the same level of detail before its writing starts, and that detail is approved together with the section.
+
+Candidate stories and datasets are leads for the researcher. They are verified (facts, numbers, license) before use, and replaced if they do not hold up.
+
+---
+
+## 1. General Statistics (`src/statistics/`)
+
+Readers arrive here first. Each topic recalls the probability it uses in a learning bubble and points to General Probability for the full treatment.
+
+### 1.1 Descriptive Statistics (`descriptive_statistics.ipynb`)
+- **Owns:** mean, median, mode, variance and standard deviation (with $n-1$, and why), quantiles and IQR, outliers, histograms and bin width, box plots, robust vs non-robust summaries.
+- **Story and data:** a $250 PurpleAir PM2.5 sensor next to an EPA reference monitor (Winston-Salem, NC; Barkjohn et al. 2021, public domain): every summary agrees the sensor reads high, and robust summaries cannot fix a shared bias. Real outliers from wildfire smoke (Camp Fire, Fairbanks), EPA's channel A/B outlier rule, the regulator's 98th-percentile rule. Old Faithful as the bimodal example; Michelson as a history box.
+- **Questions for the reader:** Which summary would you report? What does one bad run do to the mean and to the median?
+
+### 1.2 Inferential Statistics (`inferential_statistics.ipynb`)
+- **Prerequisites:** 1.1; random variables, normal distribution, Central Limit Theorem (recalled in a bubble, owned by 2.5).
+- **Owns:** population vs sample, sampling distributions, standard error, point estimation (bias, variance, consistency), confidence intervals (z and t), the t-distribution, bootstrap intervals only as a pointer to Non-Parametric Statistics.
+- **Story and data:** main thread on NHANES (CDC National Health and Nutrition Examination Survey, recent cycle, public domain): how does the CDC know the average height or blood pressure of US adults, and how sure are they? Our own t-interval against the CDC's published estimate. NHANES adult heights also serve as the known population for replaying Gosset's 1908 experiment (shuffle into samples of 4). A second, shorter application from an engineering lab: certifying a batch from a handful of strength test specimens (NIST public-domain data). Gosset at Guinness appears as a short history box (why small samples needed the t-distribution); Cavendish at most as a brief historical aside.
+- **Simulation:** repeated sampling to show that "95%" is a property of the procedure, not of one interval.
+
+### 1.3 Hypothesis Testing (`hypothesis_testing.ipynb`)
+- **Prerequisites:** 1.2.
+- **Owns:** null and alternative hypotheses, test statistics, p-values, significance level, type I and II errors, power and sample size, one- and two-sample and paired t-tests, chi-square tests of independence and goodness of fit, multiple testing.
+- **Story and data:** the 2020 Pfizer–BioNTech vaccine trial (2×2 test, exact efficacy interval, the protocol's power and sample size, interim looks as multiple testing). US births and the calendar: day-of-week goodness of fit, weekend × delivery method independence, effect size at huge n, Friday the 13th as a paired design. History boxes: the lady tasting tea, Student's sleep data, Mendel, Salk, the dead salmon.
+- **Sensitivity analysis:** power as a function of sample size and effect size.
+
+### 1.4 Analysis of Variance (`anova.ipynb`)
+- **Prerequisites:** 1.3.
+- **Owns:** one-way ANOVA, the F-distribution, decomposition of the sum of squares, assumptions and residual checks, post-hoc comparisons (Tukey), a short look at two-way ANOVA and interaction.
+- **Story and data:** NIST/SEMATECH industrial case studies (public domain): which of three screw machines to replace (one-way ANOVA, Tukey, unequal variances); a furnace oxide-thickness study for pseudo-replication; ceramic grinding for two-way ANOVA with interaction. Fisher and Rothamsted as a history box.
+- **Link:** show that one-way ANOVA is a linear regression on indicator variables (forward reference to 1.5).
+
+### 1.5 Correlation and Regression (`correlation_and_regression.ipynb`)
+- **Prerequisites:** 1.3.
+- **Owns:** covariance and the Pearson correlation coefficient, Spearman correlation, correlation vs causation, simple linear regression by least squares (derived), inference on the slope and intercept, $R^2$, residual analysis, confidence vs prediction intervals, calibration curves.
+- **Story and data:** a lab calibration: the NIST StRD `Norris` dataset (ozone monitor calibration, with certified regression values to compare our results against). Galton's 1886 heights and the origin of the word "regression" (regression to the mean). Anscombe's quartet: four datasets with the same correlation and the same line.
+- **Questions for the reader:** If the instrument reads 300, what is the true value, and how sure are we? Where would an extrapolation fail?
+- **Boundary:** multiple regression as a prediction tool, train/test evaluation, and regularization belong to Regression Models in Machine Learning. Gradient descent for regression belongs to Optimization.
+
+---
+
+## 2. General Probability (`src/probability/`)
+
+### 2.1 Basic Probability Rules (`basic_probability_rules.ipynb`)
+- **Owns:** sample spaces and events, axioms, complement and inclusion–exclusion, counting (permutations, combinations), equally likely outcomes, simulation as a way to check a calculation.
+- **Story:** the Chevalier de Méré's dice problem and the 1654 Pascal–Fermat letters. The birthday problem, checked by simulation.
+
+### 2.2 Conditional Probability (`conditional_probability.ipynb`)
+- **Owns:** conditional probability, multiplication rule, independence, law of total probability, Bayes' formula as a rule for updating (the inference framework is owned by Bayesian Analysis).
+- **Story:** medical screening tests and the base-rate fallacy, with real sensitivity and specificity figures. The Sally Clark case and the false independence assumption behind the "1 in 73 million" figure. Monty Hall, checked by simulation.
+
+### 2.3 Random Variables (`random_variables.ipynb`)
+- **Owns:** discrete and continuous random variables, PMF, PDF, CDF, expectation, variance, functions of random variables, joint distributions, covariance, independence of random variables.
+- **Story:** the St. Petersburg paradox (a game with infinite expected value that nobody would pay much to play), and expected value in insurance pricing.
+
+### 2.4 Probability Distributions (`probability_distributions.ipynb`)
+- **Owns:** Bernoulli, binomial, geometric, Poisson, uniform, exponential, normal, and a pointer to gamma and beta (owned by Bayesian Analysis); how each one arises from a mechanism; fitting a distribution to data and checking the fit.
+- **Story and data:** Bortkiewicz's 1898 data on Prussian soldiers killed by horse kicks (Poisson). Radioactive decay counts or time between failures (exponential). Quality control and defective parts (binomial).
+
+### 2.5 Law of Large Numbers and the Central Limit Theorem (`limit_theorems.ipynb`)
+- **Owns:** weak law of large numbers, Monte Carlo estimation and its error, the Central Limit Theorem, when the CLT fails (heavy tails, Cauchy).
+- **Story:** John Kerrich's 10,000 coin tosses while interned during World War II. Buffon's needle as an estimate of $\pi$. Why casinos and insurers can count on the law of large numbers. The Galton board.
+
+---
+
+## 3. Time Series Analysis (`src/time_series/`)
+Topics: Stationarity and Trends · Autoregressive Models · Moving Average Models (and ARMA/ARIMA) · Seasonal Decomposition · Forecasting Techniques.
+- Owns ARMA/ARIMA and forecasting. Volatility models (GARCH) belong to Applications to Finance.
+
+## 4. Bayesian Analysis (`src/bayesian/`)
+Topics: Bayes' Theorem as Inference · Priors and Posteriors · Conjugate Priors · Markov Chain Monte Carlo · Bayesian Model Selection.
+- Bayes' formula itself is owned by 2.2; this section owns inference on parameters. Owns gamma and beta distributions. MCMC uses Markov chains from Stochastic Processes.
+
+## 5. Stochastic Processes (`src/stochastic_proc/`)
+Topics: Markov Chains · Poisson Processes · Brownian Motion · Stochastic Differential Equations · Applications of Stochastic Models.
+- Owns Markov chains (used by Bayesian MCMC and Reinforcement Learning) and geometric Brownian motion (used by option pricing in Finance).
+
+## 6. Non-Parametric Statistics (`src/non_param_stats/`)
+Topics: Rank-Based Tests · Kernel Density Estimation · Non-Parametric Regression · Resampling Methods (bootstrap, permutation tests) · Applications in Non-Normal Data.
+- Owns the bootstrap.
+
+## 7. General Numerical Methods (`src/num_methods/`)
+Topics: Root-Finding Techniques · Numerical Integration · Numerical Differentiation · Error Analysis (floating point, conditioning) · Adaptive Algorithms.
+- Owns Newton-Raphson (Gradient Descent cross-references it), finite differences (used for gradient checks in AI tips throughout the book) and floating-point error.
+
+## 8. Numerical Linear Algebra (`src/num_linear_algebra/`)
+Topics: Matrix Decompositions (LU, QR, Cholesky, SVD) · Iterative Solvers · Eigenvalue Problems · Sparse Matrix Techniques · Stability in Computations.
+- Owns the SVD as an algorithm. Dimensionality Reduction owns its use for low-rank approximation.
+
+## 9. Optimization (`src/optimization/`)
+Topics: Linear Programming (complete the existing skeleton) · Nonlinear Programming · Convex Optimization · Integer Programming · Gradient Descent (complete the existing notebook: fix typos and write "Other variations, more algorithms").
+- Gradient Descent owns SGD, mini-batch, momentum, and adaptive methods (AdaGrad, RMSProp, Adam). Deep Learning's optimization topic covers training practice and cross-references these.
+- Owns integer programming. Operations Research owns modeling real problems and cross-references these methods.
+
+## 10. Ordinary Differential Equations (`src/odes/`)
+Topics: Initial Value Problems · Boundary Value Problems · Numerical Methods for ODEs · Stability Analysis · Systems of ODEs.
+
+## 11. Partial Differential Equations (`src/pdes/`)
+Topics: Classification of PDEs · Analytical Solutions · Finite Difference Methods · Finite Element Methods · Applications of PDEs.
+- Owns FEM. Applications to Physics uses it for structural analysis.
+
+## 12. Classification Models in Machine Learning (`src/classification_ml/`)
+Topics: Logistic Regression · Decision Trees · Support Vector Machines · Neural Networks for Classification · Ensemble Methods · Performance Metrics.
+- Owns logistic regression as a model (Gradient Descent uses it as an optimization example).
+
+## 13. Regression Models in Machine Learning (`src/regression_ml/`)
+Topics: Multiple Linear Regression · Polynomial Regression and Basis Functions · Ridge and Lasso Regression · Nonlinear Regression and Curve Fitting · Model Evaluation Techniques.
+- Simple linear regression and its inference are owned by 1.5.
+
+## 14. Deep Learning (`src/deep_learning/`)
+Topics: Neural Network Architectures (and backpropagation) · Convolutional Neural Networks · Recurrent Neural Networks · Optimization in Deep Learning · Regularization and Generalization.
+- GANs are owned by Generative AI. Transformers are owned by NLP.
+
+## 15. Reinforcement Learning (`src/reinforcement_learn/`)
+Topics: Markov Decision Processes · Q-Learning · Policy Gradient Methods · Deep Reinforcement Learning · Applications in Game AI.
+
+## 16. Clustering Theory (`src/clustering/`)
+Topics: K-Means Clustering · Hierarchical Clustering · Density-Based Clustering · Model-Based Clustering (Gaussian mixtures, EM) · Cluster Validation.
+
+## 17. Dimensionality Reduction Techniques (`src/dim_reduction/`)
+Topics: Principal Component Analysis · Low-Rank Approximation with the SVD · t-SNE and UMAP · Feature Selection Methods · Applications in High-Dimensional Data.
+
+## 18. Information Theory (`src/information_theory/`)
+Topics: Entropy and Mutual Information · Shannon's Theorems · Data Compression · Information Channels · Applications in Machine Learning (cross-entropy, KL divergence).
+
+## 19. Graph Theory and Network Analysis (`src/graph_theory/`)
+Topics: Graph Representations · Graph Algorithms · Centrality Measures · Community Detection · Applications in Network Science.
+
+## 20. Game Theory (`src/game_theory/`)
+Topics: Nash Equilibria · Zero-Sum Games · Cooperative Games · Evolutionary Game Theory · Applications in Economics.
+
+## 21. Fourier Analysis (`src/fourier/`)
+Topics: Fourier Series · Fourier Transform · Discrete Fourier Transform · Fast Fourier Transform · Applications in Signal Processing.
+
+## 22. Natural Language Processing (`src/nlp/`)
+Topics: Text Preprocessing · Word Embeddings · Sequence Models · Transformer Architectures · Applications in NLP.
+- Owns attention and transformers.
+
+## 23. Generative Artificial Intelligence (`src/generative/`)
+Topics: Variational Autoencoders · Generative Adversarial Networks · Diffusion Models · Text-to-Image Models · Ethical Considerations.
+
+## 24. Operations Research (`src/operations_research/`)
+Topics: Optimization Models (formulating real problems) · Queuing Theory · Simulation Methods · Supply Chain Optimization · Decision Analysis.
+
+## 25. Scientific Computing (`src/scientific_computing/`)
+Topics: Numerical Simulations · High-Performance Computing · Parallel Algorithms · Visualization Techniques · Applications in Science.
+
+## 26. Applications to Biology and Epidemiology (`src/app_biology/`)
+Topics: Population Dynamics · Disease Modeling · Bioinformatics Algorithms · Statistical Genetics · Computational Neuroscience.
+
+## 27. Applications to Finance (`src/app_finance/`)
+Topics: Portfolio Optimization · Risk Management · Option Pricing Models · Algorithmic Trading · Financial Time Series Analysis (volatility, GARCH).
+
+## 28. Applications to Material Science and Physics (`src/app_physics/`)
+Topics: Molecular Dynamics Simulations · Computational Quantum Mechanics · Finite Element Analysis of Structures · Phase Field Modeling · Applications in Condensed Matter Physics.

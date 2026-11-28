@@ -1,0 +1,5 @@
+group,children_n,polio_cases,paralytic_cases,nonparalytic_cases
+vaccinated,200745,57,33,24
+placebo,201229,142,115,27
+not_inoculated,338778,157,121,36
+incomplete_vaccinations,8484,2,1,1

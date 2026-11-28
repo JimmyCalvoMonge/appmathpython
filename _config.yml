@@ -31,3 +31,12 @@ html:
   use_issues_button: true
   use_repository_button: true
 
+
+# Internal authoring material is not part of the book
+exclude_patterns:
+  - authoring/*
+  - .venv/*
+  - _build/*
+  - .claude/*
+  - CLAUDE.md
+  - "**/DATA_SOURCES.md"

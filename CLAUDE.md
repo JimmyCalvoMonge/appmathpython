@@ -1,0 +1,25 @@
+# Applied Math with Python
+
+A Jupyter Book on applied mathematics with Python, by Jimmy Calvo-Monge and Michael Abarca. Content work happens on the `enhanced_contents` branch.
+
+Everything about writing the book lives in `authoring/`:
+- `PLAN.md`: the process. Read it before doing any content work.
+- `STYLE_GUIDE.md`, `CONVENTIONS.md`, `NOTATION.md`: rules every notebook follows. The voice reference is `src/optimization/gradient_descent.ipynb`.
+- `BOOK_MAP.md`: sections, topics, and what each topic owns.
+- `STATUS.yaml`: where every section and topic stands.
+
+## Running the pipeline
+
+The main session orchestrates; each step runs in its own agent from `.claude/agents/`:
+
+1. `topic-researcher` → `authoring/briefs/<section>/<topic>.md`
+2. `topic-writer` → `src/<section>/<topic>.ipynb`, executed and passing `authoring/tools/check_notebook.py`
+3. `math-code-reviewer` and `voice-pedagogy-reviewer`, in parallel → `authoring/reviews/<section>/<topic>.*.md`
+4. the same `topic-writer`, resumed with SendMessage, applies the fixes
+5. `topic-validator` → `authoring/reviews/<section>/<topic>.validation.md`
+
+Topics of one section run in parallel; they touch different files. The orchestrator alone edits `_toc.yml`, `STATUS.yaml` and the section's `index.md`, and commits each validated topic. When every topic of a section is validated, the section is `awaiting_approval`: stop and ask Jimmy. Do not start the next section until he approves. His corrections go into the foundation files.
+
+## Environment
+
+`.venv` (Python 3.13, `requirements-authoring.txt`), registered as the Jupyter kernel `appmath`. The book is built with `execute_notebooks: 'off'`, so notebooks are committed with their outputs.

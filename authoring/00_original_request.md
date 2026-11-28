@@ -1,0 +1,23 @@
+# Original request (Jimmy Calvo-Monge)
+
+Lets create a new branch called enhanced_contents based off main. As you can see, the idea of this repo is to create a github notebook pages book on applied mathematics with python.
+
+Michael and I are applied mathematicians who love the idea of using python as a tool to solve applied math problems and we wanted to write this book to work as a comprehensive material on the general fields of applied mathematics but also to be able to give the reader and student means to apply it with code (python) and numerous examples and real world applications. We believe that this is useful material and that you don't find such contents (at least not in a comprehensive way) in many places or products.
+
+You can infer that this is a heavy task, and currently the program has a series of chapters, all with a very simple placeholder content. The only section that was actually fully written by a human being (me) is the Gradient Descent section.
+
+Is at this point where I'll ask for your help. I want you to device a process to begin writing all of these sections and so that we can create a polished product. So I have some ideas and requests for you:
+
+1. Lets set up a multi-agent orchestration pattern. We have a list of chapters to go through. Each chapter involves: 1.a A draft (written with the specifications in points #2 and #3 and which includes theory exposition, examples, code snippets, results snippets, resources from the web, homework, learning bubbles ...), 1.b A review on that draft (new agent). 3. Any fixes that need to be made and a final validation.
+
+2. When writing each chapter, I dont want it to feel like it was written by AI. That's why we have the Gradient Descent chapter, written by myself fully pre-AI era. Use that as a reference on tone, mode of explaining, articulation and general style. I'm a mathematician but also a professor, and I take very seriously the availability of clear explanations, without being too verbose or convoluted, but also being able to find the oportunity to explain all with detail. My students, when they read my contents end to end, they find themselves with few questions because the contents are clear, concise but also efficiently detailed. I want you to copy that style as well and write as I would have written it.
+
+3. I love to add real world scenarios and explanations. Images, stories. Feel free to look in the web for that. For example, lets say we are talking about linear regression. Engineers love that, and when teaching statistics they usually see examples of lab measurements in a particular experiment, graphs and questions on prediction and errors. This is a resource that I want to add and make real good use of it.
+
+4. Code. We are using python and I love to use the code to write functions to compute, specially in here where we are talking about applied mathematics and code is mostly used for computing and obtaining numerical results. Code as well should be simple, efficient, but not "dumb", it should be made for what it is needed within the topic's exposition and clearly explained (but not with overly verbose comments).
+
+5. AI. Is no secret to anyone that with AI, most people can get a foot into working in a field that requires mathematics and its applications, or even is the same AI which will perform the mathematics applications to real problems and solve them. That is of no use if our target audience doesnt understand properly what the concepts, techniques and objects of applied maths are for. This is the idea behind this book, to make people experts on the subject (or to give them the tools for it). Our audience is mostly science and engineering professionals who want to learn mathematics and its applications to the real world, but are not afraid to see some math concepts, techniques, theorems and other artifacts. Of course they can use AI to learn but also this book can give them context within that usage. I think in the contents we can add occasional AI tip bubbles that can guide the user on how to leverage AI tools to properly use and understand the underlying math concepts we are working with in here. THis is a crucial point of the matter.
+
+6. Finally, make it entertaining. This is a hard subject and is something I want people to enjoy reading. It needs to be clear and detailed, comprehensive but also easy to digest (you will see in the Gradient Descent section that is what I aim for in my writing style).
+
+Ok so based on all of this, lets first device a plan on how to start and orchestrate this. Save this prompt in a file for me please. Give me your ideas and I'll review and then we can decide how to proceed and then let it rip.

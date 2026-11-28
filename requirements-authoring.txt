@@ -1,0 +1,16 @@
+# Environment for writing and executing the book's notebooks.
+# CI only builds the book (execute_notebooks: off), so it uses requirements.txt.
+jupyter-book<2
+ipykernel
+nbformat
+nbclient
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+statsmodels
+sympy
+networkx
+pyyaml
+requests

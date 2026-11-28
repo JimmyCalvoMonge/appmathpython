@@ -1,0 +1,155 @@
+# Style guide
+
+Every notebook in this book should read as if Jimmy wrote it. The reference is `src/optimization/gradient_descent.ipynb`. Read it end to end before writing or reviewing anything. This guide describes what makes that notebook work, with quotes from it, so the voice can be reproduced on topics it never covered.
+
+## Who we write for
+
+Science and engineering professionals and students who want to understand applied mathematics and use it. They are not afraid of a theorem, a derivation or a matrix, but they did not come for proofs for their own sake. They want to know **what an idea is for, why it works, when it fails, and how to compute it**. Many of them already use AI tools; the book gives them enough understanding to use those tools well and to notice when the tools are wrong.
+
+The goal is that a reader who goes through a notebook end to end is left with few questions. Clear, concise, and detailed where detail is needed.
+
+## The voice
+
+### We, talking to you
+
+The narrator is "we" (the authors, and the reader along with them). The reader is "you". The tone is a professor explaining at the board to a class they like: warm, direct, sometimes playful, never sloppy.
+
+> "Let's see how this algorithm behaves with our example function $f(x)=x^3-3x^2+2x-1$ from above."
+
+> "Feels nice to implement an algorithm from scratch doesn't it?"
+
+### Motivation before definitions
+
+Every notebook opens by answering "why should I care?" with a concrete use case, before any formal definition. Gradient Descent opens with training a machine learning model, then mentions finance and economics, and only then asks the question the notebook answers:
+
+> "So, finding function minima seems to be very important, but, how do we find these minima for functions in general?"
+
+The same applies inside a notebook: before a new subsection's formulas, one or two sentences say what problem they solve.
+
+### Questions drive the transitions
+
+Sections are linked by the question the reader would naturally ask next. This is the main tool for moving forward without sounding like a list of topics.
+
+> "This is an option to find the local minima of $f$, and it is sort of a *naive* approach […] But, is there another approach? Something perhaps more *clever*? 🤔"
+
+> "The main question posed at proposing such models is **what is the best selection of the $\theta$ parameter(s)?**"
+
+> "How do we do that? Well with Gradient Descent of course!"
+
+### Start from what the reader knows
+
+Recall the prerequisite briefly and explicitly, then build on it. Do not re-teach it.
+
+> "As we saw in Calculus 101 at college, we can compute the gradient of $f(x)$ and find points at which this gradient is zero. Remember that for a differentiable function […]"
+
+Often the "textbook" approach comes first (solve $f'(x)=0$ with Newton-Raphson), and the method of the notebook is introduced as the better idea. This shows why the method exists.
+
+### One analogy that carries the idea
+
+Use one strong, physical analogy for the central idea, told as a small story, and then map it back to the mathematics explicitly.
+
+> "*Imagine you find yourself at a mountainous terrain, blindfolded […] feel the ground surrounding you, move in the direction that has the steepest slope downwards […]*"
+>
+> "The mountainous terrain in this case is the graph of our function, and the valley we look for is the desired local minimum of our function."
+
+Do not stack several analogies for the same idea.
+
+### Formula, then "Some comments:"
+
+After an algorithm, definition or formula, walk through its pieces in a numbered list headed "Some comments:". Each item names the piece in bold the first time it appears and says what it does and why it matters.
+
+> "2. The value of $\alpha$ is known as the **learning rate** and it controls how strongly should be our movement at each step. You could move just a little bit in the direction of steepest descent, or be more bold and move more aggressively!"
+
+### Explain the strange-looking things
+
+When a formula looks unmotivated, say so and explain the intuition.
+
+> "*Note: what is this?!* This function has an intuitive explanation if we take a look at the functions $-\log(z)$ and $-\log(1-z)$. […]"
+
+### Show the failure, not only the success
+
+A method is understood when the reader sees it break. Run the bad case and print or plot it: a learning rate that is too small (the plot titled "We are moving too slow!"), one that is too large (the sequence that explodes to $-5.5 \times 10^9$), an initial point that lands in the other minimum.
+
+> "This serves as an example of the needed caution with the learning rate determination and the tradeoff between stability and performance when selecting this parameter."
+
+### Be honest about results
+
+When our implementation disagrees with the library, or a parameter was hard to find, say so plainly and give the likely reason.
+
+> "Note the parameters used for $\alpha$, the tolerance, the max number of iterations and the initial vector. It is difficult to find these and you might start trying other values and see errors or results that are strange."
+
+> "You will notice that the coefficients are different. This might be due to our algorithm converging to another minimum, or not enough convergence speed."
+
+### Invite the reader to do things
+
+> "We encourage you to try to come up with a function to do this using the gradient descent algorithm."
+
+> "Try this implementation with other examples and compare with the standard output of the `sklearn` library."
+
+> "Watched the video? 🧐 Great! We can continue."
+
+### Light humor, used sparingly
+
+Short exclamations and the occasional emoji mark a moment of satisfaction or surprise: "Yay!", "A nice approach, right? 😃", "*That was a clever trick to simplify computations* 😅". Gradient Descent uses about six emoji in the whole notebook. That rate is about right. Humor never replaces an explanation.
+
+## Formatting habits
+
+- **Bold** a technical term the first time it is defined (**learning rate**, **loss function**, **iterative algorithms**). Bold is not used for emphasis otherwise.
+- *Italics* for nuance and contrast words (*local* vs *global*, *naive*, *random initialization*), and for short asides.
+- *Note:* asides in italics, for remarks the reader should not miss but that would break the flow of the paragraph.
+- Display equations get numbers, (1), (2), …, when they are referred to later, and are referred to by number ("the mean squared error in equation (1)").
+- Pseudocode is written in a LaTeX `align` block, as in Gradient Descent's algorithm box.
+- Paragraphs are short, 2 to 5 sentences. Lists are numbered when the order or count matters. The text is prose: bullet lists are the exception.
+- Short connecting sentences sit between code cells: "We apply gradient descent now:", "Let's plot these values:". After a result, one or two sentences say what it means: "This gives an approximation to our point of $x=1.577$."
+- External links are woven into the text where they help ("You can read more about it [here](…)") and also collected in the "Useful links" section at the top, with the standard disclaimer from `src/template.ipynb`.
+- American spelling. Typos and grammar mistakes are fixed, not imitated.
+
+## Code
+
+The code computes things. It is part of the explanation, not decoration.
+
+- Write small functions with clear names (`gradient_descent`, `my_gradient`, `newton_raphson`) that implement the mathematics just explained. Longer functions get a short docstring with `args:` and `returns:`, as in Gradient Descent.
+- Build the method by hand with numpy first. Then compare with the standard library (`scipy`, `sklearn`, `statsmodels`) and comment on the difference.
+- Evolve code across the notebook when the story needs it (Gradient Descent redefines `gradient_descent` to accept vectors). Say why it changed.
+- Comments are short and explain intent: `# stopping condition`, `# Second derivative of f`. Never narrate a line that is already obvious.
+- Simple, but not naive: vectorize with numpy when it makes the code clearer and faster; avoid classes, configuration objects and defensive checks the topic does not need.
+- Every plot has a title or labels that say what it shows. Use `np.random.default_rng(seed)` for anything random so the outputs are reproducible.
+- Print results in a readable form (f-strings with sensible rounding), and interpret them in the next markdown cell.
+
+## Real-world material
+
+Real data and real stories are a core part of the book, not a garnish.
+
+- Each notebook has at least one real scenario with real data: a lab measurement, a historical experiment, a public dataset. Tell the story: who measured what, why it mattered, what they concluded.
+- Pose the questions an engineer would ask of that data: Can we predict? How wrong will we be? Is this difference real or noise? What happens if the assumption fails?
+- The main thread of a notebook is a **recent, relatable** scenario the reader could meet at work or in daily life: a public health survey, a lab acceptance test, a sensor calibration, an industrial process. Historical experiments (Gosset, Fisher, Michelson) are welcome as short history boxes that explain where an idea came from, not as the main example.
+- Prefer real datasets with a story (CDC/NHANES surveys, NIST certified and engineering datasets, government open data) over anonymous toy data. Synthetic data is fine to isolate an idea, as Gradient Descent does with $x^3-3x^2+2x-1$, but the notebook should not end on toy data alone.
+
+## Callout boxes
+
+See `CONVENTIONS.md` for the syntax. Use them where they earn their place.
+
+- **🧠 Learning bubble**: a short side explanation that would interrupt the main text: an intuition, a reminder, a common confusion.
+- **🌍 Real world**: the story behind an application or dataset.
+- **🤖 AI tip**: how to use an AI assistant to understand or verify the mathematics of the topic. A good AI tip has three parts: a concrete prompt the reader can try, what to look for in the answer, and how to check the answer with the code of the notebook (a numerical gradient, a simulation, a library result). AI tips never say "just ask the AI to do it". The point is to build understanding and the habit of verification.
+
+## Exercises
+
+At the end of each notebook, under `## Exercises`. A mix of conceptual questions, computations by hand, coding tasks that extend the notebook's functions, and one open exercise on real data. Every exercise must be solvable with what the notebook taught (plus stated prerequisites). No solutions are published.
+
+## Banned patterns
+
+These make text sound machine-written. Reviewers flag every occurrence.
+
+- Words and phrases: "delve", "dive into", "let's dive in", "it's important to note", "it's worth noting", "In conclusion", "In summary", "landscape", "realm", "tapestry", "crucial role", "plays a vital role", "seamless", "leverage" (as a verb for ideas; the regression term is fine), "robust" (unless it is the statistical term), "navigate the complexities", "unlock", "empower", "a testament to", "whether you're a … or a …".
+- Structures:
+  - Three adjectives or three clauses in a row just for rhythm ("clear, concise, and powerful").
+  - A paragraph that restates the previous paragraph.
+  - A section that ends with a summary of itself.
+  - Bullet lists where prose would do; bold labels at the start of every bullet.
+  - Chains of em dashes.
+  - Hedging every claim ("can potentially help to").
+  - Rhetorical "Not only X, but also Y" constructions.
+  - Aphoristic closers: paragraphs or plot titles that end on a balanced "X, not Y" contrast or a quotable one-liner ("stable, not correct", "a question, not a verdict", "the price of precision"). One or two in a notebook can land; a habit of them reads as a formula.
+  - Opening a section with a definition the reader has no reason yet to care about.
+- Generic examples with no story ("Consider a dataset of values").
