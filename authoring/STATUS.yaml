@@ -6,7 +6,7 @@
 
 sections:
   statistics:
-    state: awaiting_approval
+    state: approved
     topics:
       descriptive_statistics: validated
       inferential_statistics: validated
