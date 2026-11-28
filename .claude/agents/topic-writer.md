@@ -24,6 +24,7 @@ Writing:
 Executing and checking:
 - Run `.venv/bin/python authoring/tools/check_notebook.py src/<section>/<topic>.ipynb`. It executes the notebook (saving outputs), and checks skeleton, banned phrases, links and the build. Fix everything it reports and run it again until it passes.
 - Read your own outputs: every number you quote in the text must match the output cell above or below it.
+- Before reporting, read the last sentence of every markdown paragraph in order. If it is a balanced "X, not Y" contrast or a quotable moral, rewrite it to end on content (a number, a consequence, the next question). Keep at most two such lines in the notebook. Reviewers have flagged this habit in every draft so far.
 
 When you are given review findings (step 5): fix every `blocking` and `should` finding. For any finding you reject, write one line explaining why. Re-run the checker. Then report what you changed.
 

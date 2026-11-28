@@ -14,7 +14,7 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 
 ### 1.1 Descriptive Statistics (`descriptive_statistics.ipynb`)
 - **Owns:** mean, median, mode, variance and standard deviation (with $n-1$, and why), quantiles and IQR, outliers, histograms and bin width, box plots, robust vs non-robust summaries.
-- **Story and data:** Michelson's 1879 speed of light measurements (5 experiments of 20 runs; the `morley` dataset). Do the five experiments agree? How far is their center from the modern value? Old Faithful eruption durations to show a bimodal distribution, where the mean describes almost no eruption.
+- **Story and data:** a $250 PurpleAir PM2.5 sensor next to an EPA reference monitor (Winston-Salem, NC; Barkjohn et al. 2021, public domain): every summary agrees the sensor reads high, and robust summaries cannot fix a shared bias. Real outliers from wildfire smoke (Camp Fire, Fairbanks), EPA's channel A/B outlier rule, the regulator's 98th-percentile rule. Old Faithful as the bimodal example; Michelson as a history box.
 - **Questions for the reader:** Which summary would you report? What does one bad run do to the mean and to the median?
 
 ### 1.2 Inferential Statistics (`inferential_statistics.ipynb`)
@@ -26,13 +26,13 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 ### 1.3 Hypothesis Testing (`hypothesis_testing.ipynb`)
 - **Prerequisites:** 1.2.
 - **Owns:** null and alternative hypotheses, test statistics, p-values, significance level, type I and II errors, power and sample size, one- and two-sample and paired t-tests, chi-square tests of independence and goodness of fit, multiple testing.
-- **Story and data:** Fisher's lady tasting tea (an exact test from first principles). The Cushny–Peebles sleep data, the same example Gosset used in his 1908 paper (paired t-test). The 2016 American Statistical Association statement on p-values, and what p-values do not mean.
+- **Story and data:** the 2020 Pfizer–BioNTech vaccine trial (2×2 test, exact efficacy interval, the protocol's power and sample size, interim looks as multiple testing). US births and the calendar: day-of-week goodness of fit, weekend × delivery method independence, effect size at huge n, Friday the 13th as a paired design. History boxes: the lady tasting tea, Student's sleep data, Mendel, Salk, the dead salmon.
 - **Sensitivity analysis:** power as a function of sample size and effect size.
 
 ### 1.4 Analysis of Variance (`anova.ipynb`)
 - **Prerequisites:** 1.3.
 - **Owns:** one-way ANOVA, the F-distribution, decomposition of the sum of squares, assumptions and residual checks, post-hoc comparisons (Tukey), a short look at two-way ANOVA and interaction.
-- **Story and data:** R. A. Fisher at Rothamsted Experimental Station and the design of field experiments. The `PlantGrowth` data (dried plant weight under a control and two treatments), or another real agricultural or engineering experiment found by the researcher.
+- **Story and data:** NIST/SEMATECH industrial case studies (public domain): which of three screw machines to replace (one-way ANOVA, Tukey, unequal variances); a furnace oxide-thickness study for pseudo-replication; ceramic grinding for two-way ANOVA with interaction. Fisher and Rothamsted as a history box.
 - **Link:** show that one-way ANOVA is a linear regression on indicator variables (forward reference to 1.5).
 
 ### 1.5 Correlation and Regression (`correlation_and_regression.ipynb`)
