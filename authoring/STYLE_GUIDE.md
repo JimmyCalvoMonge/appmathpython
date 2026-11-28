@@ -18,13 +18,19 @@ The narrator is "we" (the authors, and the reader along with them). The reader i
 
 > "Feels nice to implement an algorithm from scratch doesn't it?"
 
-### Motivation before definitions
+### Start from the core of the subject
 
-Every notebook opens by answering "why should I care?" with a concrete use case, before any formal definition. Gradient Descent opens with training a machine learning model, then mentions finance and economics, and only then asks the question the notebook answers:
+Every notebook, and every section page, opens with the subject itself: what it is, what problem it solves, and why that problem matters in applied mathematics, stated in general terms. Gradient Descent opens like this:
+
+> "Finding the minima of general functions is an extremely important task in many use cases of applied mathematics."
+
+It then places the subject in a field of application, still in general and mathematical terms (a model $f(X,\theta)$, a loss function, a set of training observations), asks the question the notebook answers, and only then names the method:
 
 > "So, finding function minima seems to be very important, but, how do we find these minima for functions in general?"
 
-The same applies inside a notebook: before a new subsection's formulas, one or two sentences say what problem they solve.
+Concrete examples, datasets and stories come **after** the subject is established, never as the opening. The first paragraph must not be a scene, a news-style hook, a date, an "Imagine…", a question addressed to the reader about their daily life, or a list of examples. Those openings read as generic and machine-written; opening with the subject reads as academic and professional.
+
+The same applies inside a notebook: before a new subsection's formulas, one or two sentences say what problem they solve, in general terms, before any example.
 
 ### Questions drive the transitions
 
@@ -151,5 +157,5 @@ These make text sound machine-written. Reviewers flag every occurrence.
   - Hedging every claim ("can potentially help to").
   - Rhetorical "Not only X, but also Y" constructions.
   - Aphoristic closers: paragraphs or plot titles that end on a balanced "X, not Y" contrast or a quotable one-liner ("stable, not correct", "a question, not a verdict", "the price of precision"). One or two in a notebook can land; a habit of them reads as a formula.
-  - Opening a section with a definition the reader has no reason yet to care about.
+  - Opening a notebook, a section page or a subsection with an example, a scene or a story instead of the subject itself.
 - Generic examples with no story ("Consider a dataset of values").

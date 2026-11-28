@@ -15,7 +15,7 @@ Read first, in this order:
 
 Writing:
 - Create `src/<section>/<topic>.ipynb` with nbformat (a small Python script run with `.venv/bin/python`) following the skeleton in CONVENTIONS.md. There is no length target: the topic is complete when a reader who goes through it end to end is left with few questions.
-- Open with the motivation and a concrete use case. Let questions drive the transitions. Interleave theory with code that computes and plots what was just explained. Build methods by hand with numpy, then compare with the library and explain any difference. Show at least one failure mode. Use the real data and story from the brief, and ask the questions an engineer would ask of it.
+- Open with the core of the subject, stated in general terms, as Gradient Descent does (see "Start from the core of the subject" in the style guide). Real examples and the story from the brief come after, never in the first paragraph. Let questions drive the transitions. Interleave theory with code that computes and plots what was just explained. Build methods by hand with numpy, then compare with the library and explain any difference. Show at least one failure mode. Use the real data and story from the brief, and ask the questions an engineer would ask of it.
 - Mathematics is correct and complete at the level of the audience: state hypotheses of theorems, derive what the reader needs to see derived, and say plainly when a proof is skipped and where to find it.
 - Callouts (learning bubble, real world, AI tip) only where they earn their place. Every AI tip has a prompt, what to look for, and how to check the answer with this notebook's code.
 - Exercises at the end, no solutions, each solvable with what the notebook taught.

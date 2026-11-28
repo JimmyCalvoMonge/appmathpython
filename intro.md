@@ -6,7 +6,7 @@ Mathematics is the art of giving the same name to different things.
 -- Henri Poincaré
 ```
 
-Applied mathematics is where ideas meet reality. A formula becomes a prediction, a theorem becomes a guarantee, and an algorithm becomes a decision someone can act on. To get there you need two things: to understand the mathematics well enough to know when it applies, and the computational tools to make it work on real problems. 🐍
+Applied mathematics is the use of mathematical ideas and methods to understand and solve problems that come from science, engineering, industry and society. Doing it well requires two things. The first is to understand the mathematics deeply enough to know what a method does, when it applies and when it breaks. The second is the computational tools to make it work on real data, and today Python is the natural language for that. 🐍
 
 That is what this book is about. **Applied Math with Python** is a guide to the main fields of applied mathematics, from statistics and probability to optimization, numerical methods, differential equations and machine learning, where every idea is **explained**, **computed** and **put to work on real data**.
 

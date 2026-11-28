@@ -129,7 +129,8 @@ def check_build(nb_path):
     log = re.sub(r"\x1b\[[0-9;]*m", "", result.stdout + result.stderr)
     # A single-page build resolves the logo and the bibliography relative to the notebook's folder;
     # those two warnings do not happen in the full book build.
-    single_page_only = ("logo file", "could not open bibtex file")
+    # Links to sibling notebooks (myst.xref_missing) resolve only in the full book build.
+    single_page_only = ("logo file", "could not open bibtex file", "myst.xref_missing")
     warnings = [line for line in log.splitlines()
                 if ("WARNING" in line or "ERROR" in line) and not any(s in line for s in single_page_only)]
     if result.returncode != 0:
