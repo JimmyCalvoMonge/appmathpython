@@ -8,7 +8,13 @@ parts:
   - caption: General Statistics
     numbered: true
     chapters:
-      - file: src/statistics/sample_notebook
+      - file: src/statistics/index
+        sections:
+          - file: src/statistics/descriptive_statistics
+          - file: src/statistics/inferential_statistics
+          - file: src/statistics/hypothesis_testing
+          - file: src/statistics/anova
+          - file: src/statistics/correlation_and_regression
         
 
   - caption: General Probability
