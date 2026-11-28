@@ -8,7 +8,7 @@ sections:
   statistics:
     state: in_progress
     topics:
-      descriptive_statistics: researched  # rework: modern main thread (brief v2), writer rewriting
+      descriptive_statistics: validated
       inferential_statistics: validated
       hypothesis_testing: planned  # rework research (brief v2) running
       anova: researched  # rework: NIST industrial data (brief v2), writer rewriting
