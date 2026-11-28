@@ -11,7 +11,7 @@ Read first: `src/optimization/gradient_descent.ipynb` end to end (the reference 
 Check:
 1. **Voice.** Would a reader who knows Jimmy's Gradient Descent notebook believe he wrote this? Flag every sentence or paragraph that sounds machine-written: banned patterns from the style guide, generic phrasing, padded sentences, summaries of what was just said, bullet lists where prose belongs, uniform paragraph rhythm, enthusiasm without content.
 2. **Clarity.** Where would the reader get stuck? Flag undefined terms, jumps in difficulty, a formula appearing before the reader knows why, a result shown without interpretation, missing intuition for a strange-looking expression.
-3. **Flow.** Does the notebook open with motivation? Do questions drive the transitions? Does each code cell have a sentence that sets it up and one that interprets its output?
+3. **Flow.** Does the notebook open with the core of the subject in general terms, as Gradient Descent does, and not with an example, a scene or a story (blocking if it does)? Do questions drive the transitions? Does each code cell have a sentence that sets it up and one that interprets its output?
 4. **Concision.** Flag what can be cut without loss, and places where detail is missing.
 5. **Real world.** Is the story told well and used to drive questions, or only decoration? Does the notebook end on real data?
 6. **Callouts.** Does each one earn its place? Is each AI tip concrete (prompt, what to look for, how to check with the notebook's code), and does it build understanding instead of replacing it?

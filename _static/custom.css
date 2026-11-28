@@ -7,8 +7,3 @@
   margin: 1.5rem auto 0.5rem;
 }
 
-/* Keep the "taste of what's inside" images the same height */
-.teaser-card .sd-card-img-top {
-  height: 170px;
-  object-fit: cover;
-}

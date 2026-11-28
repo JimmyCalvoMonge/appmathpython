@@ -6,7 +6,7 @@ Mathematics is the art of giving the same name to different things.
 -- Henri Poincaré
 ```
 
-A cheap air quality sensor on your neighbour's balcony. A vaccine trial with 44,000 volunteers. A machine shop deciding which of three machines to replace. A national health survey that speaks for 243 million people after measuring a few thousand of them. They look like completely different problems, but underneath they are the same handful of mathematical ideas, and with a few lines of Python you can compute them yourself. 🐍
+Applied mathematics is the use of mathematical ideas and methods to understand and solve problems that come from science, engineering, industry and society. Doing it well requires two things. The first is to understand the mathematics deeply enough to know what a method does, when it applies and when it breaks. The second is the computational tools to make it work on real data, and today Python is the natural language for that. 🐍
 
 That is what this book is about. **Applied Math with Python** is a guide to the main fields of applied mathematics, from statistics and probability to optimization, numerical methods, differential equations and machine learning, where every idea is **explained**, **computed** and **put to work on real data**.
 
@@ -47,39 +47,6 @@ Each topic is a notebook that you can read on this site or download and run. Ins
 - **✍️ Exercises**: at the end of each topic, from pen-and-paper questions to open problems on real data.
 
 We assume some calculus, linear algebra and basic Python. Whenever we use a prerequisite we recall it briefly, so you can keep reading without hunting for another book. Topics within a section are meant to be read in order; sections can be read in any order that suits your interests.
-
-## A taste of what's inside
-
-::::{grid} 1 2 3 3
-:gutter: 3
-
-:::{grid-item-card} Can you trust a $250 sensor?
-:img-top: _static/statistics/descriptive_camp_fire_smoke_sacramento_2018.jpg
-:link: src/statistics/descriptive_statistics
-:link-type: doc
-:class-card: teaser-card
-
-Descriptive statistics with a low-cost air quality sensor, an EPA reference monitor and the smoke of the 2018 Camp Fire.
-:::
-
-:::{grid-item-card} Is 8 against 162 just luck?
-:img-top: _static/statistics/hypothesis_testing_first_covid_vaccine_vial.jpg
-:link: src/statistics/hypothesis_testing
-:link-type: doc
-:class-card: teaser-card
-
-Hypothesis testing with the 2020 COVID-19 vaccine trial, and the strange case of births on Friday the 13th.
-:::
-
-:::{grid-item-card} Which machine should go?
-:img-top: _static/statistics/anova_cnc_swiss_screw_machine.jpg
-:link: src/statistics/anova
-:link-type: doc
-:class-card: teaser-card
-
-Analysis of variance on the factory floor, and one of the most common mistakes in experimental work.
-:::
-::::
 
 ## About the authors
 

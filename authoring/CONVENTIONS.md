@@ -14,7 +14,7 @@ Technical rules for every topic notebook. `STYLE_GUIDE.md` covers the voice; thi
 Taken from `src/template.ipynb`. Headings are fixed; what goes under them is free.
 
 ```
-# <Topic title>                       motivation and use case; what the notebook answers
+# <Topic title>                       the subject in general terms and why it matters; then what the notebook answers
 ## Useful links                       standard disclaimer + external resources
 ## Let's review the theory
 ### <theory subsections>
