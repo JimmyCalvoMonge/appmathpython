@@ -11,7 +11,7 @@ sections:
       descriptive_statistics: validated
       inferential_statistics: validated
       hypothesis_testing: planned  # rework research (brief v2) running
-      anova: researched  # rework: NIST industrial data (brief v2), writer rewriting
+      anova: validated
       correlation_and_regression: validated
   probability:
     state: not_started
