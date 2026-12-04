@@ -23,17 +23,6 @@ Every dataset used in this section, with its origin, license and column meanings
   - `remarks`: Michelson's remarks (A.M./P.M. moved to `time_of_day`)
 - **Notes:** `speed_in_air_km_per_s - 299000` equals R's `datasets::morley$Speed`. The remark "Frame inclined at various angles" is kept only on the 9 June rows, following Michelson's grouping table "Frame inclined (5) 299960".
 
-## old_faithful_eruptions.csv
-
-- **Origin:** R `datasets::faithful`, via the Rdatasets mirror: https://vincentarelbundock.github.io/Rdatasets/csv/datasets/faithful.csv
-- **Author / institution:** W. Härdle, *Smoothing Techniques with Implementation in S* (Springer, 1991). A more complete version is in A. Azzalini and A. W. Bowman, "A Look at Some Data on the Old Faithful Geyser", *Applied Statistics* 39(3):357-365 (1990).
-- **License:** Factual measurements, not copyrightable. Distributed with R (GPL-2 | GPL-3).
-- **Rows:** 272 eruptions of Old Faithful geyser, Yellowstone National Park, Wyoming, USA.
-- **Columns:**
-  - `eruption_duration_min`: eruption duration, minutes
-  - `waiting_time_min`: waiting time until the next eruption, minutes
-- **Notes:** R's documentation warns that the durations are heavily rounded from times recorded in seconds.
-
 ## pm25_sensor_vs_reference_forsyth_nc.csv
 
 - **Origin:** U.S. EPA dataset "Dataset Development and Application of a United States wide correction for PM2.5 data collected with the PurpleAir sensor", https://doi.org/10.23719/1522388 (file `Full24hrdataset.csv` in https://pasteur.epa.gov/uploads/10.23719/1522388/Data_DevelopmentUSPAcorrection_210408.zip). Supports Barkjohn, Gantt & Clements, Atmos. Meas. Tech. 14, 4617–4637 (2021), https://doi.org/10.5194/amt-14-4617-2021
@@ -229,3 +218,20 @@ Every dataset used in this section, with its origin, license and column meanings
   - `visitors_control`, `visitors_treatment`: cumulative visitors enrolled in each arm up to the checkpoint
   - `conversions_control`, `conversions_treatment`: cumulative visitors with metric 1 = 1 (original `count * mean`, rounded; rounding error < 1e-9)
 - **Notes:** Values are cumulative, so each row is one "peek" at the running test. The conversion rate rises over time inside an experiment because a visitor has more days to convert.
+
+# Used in Descriptive Statistics (business example, bimodal data)
+
+## nyc_taxi_tips_2024_03_sample.csv
+
+- **Origin:** NYC Taxi & Limousine Commission (TLC) Trip Record Data, https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page, file `yellow_tripdata_2024-03.parquet` (https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-03.parquet, SHA-256 2d4cdc8fb96726cdd3803b13b02d2e61e71d45720aff0ebc693a8bdd1f249823, 3,582,628 trips). Data dictionary: https://www.nyc.gov/assets/tlc/downloads/pdf/data_dictionary_trip_records_yellow.pdf (version of March 18, 2025).
+- **Author / institution:** NYC Taxi and Limousine Commission. Records are submitted by the technology providers (vendors) of the taxi meters; TLC "makes no representations as to the accuracy of these data".
+- **License:** NYC Open Data. NYC Administrative Code §23-502(d): public data sets "shall be made available without any registration requirement, license requirement or restrictions on their use"; NYC Open Data FAQ (https://www.nyc.gov/opendata/get-started/FAQs): "There are no restrictions on the use of Open Data." Credit: "Data: NYC Taxi and Limousine Commission, TLC Trip Record Data."
+- **Subset:** Trips with `payment_type` 1 (card) or 2 (cash), `fare_amount > 0`, `tip_amount >= 0`, `total_amount > tip_amount`, pickup in March 2024 (3,063,793 eligible trips). Simple random sample of 10,000 with pandas `DataFrame.sample(n=10000, random_state=2024)`, sorted by pickup time. Sampling script reproduced in `authoring/briefs/statistics/descriptive_statistics_bimodal.md`.
+- **Columns:**
+  - `pickup_datetime`: meter engaged, local New York time (original `tpep_pickup_datetime`)
+  - `vendor_id`: meter technology provider (1 = Creative Mobile Technologies, 2 = Curb Mobility)
+  - `payment_type`: `card` or `cash`
+  - `trip_distance_mi`: trip distance in miles reported by the taximeter
+  - `fare_usd`: time-and-distance fare from the meter, US dollars
+  - `total_before_tip_usd`: original `total_amount - tip_amount` (fare plus surcharges, taxes, tolls, airport fee), US dollars
+  - `tip_usd`: tip in US dollars. Automatically populated for card tips; cash tips are not recorded (so every cash trip has 0).

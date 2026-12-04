@@ -124,6 +124,17 @@ The notebooks need a reproducible environment that is separate from CI (CI only 
 
 1. **Foundation**: write the style guide, conventions, book map and environment. You and Michael review the book map and the style guide.
 2. **Section by section, in book order**, starting with General Statistics. Within a section, its topics run through the pipeline in parallel. One commit per validated topic.
-3. **Approval gate**: when every topic of a section is validated, the section waits for your approval. The next section starts only after you approve. Corrections you make during approval go into `STYLE_GUIDE.md` (or the other foundation files), so every later section benefits from them.
+3. **Review, staggered**: when every topic of a section is validated, the section goes to `in_review` and Jimmy reviews it by hand while Claude moves on to the next section (see "Working mode" below). Corrections go into `STYLE_GUIDE.md` (or the other foundation files), so every later section benefits from them.
 4. Optimization includes completing Gradient Descent (fix typos, write "Other variations, more algorithms") and Linear Programming.
 5. **Polish pass**: once a few sections are done, one agent reads them in sequence for continuity, cross-references and notation drift.
+
+## Working mode: Claude writes ahead, Jimmy reviews behind
+
+Jimmy reviews every chapter by hand, and that takes time. So the work runs as two staggered tracks:
+
+- **Claude writes ahead.** When a section is validated it moves to `in_review` and Claude may start the next section once Jimmy says to continue, without waiting for the previous one to be approved. Stay at most one section ahead of the section Jimmy is reviewing, so his corrections still reach the next chapters before they are written.
+- **Jimmy reviews behind.** He reads a chapter, edits it himself, or asks Claude for corrections, on the current or an earlier section. When he is happy with a section he marks it `approved`.
+- **His edits are the source of truth.** Never overwrite a chapter Jimmy is reviewing: before touching any chapter, pull `main` and work on top of his latest version. Pipeline agents do not edit chapters of a section in `in_review` unless he asks for that change.
+- **Every correction becomes a lesson.** When Jimmy edits a chapter by hand, diff his version against ours. Save telling before/after pairs in `authoring/voice_samples/` and turn the reason into a rule in `STYLE_GUIDE.md` (or the other foundation files), so the section being written ahead benefits right away. When the lesson applies to chapters already written, propose a pass over them instead of doing it silently.
+- **Corrections requested in chat** are small, targeted edits on the chapter he names: no pipeline run, unless he asks for one. Still run `check_notebook.py --no-execute` (or a full run if code changed) before committing.
+
