@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "version": "2.0.0",
+    "kind": "voice-fingerprint",
+    "samples": 3,
+    "words": 4856,
+    "sentences": 231,
+    "notes": "Measurements only, no sentences from the samples (the most common opening words are the only words kept). Made by scripts/tells.py fingerprint; used by match.",
+    "source": "src/optimization/gradient_descent.ipynb (markdown prose, written by Jimmy before AI tools) + authoring/voice_samples/book_intro.jimmy.md, authoring/voice_samples/descriptive_statistics_opening.jimmy.md"
+  },
+  "sentence": {
+    "mean": 20.0,
+    "median": 17.0,
+    "stdev": 13.29,
+    "cv": 0.66,
+    "p90": 39,
+    "short_share": 0.13,
+    "long_share": 0.28
+  },
+  "paragraph": {
+    "mean_words": 44.43,
+    "cv": 0.71,
+    "one_sentence_share": 0.37
+  },
+  "contractions": {
+    "rate": 0.22,
+    "used": 21,
+    "possible": 97
+  },
+  "pronouns_per100": {
+    "i": 0.0,
+    "we": 3.44,
+    "you": 1.48
+  },
+  "rates": {
+    "question_share": 0.08,
+    "exclamation_share": 0.06,
+    "fragment_share": 0.05,
+    "conjunction_start_share": 0.04
+  },
+  "punctuation_per100": {
+    "em_dash": 0.0,
+    "dash_any": 0.08,
+    "semicolon": 0.0,
+    "ellipsis": 0.02,
+    "parenthesis": 1.01,
+    "colon": 0.72,
+    "comma": 4.74
+  },
+  "openers": [
+    [
+      "we",
+      0.09
+    ],
+    [
+      "this",
+      0.06
+    ],
+    [
+      "the",
+      0.06
+    ],
+    [
+      "for",
+      0.05
+    ],
+    [
+      "note",
+      0.05
+    ],
+    [
+      "in",
+      0.05
+    ]
+  ],
+  "word_length": {
+    "mean": 4.64,
+    "long_share": 0.09
+  },
+  "formality": {
+    "score": 67,
+    "label": "formal"
+  },
+  "own_accent": {
+    "score": 17,
+    "band": "Light"
+  }
+}

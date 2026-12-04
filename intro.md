@@ -1,38 +1,34 @@
 # Applied Math with Python
 
-```{epigraph}
-Mathematics is the art of giving the same name to different things.
-
--- Henri Poincaré
-```
-
-Applied mathematics is the use of mathematical ideas and methods to understand and solve problems that come from science, engineering, industry and society. Doing it well requires two things. The first is to understand the mathematics deeply enough to know what a method does, when it applies and when it breaks. The second is the computational tools to make it work on real data, and today Python is the natural language for that. 🐍
-
-That is what this book is about. **Applied Math with Python** is a guide to the main fields of applied mathematics, from statistics and probability to optimization, numerical methods, differential equations and machine learning, where every idea is **explained**, **computed** and **put to work on real data**.
+Welcome to this learning journey! It seems you are interested in two main topics: applied mathematics and Python. If that's the case then this -we hope- is the place where you can find what you are looking for. **Applied Math with Python** is a guide to the main fields of applied mathematics, from statistics and probability to optimization, numerical methods, differential equations and machine learning, where every idea is **explained**, **computed** and **put to work on real data**, with Python as the main computational tool. 🐍
 
 ## Why we wrote this book
 
-We are applied mathematicians who love using Python as a tool to solve applied math problems. Over the years we kept running into the same gap: there are wonderful mathematics textbooks, and there are wonderful programming tutorials, but it is hard to find one place that covers applied mathematics *comprehensively* and also shows you, with code and real examples, how to use it. So we decided to write it.
+We are two applied mathematicians who love using Python as a tool to solve applied math problems. Over the years we have studied and used (in our work and research) many wonderful mathematics textbooks, and many wonderful programming tutorials. We have found that not a lot of resources combine the two, and it is not often that you can find one place that covers applied mathematics *comprehensively* and also shows you, with code and real examples, how to use it on problems inspired by real science, engineering and data analysis. With all this in mind we decided to embark on the journey of writing this book, so that it can serve as a knowledge base for all the practitioners interested in strengthening their skills in these very useful subjects.
 
 ::::{grid} 1 1 3 3
 :gutter: 3
 
 :::{grid-item-card} 📐 The mathematics
-Clear explanations of *why* things work: definitions, theorems and derivations when they matter, with their hypotheses stated, and the intuition behind the formulas that look strange.
+Clear explanations of *why* things work: definitions, theorems and derivations when they matter, with their hypotheses stated, and the intuition behind the formulas that look strange. This is crucial in our opinion. We believe that to master any new subject you need to understand and own its core definitions and inner workings: only like that can you truly understand the nature of what you are learning. This becomes even more important in the age of AI, as we explain below.
 :::
 
 :::{grid-item-card} 💻 The computation
-Small, readable Python functions that compute each method by hand, then a comparison with `numpy`, `scipy`, `scikit-learn` or `statsmodels`, and an honest explanation of any difference.
+Small, readable Python functions that compute each method by hand, then a comparison with `numpy`, `scipy`, `scikit-learn` or `statsmodels`, and an honest explanation of any difference. Our code is simple and straight to the point. Where the code gets more complex, we build it progressively and in a modular fashion.
 :::
 
 :::{grid-item-card} 🌍 The real world
-Every topic is built around real data and a real question: can we predict, how wrong will we be, is this difference real or just noise, and what happens when the assumptions fail?
+Every topic is built around real data and a real question: can we predict, how wrong will we be, is this difference real or just noise, and what happens when the assumptions fail? We asked ourselves: who can use applied mathematics in their daily work? Surprisingly many people, but mainly scientists, engineers and data professionals. So we look for meaningful examples for each path: some interesting from a scientific point of view, some from engineering, and some you may perfectly well find in your real (corporate?) job.
 :::
 ::::
 
 ## Learning mathematics in the age of AI
 
-Let's be honest: today almost anyone can get a foot into a field that requires mathematics with the help of AI, and more and more often it is the AI itself that applies the mathematics and hands us an answer. That is wonderful, but it is of little use if we do not understand what the concepts, techniques and objects of applied mathematics are *for*, when they apply, and when they break.
+Let's be honest: today almost anyone can get a foot into a field that requires mathematics with the help of AI, and more and more often it is the AI itself that applies the mathematics and hands us an answer. That is wonderful, but in our opinion (as in the rest of the hard sciences and other disciplines) it is of little use, and possibly dangerously misleading, if we do not understand what the concepts, techniques and objects of applied mathematics are *for*, when they apply, and when they break.
+
+Someone who masters applied math and coding, and directs an AI to work with these concepts on real-world problems, can do much more. AI, in our opinion, forces us to gain expertise in the subjects we work in: it pushes us to think more critically and to master the context in which we use it. [This article](https://ericbrown.com/trust-but-verify-the-need-for-critical-thinking-with-ai/) resonates with our view, and we recommend you read it!
+
+Even if you don't read the whole book and just want to use it as *context* for your AI coding sessions, that's fine! Another goal of ours is to create easy to follow, human-readable, comprehensive and verified content that can be used by humans and AI agents alike.
 
 This book wants to make you an expert, or at least give you the tools to become one. Along the way you will find **🤖 AI tip** boxes that suggest a concrete prompt to try with your favourite assistant, what to look for in its answer, and, most importantly, how to **check** that answer with the code in the notebook. AI is a great colleague. Our job is to teach you enough to know when it is wrong. 😉
 
@@ -50,7 +46,7 @@ We assume some calculus, linear algebra and basic Python. Whenever we use a prer
 
 ## About the authors
 
-We are both trained mathematicians who work as data science and data engineering professionals. We wrote this book for the kind of reader we were (and still are): curious, practical, and happy to see a theorem as long as it helps solve a real problem.
+We are both trained mathematicians who work as data science and data engineering professionals. We wrote this book for the kind of reader we were (and still are): curious, practical, and happy to see a theorem as long as it helps solve a real problem. We hope you enjoy!
 
 ::::{grid} 1 1 2 2
 :gutter: 4

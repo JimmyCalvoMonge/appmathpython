@@ -64,7 +64,7 @@ The book is organized in sections, each made of topic notebooks:
 
 - **Descriptive Statistics**: a $250 air-quality sensor next to an EPA reference monitor
 - **Inferential Statistics**: how the CDC knows the average height of US adults, and how a lab accepts a batch of ceramic parts
-- **Hypothesis Testing**: the 2020 COVID-19 vaccine trial, and births on Friday the 13th
+- **Hypothesis Testing**: the 2020 COVID-19 vaccine trial, births on Friday the 13th, and real online A/B tests from ASOS
 - **Analysis of Variance**: which of three machines a shop should replace
 - **Correlation and Regression**: calibrating an ozone monitor against a national standard
 
@@ -85,25 +85,31 @@ The book is organized in sections, each made of topic notebooks:
 
 Every dataset is real and openly licensed or in the public domain. Its origin, license and column meanings are recorded in the section's `data/DATA_SOURCES.md`.
 
-## Building the book locally
+## Reading and running the book locally
 
-The book is a [Jupyter Book](https://jupyterbook.org). Notebooks are committed with their outputs, so building does not re-run them:
-
-```bash
-pip install -r requirements.txt
-```
-
-```bash
-jupyter-book build .
-```
-
-Then open `_build/html/index.html`.
-
-To run or edit the notebooks themselves, create the authoring environment:
+Create the authoring environment once:
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements-authoring.txt
 ```
+
+```bash
+.venv/bin/python -m ipykernel install --user --name appmath --display-name "Python (appmath)"
+```
+
+Then use `book.py`:
+
+```bash
+python3 book.py serve
+```
+
+builds the book and opens it in your browser exactly as the website shows it (only changed pages are rebuilt; add `--clean` to rebuild everything). Notebooks are stored with their outputs, so this runs no code.
+
+```bash
+python3 book.py lab
+```
+
+opens the notebooks in JupyterLab, where you can run and edit them with the `Python (appmath)` kernel. `python3 book.py build` only builds the HTML into `_build/html`.
 
 The site is deployed to GitHub Pages automatically on every push to `main` (see `.github/workflows/`).
 

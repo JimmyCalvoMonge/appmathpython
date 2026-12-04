@@ -70,7 +70,11 @@ Each step runs in a fresh agent that only gets the files it needs. The reviewer 
             └──────────────┘
                    │
             ┌──────▼───────┐
-            │ 6. Validator │─▶ re-runs checks, confirms each finding is closed, writes a short report
+            │ 6. Humanizer │─▶ humanizer skill on the prose: rhythm and accent, facts guarded
+            └──────────────┘
+                   │
+            ┌──────▼───────┐
+            │ 7. Validator │─▶ re-runs checks, confirms each finding is closed, writes a short report
             └──────────────┘
                    │
               human review (you / Michael) → approved
@@ -80,7 +84,7 @@ Each step runs in a fresh agent that only gets the files it needs. The reviewer 
 
 **2. Writer.** Writes the notebook from the brief, the style guide and the book map, then executes it. Code rules, following Gradient Descent: small named functions with a short docstring (args/returns) that do the computation; numpy first; implement the method by hand, then compare with the library (`scipy`, `sklearn`, `statsmodels`) and explain any difference; no wrapper classes or frameworks unless the topic needs them; comments explain *why*, never repeat the line.
 
-**3. Automated checks** (a script, not an agent): `jupyter nbconvert --execute`, `jupyter-book build` on the page with warnings treated as errors, an HTTP check on every link, and a grep for banned phrases.
+**3. Automated checks** (a script, not an agent): `jupyter nbconvert --execute`, `jupyter-book build` on the page with warnings treated as errors, an HTTP check on every link, a grep for banned phrases, and the humanizer accent score (fails above 35).
 
 **4a. Math + Code reviewer.** Re-derives every derivation and checks every stated number against the output cells. Checks theorem hypotheses (are they stated? are they correct?), numerical soundness (conditioning, tolerances, random seeds), that every exercise is solvable with what the topic taught, and that the code is idiomatic and minimal.
 
@@ -90,7 +94,9 @@ Both reviewers write findings to `authoring/reviews/<section>/<topic>.md` in thi
 
 **5. Fixer.** The writer agent is resumed, so it keeps its context. It fixes every blocking and "should" finding and explains in one line why for each one it rejects.
 
-**6. Validator.** A fresh agent re-runs the checks, confirms each finding is closed, and marks the topic `validated`. Nothing reaches `approved` without one of you.
+**6. Humanizer.** A fresh agent applies the humanizer skill (`.claude/skills/humanizer`) to the prose only: it snapshots the prose, scans it, rewrites sentences the scan or its own reading flags (long paragraphs, semicolons, reflexive triples, bold-label bullets, uniform openings, moral endings), and verifies with the skill's fact guard that no number, date, name or link was lost or invented. Target: accent score at most 25, Jimmy's habits kept (see "Lessons from Jimmy's corrections"), and no differences from Jimmy's voice profile. See "Humanizer" in the style guide.
+
+**7. Validator.** A fresh agent re-runs the checks, confirms each finding is closed, and marks the topic `validated`. Nothing reaches `approved` without one of you.
 
 ## 5. Callout boxes (MyST admonitions)
 

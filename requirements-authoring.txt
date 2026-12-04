@@ -2,6 +2,7 @@
 # CI only builds the book (execute_notebooks: off), so it uses requirements.txt.
 jupyter-book<2
 ipykernel
+jupyterlab
 nbformat
 nbclient
 numpy

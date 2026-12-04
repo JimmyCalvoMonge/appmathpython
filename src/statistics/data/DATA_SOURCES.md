@@ -213,3 +213,19 @@ Every dataset used in this section, with its origin, license and column meanings
   - `nist_reference_ppb`: NIST's measurement of the same ozone concentration (NIST's predictor variable x)
 - **Units:** not stated by NIST. Parts per billion by volume is inferred from the 0-1000 range of the NIST ozone Standard Reference Photometer (NISTIR 6963).
 - **Certified results (NIST):** B0 = -0.262323073774029 (SD 0.232818234301152), B1 = 1.00211681802045 (SD 0.429796848199937E-03), residual SD = 0.884796396144373, R^2 = 0.999993745883712, residual SS = 26.6173985294224 on 34 df, F = 5436385.54079785.
+
+# Used in Hypothesis Testing (business example)
+
+## asos_ab_tests_binary_metric.csv
+
+- **Origin:** ASOS Digital Experiments Dataset, Open Science Framework, https://osf.io/64jsb/ (file `asos_digital_experiments_dataset.csv`, direct download https://osf.io/download/hq8sc/). Described in C. H. B. Liu, Â. Cardoso, P. Couturier, E. J. McCoy, "Datasets for Online Controlled Experiments", NeurIPS 2021 Datasets and Benchmarks Track, arXiv:2111.10198.
+- **Author / institution:** C. H. Bryan Liu et al., ASOS.com (AI & Data Science Platform) and Imperial College London.
+- **License:** CC BY 4.0 (OSF project license; also stated in the OSF `metadata.html`). Attribution: cite the paper above.
+- **Subset:** Only `metric_id == 1` of the original file, the one binary metric (variance equals mean(1 - mean) exactly; counts times means are integers). 6,039 rows, 78 experiments, 99 control-vs-treatment comparisons, real ASOS.com online experiments run 2019-2020. What metric 1 measures is withheld by ASOS (anonymised); treat it as "share of visitors who converted".
+- **Columns:**
+  - `experiment_id`: anonymised experiment hash
+  - `variant_id`: treatment arm compared against the control (1, 2, 3 for multi-variant tests)
+  - `days_since_start`: checkpoint time in days since the experiment started (12-hourly or daily looks)
+  - `visitors_control`, `visitors_treatment`: cumulative visitors enrolled in each arm up to the checkpoint
+  - `conversions_control`, `conversions_treatment`: cumulative visitors with metric 1 = 1 (original `count * mean`, rounded; rounding error < 1e-9)
+- **Notes:** Values are cumulative, so each row is one "peek" at the running test. The conversion rate rises over time inside an experiment because a visitor has more days to convert.
