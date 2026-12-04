@@ -16,7 +16,7 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 
 ### 1.1 Descriptive Statistics (`descriptive_statistics.ipynb`)
 - **Owns:** mean, median, mode, variance and standard deviation (with $n-1$, and why), quantiles and IQR, outliers, histograms and bin width, box plots, robust vs non-robust summaries.
-- **Story and data:** a $250 PurpleAir PM2.5 sensor next to an EPA reference monitor (Winston-Salem, NC; Barkjohn et al. 2021, public domain): every summary agrees the sensor reads high, and robust summaries cannot fix a shared bias. Real outliers from wildfire smoke (Camp Fire, Fairbanks), EPA's channel A/B outlier rule, the regulator's 98th-percentile rule. Old Faithful as the bimodal example; Michelson as a history box.
+- **Story and data:** a $250 PurpleAir PM2.5 sensor next to an EPA reference monitor (Winston-Salem, NC; Barkjohn et al. 2021, public domain): every summary agrees the sensor reads high, and robust summaries cannot fix a shared bias. Real outliers from wildfire smoke (Camp Fire, Fairbanks), EPA's channel A/B outlier rule, the regulator's 98th-percentile rule. NYC taxi tips (TLC open data, March 2024) as the bimodal example: no recorded tip (cash) vs 20% button tippers; Michelson as a history box.
 - **Questions for the reader:** Which summary would you report? What does one bad run do to the mean and to the median?
 
 ### 1.2 Inferential Statistics (`inferential_statistics.ipynb`)
