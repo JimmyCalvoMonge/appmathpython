@@ -1,12 +1,12 @@
 # Progress of the book.
 # Topic states: planned -> researched -> drafted -> reviewed -> fixed -> validated
-# Section states: not_started -> in_progress -> awaiting_approval -> approved
-# A section moves to awaiting_approval when all its topics are validated.
-# Only Jimmy or Michael move a section to approved. The next section starts after that.
+# Section states: not_started -> in_progress -> in_review -> approved
+# A section moves to in_review when all its topics are validated; Jimmy then reviews it by hand
+# while the next section is written (at most one section ahead). Only Jimmy or Michael move a section to approved.
 
 sections:
   statistics:
-    state: approved
+    state: in_review
     topics:
       descriptive_statistics: validated
       inferential_statistics: validated
