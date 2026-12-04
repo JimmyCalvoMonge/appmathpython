@@ -148,6 +148,10 @@ See `CONVENTIONS.md` for the syntax. Use them where they earn their place.
 
 At the end of each notebook, under `## Exercises`. A mix of conceptual questions, computations by hand, coding tasks that extend the notebook's functions, and one open exercise on real data. Every exercise must be solvable with what the notebook taught (plus stated prerequisites). No solutions are published.
 
+## Calling things by their name
+
+In the prose, a topic is a **chapter** ("in this chapter", "in the previous chapter", "the *Hypothesis Testing* chapter") and a top-level entry of the book is a **section**. "Notebook" is only for the file itself, when we talk about running or downloading it.
+
 ## Lessons from Jimmy's corrections
 
 Jimmy rewrote two of our drafts by hand (`authoring/voice_samples/`: each `*.draft.md` next to its `*.jimmy.md`). The differences are small but they all point the same way: our drafts were tighter, flatter and more impersonal than he is. Read both pairs before writing. What his versions do:
@@ -161,6 +165,8 @@ Jimmy rewrote two of our drafts by hand (`authoring/voice_samples/`: each `*.dra
 7. **Say why a lesson matters.** When something is a key point, say so plainly ("which is an important lesson we want to convey in this chapter"), and give it its own short paragraph.
 8. **Clarifying repetition is fine.** A second, more specific version of a question ("What is the correct measure to use to answer a specific question on our data?") helps the reader. Do not cut it as redundancy.
 9. **Point to outside reading we agree with**, with a link and one line on why ("This article resonates with our opinion on that and we recommend you read it!").
+
+**Learn the habits, not the phrases.** Jimmy's exact words ("an important lesson we want to convey in this chapter", "Picture this scenario", "in our opinion") turn into tics when repeated. Use each exact phrasing at most once per chapter and vary the rest, and keep the habits moderate: a chapter with an aside or an opinion in every paragraph reads as a parody.
 
 These lessons win over the humanizer's statistics. If the scanner flags one of these habits, keep it.
 
