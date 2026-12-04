@@ -24,3 +24,7 @@ Topics of one section run in parallel; they touch different files. The orchestra
 ## Environment
 
 `.venv` (Python 3.13, `requirements-authoring.txt`), registered as the Jupyter kernel `appmath`. The book is built with `execute_notebooks: 'off'`, so notebooks are committed with their outputs.
+
+## Git and pull requests
+
+Before committing to a branch that has a PR, or telling Jimmy a change "is in PR #N", check that the PR is still open: `gh pr view <N> --json state -q .state`. If it is `MERGED` or `CLOSED`, do not push there: pull `main`, start a new branch from it, carry the work over (cherry-pick), and open a new PR. Check again right before every push, since Jimmy may merge while work is in progress.
