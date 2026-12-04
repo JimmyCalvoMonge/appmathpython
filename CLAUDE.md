@@ -16,7 +16,8 @@ The main session orchestrates; each step runs in its own agent from `.claude/age
 2. `topic-writer` → `src/<section>/<topic>.ipynb`, executed and passing `authoring/tools/check_notebook.py`
 3. `math-code-reviewer` and `voice-pedagogy-reviewer`, in parallel → `authoring/reviews/<section>/<topic>.*.md`
 4. the same `topic-writer`, resumed with SendMessage, applies the fixes
-5. `topic-validator` → `authoring/reviews/<section>/<topic>.validation.md`
+5. `topic-humanizer` → humanizer skill on the prose (`authoring/tools/humanize_notebook.py`), report in `authoring/reviews/<section>/<topic>.humanizer.md`
+6. `topic-validator` → `authoring/reviews/<section>/<topic>.validation.md`
 
 Topics of one section run in parallel; they touch different files. The orchestrator alone edits `_toc.yml` and `STATUS.yaml`, and commits each validated topic. When every topic of a section is validated, the section is `awaiting_approval`: stop and ask Jimmy. Do not start the next section until he approves. His corrections go into the foundation files.
 

@@ -58,3 +58,6 @@ _build/
 # Pipeline working files (kept locally, not versioned)
 authoring/briefs/
 authoring/reviews/
+
+# macOS
+.DS_Store

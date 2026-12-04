@@ -10,6 +10,7 @@ Checks, in order:
   3. Banned phrases from STYLE_GUIDE.md in markdown cells.
   4. External links answer (403/429 are reported as "could not verify", not as failures).
   5. The page builds with Jupyter Book without warnings.
+  6. The prose scores at most HUMANIZER_MAX on the humanizer skill's accent scale.
 
 Exit code 0 when every check passes, 1 otherwise.
 """
@@ -122,6 +123,19 @@ def check_links(nb):
     return failures, unverified, len(urls)
 
 
+HUMANIZER_MAX = 25   # the humanizer step aims for 15 (Clean); above 25 the prose needs that step again
+
+
+def check_humanizer(nb_path):
+    sys.path.insert(0, str(REPO / "authoring/tools"))
+    import humanize_notebook
+    res = humanize_notebook.scan(nb_path, limit=0)
+    if res["score"] > HUMANIZER_MAX:
+        return [f"accent score {res['score']} ({res['band']}); run "
+                f"authoring/tools/humanize_notebook.py scan {nb_path.relative_to(REPO)}"]
+    return []
+
+
 def check_build(nb_path):
     with tempfile.TemporaryDirectory() as tmp:
         cmd = [str(REPO / ".venv/bin/jupyter-book"), "build", str(nb_path), "--path-output", tmp]
@@ -164,6 +178,7 @@ def main():
         section(f"links ({n} checked)", failures)
         section("links that refused automated checks (verify by hand)", unverified, fail=False)
     section("jupyter-book build", check_build(nb_path))
+    section(f"humanizer accent score (at most {HUMANIZER_MAX})", check_humanizer(nb_path))
 
     print(f"Checks for {nb_path.relative_to(REPO)}")
     print("\n".join(report))

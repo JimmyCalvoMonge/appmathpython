@@ -143,10 +143,21 @@ See `CONVENTIONS.md` for the syntax. Use them where they earn their place.
 
 At the end of each notebook, under `## Exercises`. A mix of conceptual questions, computations by hand, coding tasks that extend the notebook's functions, and one open exercise on real data. Every exercise must be solvable with what the notebook taught (plus stated prerequisites). No solutions are published.
 
+## Humanizer
+
+Every notebook goes through the humanizer skill (`.claude/skills/humanizer`), adapted to notebooks by `authoring/tools/humanize_notebook.py`. It measures the "AI accent" of the prose (0 to 100) and compares its rhythm with Jimmy's voice, measured on the Gradient Descent notebook (`authoring/humanizer/jimmy_voice.json`). Gradient Descent itself scores 6 (Clean).
+
+- **Target:** at most 15 (Clean) after the humanizer step; the checker fails above 25. No differences from Jimmy's voice profile.
+- **What it usually finds in our drafts:** paragraphs longer than Jimmy's (he averages about 38 words), semicolons and em dashes (he uses none), reflexive lists of three, bullets with bold labels where prose would do, runs of sentences that start the same way, and too few contractions.
+- **Book exceptions:** bold on a first definition and a few emoji are part of the style and are not counted. Technical terms that the skill lists as stock words ("robust", "significant", "leverage" in regression) are fine in their technical sense.
+- **Register:** humanizing is not casualizing. The book stays academic: no slang, no forced informality, no fake typos.
+- **The score is a guide, not a verdict.** A low score does not prove a text reads well, and a hit is a prompt to look, not an order. Gradient Descent's own "landscape" is literal.
+
 ## Banned patterns
 
 These make text sound machine-written. Reviewers flag every occurrence.
 
+- Punctuation: semicolons and em dashes in prose (Jimmy uses neither).
 - Words and phrases: "delve", "dive into", "let's dive in", "it's important to note", "it's worth noting", "In conclusion", "In summary", "landscape", "realm", "tapestry", "crucial role", "plays a vital role", "seamless", "leverage" (as a verb for ideas; the regression term is fine), "robust" (unless it is the statistical term), "navigate the complexities", "unlock", "empower", "a testament to", "whether you're a … or a …".
 - Structures:
   - Three adjectives or three clauses in a row just for rhythm ("clear, concise, and powerful").
