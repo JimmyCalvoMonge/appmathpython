@@ -21,3 +21,5 @@ Find and verify:
 Write the brief to `authoring/briefs/<section>/<topic>.md` with sections: Story (with sources), Data (files, columns, license, reference results), Images (file, source, license, suggested caption), Useful links, AI tip ideas, Notes for the writer (pitfalls, surprising facts, questions an engineer would ask of this data).
 
 Report back in a few lines: what you found, anything from the map you replaced, and anything you could not verify.
+
+**Three fields.** Read "Three kinds of readers" in `authoring/STYLE_GUIDE.md` and the "Fields covered" line of the section in `authoring/BOOK_MAP.md`. If the section still lacks an example from science, engineering, or data and business, propose one for this topic when it fits, and say in the brief which field each proposed example belongs to.

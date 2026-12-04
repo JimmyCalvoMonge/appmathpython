@@ -15,7 +15,7 @@ with the notebook cell it comes from, and the differences from Jimmy's voice.
 `extract` writes the prose to a text file: save one before a rewrite, then run
 `compare` to check that no number, name or quote was lost or invented.
 `voice` rebuilds the voice profile from the Gradient Descent notebook, Jimmy's
-pre-AI reference (authoring/humanizer/jimmy_voice.json).
+pre-AI reference, plus his corrections in authoring/voice_samples/*.jimmy.md (authoring/humanizer/jimmy_voice.json).
 
 Book-specific rules (see "Humanizer" in authoring/STYLE_GUIDE.md):
   - Bold on a first definition and a few emoji are part of the book's style, so
@@ -175,8 +175,10 @@ def cmd_voice(_):
     t = tells()
     text, _ = notebook_prose(REFERENCE)
     clean = re.sub(r"\*\*([^*\n]+)\*\*", r"\1", text)
-    prof = t.build_voice([clean])
-    prof["_meta"]["source"] = "src/optimization/gradient_descent.ipynb (markdown prose, written by Jimmy before AI tools)"
+    samples = sorted((REPO / "authoring/voice_samples").glob("*.jimmy.md"))
+    prof = t.build_voice([clean] + [f.read_text() for f in samples])
+    prof["_meta"]["source"] = ("src/optimization/gradient_descent.ipynb (markdown prose, written by Jimmy before AI tools) + "
+                               + ", ".join(f"authoring/voice_samples/{f.name}" for f in samples))
     VOICE.parent.mkdir(parents=True, exist_ok=True)
     VOICE.write_text(json.dumps(prof, indent=2) + "\n")
     print(t.render_voice(prof, f"Saved: {VOICE.relative_to(REPO)}"))

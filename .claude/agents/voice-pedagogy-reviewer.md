@@ -15,7 +15,9 @@ Check:
 4. **Concision.** Flag what can be cut without loss, and places where detail is missing.
 5. **Real world.** Is the story told well and used to drive questions, or only decoration? Does the notebook end on real data?
 6. **Callouts.** Does each one earn its place? Is each AI tip concrete (prompt, what to look for, how to check with the notebook's code), and does it build understanding instead of replacing it?
-7. **Engagement.** Is it enjoyable to read? Is there a failure mode, a surprise, an invitation to the reader to try something?
+7. **Jimmy's corrections.** Read `authoring/voice_samples/` (each draft next to Jimmy's rewrite) and "Lessons from Jimmy's corrections" in the style guide. Flag (should) an opening that does not go wide then narrow, a notebook with no stated opinion of ours, missing signposts, reasoning chopped into short punchy sentences, and dramatic one-line closers.
+8. **Fields.** Say which field (science, engineering, data and business) the notebook's examples belong to. If this is the last topic of the section to be reviewed and the section misses a field, flag it.
+9. **Engagement.** Is it enjoyable to read? Is there a failure mode, a surprise, an invitation to the reader to try something?
 
 Do not edit the notebook. Write findings to `authoring/reviews/<section>/<topic>.voice.md`, one per entry:
 

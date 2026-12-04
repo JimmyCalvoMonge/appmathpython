@@ -127,7 +127,12 @@ The code computes things. It is part of the explanation, not decoration.
 Real data and real stories are a core part of the book, not a garnish.
 
 - Each notebook has at least one real scenario with real data: a lab measurement, a historical experiment, a public dataset. Tell the story: who measured what, why it mattered, what they concluded.
-- Pose the questions an engineer would ask of that data: Can we predict? How wrong will we be? Is this difference real or noise? What happens if the assumption fails?
+- **Three kinds of readers, three kinds of examples.** The people who use applied mathematics at work are mainly scientists, engineers and data professionals (analysts and data scientists in companies). Every **section** has examples from all three fields, and each one is recorded in `BOOK_MAP.md`:
+  - **Science:** a lab, field or survey measurement (air quality, a clinical trial, a public health survey).
+  - **Engineering:** a process, a machine, a calibration, a quality test.
+  - **Data and business:** a question you could meet in a corporate job, on real open data: an A/B test, customer churn, sales or demand, marketing spend, operations metrics.
+  Not every topic needs all three; the section as a whole does, and each topic's main thread should come from the field that fits it best.
+- Pose the questions a scientist, an engineer or an analyst would ask of that data: Can we predict? How wrong will we be? Is this difference real or noise? What happens if the assumption fails?
 - The main thread of a notebook is a **recent, relatable** scenario the reader could meet at work or in daily life: a public health survey, a lab acceptance test, a sensor calibration, an industrial process. Historical experiments (Gosset, Fisher, Michelson) are welcome as short history boxes that explain where an idea came from, not as the main example.
 - Prefer real datasets with a story (CDC/NHANES surveys, NIST certified and engineering datasets, government open data) over anonymous toy data. Synthetic data is fine to isolate an idea, as Gradient Descent does with $x^3-3x^2+2x-1$, but the notebook should not end on toy data alone.
 
@@ -143,13 +148,30 @@ See `CONVENTIONS.md` for the syntax. Use them where they earn their place.
 
 At the end of each notebook, under `## Exercises`. A mix of conceptual questions, computations by hand, coding tasks that extend the notebook's functions, and one open exercise on real data. Every exercise must be solvable with what the notebook taught (plus stated prerequisites). No solutions are published.
 
+## Lessons from Jimmy's corrections
+
+Jimmy rewrote two of our drafts by hand (`authoring/voice_samples/`: each `*.draft.md` next to its `*.jimmy.md`). The differences are small but they all point the same way: our drafts were tighter, flatter and more impersonal than he is. Read both pairs before writing. What his versions do:
+
+1. **Wide, then narrow.** An opening places the subject in the bigger picture of applied mathematics and of the reader's problem, then narrows to the definition. "Applied Mathematics is often -if not pretty much always- accompanied by data. And in order to understand a problem […] you need first to understand the data. A first step in such understanding is very simple: describe the data." This is still starting from the subject (never from an example), just from one step further back.
+2. **Asides between spaced hyphens** that add a judgement or a nuance: "a few -but very useful- numbers", "unexpected -and incorrect- conclusions". Use them, a few per notebook. They are not em dashes and the humanizer must not remove them.
+3. **Say what we think.** Jimmy states opinions and beliefs in first person plural: "This is crucial in our opinion. We believe that in order to master any new subject, you need to understand and own the core definitions…". A notebook should have a few of these, where we really have a view (why a summary matters, when we would not trust a method).
+4. **Tell the reader how the chapter works.** "In every chapter we will use a main example with real world data to guide our explanations." "Picture this scenario:". Short signposts that set up what comes next are welcome; they are not filler.
+5. **Connected reasoning over clipped sentences.** His sentences carry their logic with connectives ("And", "But", "For example,", "With all this in mind", "Therefore"). Do not chop a line of reasoning into short punchy sentences, and do not end paragraphs on dramatic one-liners ("Even worse, … and nothing in the data will tell us.").
+6. **Warmth.** A welcome and a sign-off where they fit ("Welcome to this learning journey!", "We hope you enjoy!"), exclamation marks now and then, a "(?)" of self-irony. No epigraphs or quotes from famous people as openers.
+7. **Say why a lesson matters.** When something is a key point, say so plainly ("which is an important lesson we want to convey in this chapter"), and give it its own short paragraph.
+8. **Clarifying repetition is fine.** A second, more specific version of a question ("What is the correct measure to use to answer a specific question on our data?") helps the reader. Do not cut it as redundancy.
+9. **Point to outside reading we agree with**, with a link and one line on why ("This article resonates with our opinion on that and we recommend you read it!").
+
+These lessons win over the humanizer's statistics. If the scanner flags one of these habits, keep it.
+
 ## Humanizer
 
-Every notebook goes through the humanizer skill (`.claude/skills/humanizer`), adapted to notebooks by `authoring/tools/humanize_notebook.py`. It measures the "AI accent" of the prose (0 to 100) and compares its rhythm with Jimmy's voice, measured on the Gradient Descent notebook (`authoring/humanizer/jimmy_voice.json`). Gradient Descent itself scores 6 (Clean).
+Every notebook goes through the humanizer skill (`.claude/skills/humanizer`), adapted to notebooks by `authoring/tools/humanize_notebook.py`. It measures the "AI accent" of the prose (0 to 100) and compares its rhythm with Jimmy's voice, measured on the Gradient Descent notebook (`authoring/humanizer/jimmy_voice.json`). Gradient Descent itself scores 6 (Clean); Jimmy's corrections in `authoring/voice_samples/` score 16 and 33.
 
-- **Target:** at most 15 (Clean) after the humanizer step; the checker fails above 25. No differences from Jimmy's voice profile.
+- **Target:** at most 25 after the humanizer step; the checker fails above 35. Jimmy's own corrected texts score 16 and 33 (his habits, such as asides, exclamations and opinions, register as "accent"), so a lower score is not a goal in itself. The voice profile now includes those corrections. No differences from it.
 - **What it usually finds in our drafts:** paragraphs longer than Jimmy's (he averages about 38 words), semicolons and em dashes (he uses none), reflexive lists of three, bullets with bold labels where prose would do, runs of sentences that start the same way, and too few contractions.
 - **Book exceptions:** bold on a first definition and a few emoji are part of the style and are not counted. Technical terms that the skill lists as stock words ("robust", "significant", "leverage" in regression) are fine in their technical sense.
+- **Do not flatten the voice.** The humanizer removes the AI accent; it must not remove connectives, hyphen asides, stated opinions, signposts or clarifying repetition (see "Lessons from Jimmy's corrections"). Splitting long paragraphs is fine; turning connected reasoning into short punchy sentences is not.
 - **Register:** humanizing is not casualizing. The book stays academic: no slang, no forced informality, no fake typos.
 - **The score is a guide, not a verdict.** A low score does not prove a text reads well, and a hit is a prompt to look, not an order. Gradient Descent's own "landscape" is literal.
 
@@ -157,7 +179,7 @@ Every notebook goes through the humanizer skill (`.claude/skills/humanizer`), ad
 
 These make text sound machine-written. Reviewers flag every occurrence.
 
-- Punctuation: semicolons and em dashes in prose (Jimmy uses neither).
+- Punctuation: semicolons and em dashes in prose (Jimmy uses neither). Spaced-hyphen asides ("a few -but very useful- numbers") are Jimmy's and are allowed.
 - Words and phrases: "delve", "dive into", "let's dive in", "it's important to note", "it's worth noting", "In conclusion", "In summary", "landscape", "realm", "tapestry", "crucial role", "plays a vital role", "seamless", "leverage" (as a verb for ideas; the regression term is fine), "robust" (unless it is the statistical term), "navigate the complexities", "unlock", "empower", "a testament to", "whether you're a … or a …".
 - Structures:
   - Three adjectives or three clauses in a row just for rhythm ("clear, concise, and powerful").

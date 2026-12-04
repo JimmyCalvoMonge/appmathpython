@@ -123,7 +123,7 @@ def check_links(nb):
     return failures, unverified, len(urls)
 
 
-HUMANIZER_MAX = 25   # the humanizer step aims for 15 (Clean); above 25 the prose needs that step again
+HUMANIZER_MAX = 35   # Jimmy's own corrected texts score 16 and 33; the humanizer step aims for 25 or less
 
 
 def check_humanizer(nb_path):

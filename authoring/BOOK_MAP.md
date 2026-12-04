@@ -10,6 +10,8 @@ Candidate stories and datasets are leads for the researcher. They are verified (
 
 ## 1. General Statistics (`src/statistics/`)
 
+**Fields covered** (see "Three kinds of readers" in the style guide): science (air quality, NHANES, the vaccine trial, births), engineering (ceramic strength, screw machines, ozone calibration), data and business (ASOS online A/B tests in Hypothesis Testing).
+
 Readers arrive here first. Each topic recalls the probability it uses in a learning bubble and points to General Probability for the full treatment.
 
 ### 1.1 Descriptive Statistics (`descriptive_statistics.ipynb`)

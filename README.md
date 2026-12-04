@@ -64,7 +64,7 @@ The book is organized in sections, each made of topic notebooks:
 
 - **Descriptive Statistics**: a $250 air-quality sensor next to an EPA reference monitor
 - **Inferential Statistics**: how the CDC knows the average height of US adults, and how a lab accepts a batch of ceramic parts
-- **Hypothesis Testing**: the 2020 COVID-19 vaccine trial, and births on Friday the 13th
+- **Hypothesis Testing**: the 2020 COVID-19 vaccine trial, births on Friday the 13th, and real online A/B tests from ASOS
 - **Analysis of Variance**: which of three machines a shop should replace
 - **Correlation and Regression**: calibrating an ozone monitor against a national standard
 

@@ -29,3 +29,5 @@ Executing and checking:
 When you are given review findings (step 5): fix every `blocking` and `should` finding. For any finding you reject, write one line explaining why. Re-run the checker. Then report what you changed.
 
 Report back in a few lines: the notebook's path, its structure (headings), the checker result, and anything you were unsure about.
+
+**Jimmy's corrections.** Before writing, read `authoring/voice_samples/` (each `*.draft.md` next to Jimmy's `*.jimmy.md`) and "Lessons from Jimmy's corrections" in the style guide. Write the way his versions do: wide then narrow openings, a few spaced-hyphen asides, our opinions in first person plural, signposts for the reader, connected reasoning, warmth.
