@@ -19,7 +19,7 @@ The main session orchestrates; each step runs in its own agent from `.claude/age
 5. `topic-humanizer` → humanizer skill on the prose (`authoring/tools/humanize_notebook.py`), report in `authoring/reviews/<section>/<topic>.humanizer.md`
 6. `topic-validator` → `authoring/reviews/<section>/<topic>.validation.md`
 
-Topics of one section run in parallel; they touch different files. The orchestrator alone edits `_toc.yml` and `STATUS.yaml`, and commits each validated topic. When every topic of a section is validated, the section is `awaiting_approval`: stop and ask Jimmy. Do not start the next section until he approves. His corrections go into the foundation files.
+Topics of one section run in parallel; they touch different files. The orchestrator alone edits `_toc.yml` and `STATUS.yaml`, and commits each validated topic. When every topic of a section is validated, the section goes to `in_review`. Jimmy reviews chapters by hand behind us while we write ahead: start the next section when he says to continue, staying at most one section ahead of the one he reviews. Never overwrite his edits (pull `main` first), and turn each of his corrections into a voice sample or a style rule. See "Working mode" in `authoring/PLAN.md`.
 
 ## Environment
 
