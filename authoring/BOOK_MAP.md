@@ -29,7 +29,7 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 - **Prerequisites:** 1.2.
 - **Owns:** null and alternative hypotheses, test statistics, p-values, significance level, type I and II errors, power and sample size, one- and two-sample and paired t-tests, chi-square tests of independence and goodness of fit, multiple testing.
 - **Story and data:** the 2020 Pfizer–BioNTech vaccine trial (2×2 test, exact efficacy interval, the protocol's power and sample size, interim looks as multiple testing). US births and the calendar: day-of-week goodness of fit, weekend × delivery method independence, effect size at huge n, Friday the 13th as a paired design. History boxes: the lady tasting tea, Student's sleep data, Mendel, Salk, the dead salmon.
-- **Sensitivity analysis:** power as a function of sample size and effect size.
+- **Power:** as a function of sample size and effect size.
 
 ### 1.4 Analysis of Variance (`anova.ipynb`)
 - **Prerequisites:** 1.3.

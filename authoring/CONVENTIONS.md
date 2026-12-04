@@ -19,7 +19,6 @@ Taken from `src/template.ipynb`. Headings are fixed; what goes under them is fre
 ### <theory subsections>
 ## Applications and examples
 ### <one subsection per application>
-## Sensitivity analysis               only when the topic has parameters or assumptions worth stressing
 ## Exercises
 ## References                         sources for data, images, history and theory
 ```
