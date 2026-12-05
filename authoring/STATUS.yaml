@@ -17,7 +17,7 @@ sections:
     state: in_progress
     topics:
       basic_probability_rules: planned
-      conditional_probability: planned
+      conditional_probability: validated
       random_variables: planned
       probability_distributions: planned
       limit_theorems: planned

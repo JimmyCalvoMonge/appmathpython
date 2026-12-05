@@ -1,0 +1,4 @@
+test,population,source,sensitivity_pct,sensitivity_ci_low_pct,sensitivity_ci_high_pct,specificity_pct,specificity_ci_low_pct,specificity_ci_high_pct,rate_per_1000,rate_note
+screening_digital_mammography,US women screened 2007-2013 (BCSC),Lehman et al. Radiology 2017,86.9,86.3,87.6,88.9,88.8,88.9,5.1,cancer detection rate per 1000 screens (lower bound on prevalence at screening)
+covid_rapid_antigen_asymptomatic,asymptomatic people (all settings),Dinnes et al. Cochrane 2025 CD013705.pub4,55.0,50.9,59.0,99.5,99.5,99.6,5.0,illustrative prevalence 0.5% used in the Cochrane summary
+covid_rapid_antigen_asymptomatic_no_exposure,asymptomatic people without known exposure,Dinnes et al. Cochrane 2025 CD013705.pub4,53.0,48.4,57.5,99.6,,,5.0,illustrative prevalence 0.5% used in the Cochrane summary
