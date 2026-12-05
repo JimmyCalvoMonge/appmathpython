@@ -18,7 +18,11 @@ parts:
   - caption: General Probability
     numbered: true
     chapters:
-      - file: src/probability/sample_notebook
+      - file: src/probability/basic_probability_rules
+      - file: src/probability/conditional_probability
+      - file: src/probability/random_variables
+      - file: src/probability/probability_distributions
+      - file: src/probability/limit_theorems
         
 
   - caption: Time Series Analysis

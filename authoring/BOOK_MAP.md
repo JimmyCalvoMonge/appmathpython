@@ -48,25 +48,28 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 
 ## 2. General Probability (`src/probability/`)
 
+**Fields covered**: science (screening tests, US births, Central Park weather, the NIST heat flow meter), engineering (Backblaze drive redundancy and failures, tolerance stack-up, acceptance sampling), data and business (random order codes, fraud alerts, life insurance pricing, NYC 311 requests, storm losses for an insurer).
+
+
 ### 2.1 Basic Probability Rules (`basic_probability_rules.ipynb`)
 - **Owns:** sample spaces and events, axioms, complement and inclusion–exclusion, counting (permutations, combinations), equally likely outcomes, simulation as a way to check a calculation.
-- **Story:** the Chevalier de Méré's dice problem and the 1654 Pascal–Fermat letters. The birthday problem, checked by simulation.
+- **Story and data:** main thread from data and engineering: collisions of random IDs (short order codes, coupon codes, hash values): how long can a code be before two customers get the same one? The birthday problem, solved by counting and checked by simulation. Reliability of a system with redundant parts (complement rule, inclusion–exclusion) as a second, engineering application. The Chevalier de Méré's dice problem and the 1654 Pascal–Fermat letters as a history box.
 
 ### 2.2 Conditional Probability (`conditional_probability.ipynb`)
 - **Owns:** conditional probability, multiplication rule, independence, law of total probability, Bayes' formula as a rule for updating (the inference framework is owned by Bayesian Analysis).
-- **Story:** medical screening tests and the base-rate fallacy, with real sensitivity and specificity figures. The Sally Clark case and the false independence assumption behind the "1 in 73 million" figure. Monty Hall, checked by simulation.
+- **Story and data:** main thread from science: medical screening tests and the base-rate fallacy, with real published sensitivity, specificity and prevalence figures (e.g. mammography or a COVID antigen test). A data and business application: fraud or spam alerts, where a 99% accurate model still raises mostly false alarms on rare events. History boxes: the Sally Clark case and the false independence assumption behind the "1 in 73 million" figure; Monty Hall, checked by simulation.
 
 ### 2.3 Random Variables (`random_variables.ipynb`)
 - **Owns:** discrete and continuous random variables, PMF, PDF, CDF, expectation, variance, functions of random variables, joint distributions, covariance, independence of random variables.
-- **Story:** the St. Petersburg paradox (a game with infinite expected value that nobody would pay much to play), and expected value in insurance pricing.
+- **Story and data:** main thread from data and business: pricing an insurance policy or a product warranty from expected cost and its variance (real published claim frequencies or failure rates). Joint distributions and covariance on a real two-variable example. The St. Petersburg paradox as a history box (a game with infinite expected value that nobody would pay much to play).
 
 ### 2.4 Probability Distributions (`probability_distributions.ipynb`)
 - **Owns:** Bernoulli, binomial, geometric, Poisson, uniform, exponential, normal, and a pointer to gamma and beta (owned by Bayesian Analysis); how each one arises from a mechanism; fitting a distribution to data and checking the fit.
-- **Story and data:** Bortkiewicz's 1898 data on Prussian soldiers killed by horse kicks (Poisson). Radioactive decay counts or time between failures (exponential). Quality control and defective parts (binomial).
+- **Story and data:** recent real data for each mechanism: arrivals per hour at a call center, website or 311 service (Poisson, data and business); time between failures of hard drives or machines, e.g. Backblaze drive data (exponential, engineering); defective parts in quality-control samples (binomial, engineering); a measurement error that is close to normal (science). Fit each and check the fit. Bortkiewicz's 1898 horse-kick data as a history box.
 
 ### 2.5 Law of Large Numbers and the Central Limit Theorem (`limit_theorems.ipynb`)
 - **Owns:** weak law of large numbers, Monte Carlo estimation and its error, the Central Limit Theorem, when the CLT fails (heavy tails, Cauchy).
-- **Story:** John Kerrich's 10,000 coin tosses while interned during World War II. Buffon's needle as an estimate of $\pi$. Why casinos and insurers can count on the law of large numbers. The Galton board.
+- **Story and data:** main thread from data and business: why insurers and casinos can count on the law of large numbers, and a Monte Carlo risk estimate (e.g. total claims or demand over a year) with its error shrinking like $1/\sqrt{n}$. The CLT on real skewed data (e.g. the simulated delivery times or real purchase amounts): sample means turn normal even when the data are not. When the CLT fails: heavy-tailed losses. History boxes: John Kerrich's 10,000 coin tosses while interned during World War II, Buffon's needle, the Galton board.
 
 ---
 
