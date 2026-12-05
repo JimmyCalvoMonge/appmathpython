@@ -14,7 +14,7 @@ sections:
       anova: validated
       correlation_and_regression: validated
   probability:
-    state: not_started
+    state: in_progress
     topics:
       basic_probability_rules: planned
       conditional_probability: planned
