@@ -40,3 +40,8 @@ exclude_patterns:
   - .claude/*
   - CLAUDE.md
   - "**/DATA_SOURCES.md"
+
+# Per-section sidebar logos (see _templates/navbar-logo.html)
+sphinx:
+  config:
+    templates_path: ["_templates"]
