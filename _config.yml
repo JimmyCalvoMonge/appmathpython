@@ -3,7 +3,7 @@
 
 title: Applied Math with Python
 author: Jimmy Calvo-Monge and Michael Abarca
-logo: pythonlogo.png
+logo: _static/logo_snake_integral.png
 
 # Force re-execution of notebooks on each build.
 # See https://jupyterbook.org/content/execute.html
