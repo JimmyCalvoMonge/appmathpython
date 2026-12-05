@@ -116,3 +116,7 @@ When a section is done, its entry in `_toc.yml` lists the topic notebooks in rea
 ```
 
 The placeholder `sample_notebook.ipynb` of that section is deleted at the same time.
+
+## Section logos
+
+Each section can have its own sidebar logo. Put a transparent PNG in `_static/logo_<section>.png` (same style as the book logo: white halo, transparent padding) and add the section's folder name to `section_logos` in `_templates/navbar-logo.html`. Sections without an entry show the book logo (`logo:` in `_config.yml`). After changing a logo, rebuild with `python3 book.py serve --clean`: a normal rebuild does not copy changed images.
