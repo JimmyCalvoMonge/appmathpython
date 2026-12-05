@@ -14,12 +14,12 @@ sections:
       anova: validated
       correlation_and_regression: validated
   probability:
-    state: in_progress
+    state: in_review
     topics:
       basic_probability_rules: validated
       conditional_probability: validated
       random_variables: validated
-      probability_distributions: planned
+      probability_distributions: validated
       limit_theorems: validated
   time_series: {state: not_started}
   bayesian: {state: not_started}

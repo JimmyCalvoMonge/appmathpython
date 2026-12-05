@@ -48,6 +48,9 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 
 ## 2. General Probability (`src/probability/`)
 
+**Fields covered**: science (screening tests, US births, Central Park weather, the NIST heat flow meter), engineering (Backblaze drive redundancy and failures, tolerance stack-up, acceptance sampling), data and business (random order codes, fraud alerts, life insurance pricing, NYC 311 requests, storm losses for an insurer).
+
+
 ### 2.1 Basic Probability Rules (`basic_probability_rules.ipynb`)
 - **Owns:** sample spaces and events, axioms, complement and inclusion–exclusion, counting (permutations, combinations), equally likely outcomes, simulation as a way to check a calculation.
 - **Story and data:** main thread from data and engineering: collisions of random IDs (short order codes, coupon codes, hash values): how long can a code be before two customers get the same one? The birthday problem, solved by counting and checked by simulation. Reliability of a system with redundant parts (complement rule, inclusion–exclusion) as a second, engineering application. The Chevalier de Méré's dice problem and the 1654 Pascal–Fermat letters as a history box.
