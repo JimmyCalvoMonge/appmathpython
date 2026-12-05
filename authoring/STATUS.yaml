@@ -16,7 +16,7 @@ sections:
   probability:
     state: in_progress
     topics:
-      basic_probability_rules: planned
+      basic_probability_rules: validated
       conditional_probability: validated
       random_variables: validated
       probability_distributions: planned
