@@ -36,7 +36,7 @@ import nbformat
 REPO = Path(__file__).resolve().parents[2]
 SKILL = REPO / ".claude/skills/humanizer"
 VOICE = REPO / "authoring/humanizer/jimmy_voice.json"
-REFERENCE = REPO / "src/optimization/gradient_descent.ipynb"
+REFERENCE = REPO / "src/09.Optimization/gradient_descent.ipynb"
 
 # Lexicon entries that name a technical term in this book. They are dropped from the
 # scan when they appear in their technical sense (checked by the nearby words).
@@ -177,7 +177,7 @@ def cmd_voice(_):
     clean = re.sub(r"\*\*([^*\n]+)\*\*", r"\1", text)
     samples = sorted((REPO / "authoring/voice_samples").glob("*.jimmy.md"))
     prof = t.build_voice([clean] + [f.read_text() for f in samples])
-    prof["_meta"]["source"] = ("src/optimization/gradient_descent.ipynb (markdown prose, written by Jimmy before AI tools) + "
+    prof["_meta"]["source"] = ("src/09.Optimization/gradient_descent.ipynb (markdown prose, written by Jimmy before AI tools) + "
                                + ", ".join(f"authoring/voice_samples/{f.name}" for f in samples))
     VOICE.parent.mkdir(parents=True, exist_ok=True)
     VOICE.write_text(json.dumps(prof, indent=2) + "\n")

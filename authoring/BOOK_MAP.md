@@ -8,7 +8,7 @@ Candidate stories and datasets are leads for the researcher. They are verified (
 
 ---
 
-## 1. General Statistics (`src/statistics/`)
+## 1. General Statistics (`src/01.Statistics/`)
 
 **Fields covered** (see "Three kinds of readers" in the style guide): science (air quality, NHANES, the vaccine trial, births), engineering (ceramic strength, screw machines, ozone calibration), data and business (ASOS online A/B tests in Hypothesis Testing).
 
@@ -46,7 +46,7 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 
 ---
 
-## 2. General Probability (`src/probability/`)
+## 2. General Probability (`src/02.Probability/`)
 
 **Fields covered**: science (screening tests, US births, Central Park weather, the NIST heat flow meter), engineering (Backblaze drive redundancy and failures, tolerance stack-up, acceptance sampling), data and business (random order codes, fraud alerts, life insurance pricing, NYC 311 requests, storm losses for an insurer).
 
@@ -73,93 +73,93 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 
 ---
 
-## 3. Time Series Analysis (`src/time_series/`)
+## 3. Time Series Analysis (`src/03.Time_Series/`)
 Topics: Stationarity and Trends · Autoregressive Models · Moving Average Models (and ARMA/ARIMA) · Seasonal Decomposition · Forecasting Techniques.
 - Owns ARMA/ARIMA and forecasting. Volatility models (GARCH) belong to Applications to Finance.
 
-## 4. Bayesian Analysis (`src/bayesian/`)
+## 4. Bayesian Analysis (`src/04.Bayesian_Analysis/`)
 Topics: Bayes' Theorem as Inference · Priors and Posteriors · Conjugate Priors · Markov Chain Monte Carlo · Bayesian Model Selection.
 - Bayes' formula itself is owned by 2.2; this section owns inference on parameters. Owns gamma and beta distributions. MCMC uses Markov chains from Stochastic Processes.
 
-## 5. Stochastic Processes (`src/stochastic_proc/`)
+## 5. Stochastic Processes (`src/05.Stochastic_Processes/`)
 Topics: Markov Chains · Poisson Processes · Brownian Motion · Stochastic Differential Equations · Applications of Stochastic Models.
 - Owns Markov chains (used by Bayesian MCMC and Reinforcement Learning) and geometric Brownian motion (used by option pricing in Finance).
 
-## 6. Non-Parametric Statistics (`src/non_param_stats/`)
+## 6. Non-Parametric Statistics (`src/06.Non_Parametric_Statistics/`)
 Topics: Rank-Based Tests · Kernel Density Estimation · Non-Parametric Regression · Resampling Methods (bootstrap, permutation tests) · Applications in Non-Normal Data.
 - Owns the bootstrap.
 
-## 7. General Numerical Methods (`src/num_methods/`)
+## 7. General Numerical Methods (`src/07.Numerical_Methods/`)
 Topics: Root-Finding Techniques · Numerical Integration · Numerical Differentiation · Error Analysis (floating point, conditioning) · Adaptive Algorithms.
 - Owns Newton-Raphson (Gradient Descent cross-references it), finite differences (used for gradient checks in AI tips throughout the book) and floating-point error.
 
-## 8. Numerical Linear Algebra (`src/num_linear_algebra/`)
+## 8. Numerical Linear Algebra (`src/08.Numerical_Linear_Algebra/`)
 Topics: Matrix Decompositions (LU, QR, Cholesky, SVD) · Iterative Solvers · Eigenvalue Problems · Sparse Matrix Techniques · Stability in Computations.
 - Owns the SVD as an algorithm. Dimensionality Reduction owns its use for low-rank approximation.
 
-## 9. Optimization (`src/optimization/`)
+## 9. Optimization (`src/09.Optimization/`)
 Topics: Linear Programming (complete the existing skeleton) · Nonlinear Programming · Convex Optimization · Integer Programming · Gradient Descent (complete the existing notebook: fix typos and write "Other variations, more algorithms").
 - Gradient Descent owns SGD, mini-batch, momentum, and adaptive methods (AdaGrad, RMSProp, Adam). Deep Learning's optimization topic covers training practice and cross-references these.
 - Owns integer programming. Operations Research owns modeling real problems and cross-references these methods.
 
-## 10. Ordinary Differential Equations (`src/odes/`)
+## 10. Ordinary Differential Equations (`src/10.ODEs/`)
 Topics: Initial Value Problems · Boundary Value Problems · Numerical Methods for ODEs · Stability Analysis · Systems of ODEs.
 
-## 11. Partial Differential Equations (`src/pdes/`)
+## 11. Partial Differential Equations (`src/11.PDEs/`)
 Topics: Classification of PDEs · Analytical Solutions · Finite Difference Methods · Finite Element Methods · Applications of PDEs.
 - Owns FEM. Applications to Physics uses it for structural analysis.
 
-## 12. Classification Models in Machine Learning (`src/classification_ml/`)
+## 12. Classification Models in Machine Learning (`src/12.Classification_ML/`)
 Topics: Logistic Regression · Decision Trees · Support Vector Machines · Neural Networks for Classification · Ensemble Methods · Performance Metrics.
 - Owns logistic regression as a model (Gradient Descent uses it as an optimization example).
 
-## 13. Regression Models in Machine Learning (`src/regression_ml/`)
+## 13. Regression Models in Machine Learning (`src/13.Regression_ML/`)
 Topics: Multiple Linear Regression · Polynomial Regression and Basis Functions · Ridge and Lasso Regression · Nonlinear Regression and Curve Fitting · Model Evaluation Techniques.
 - Simple linear regression and its inference are owned by 1.5.
 
-## 14. Deep Learning (`src/deep_learning/`)
+## 14. Deep Learning (`src/14.Deep_Learning/`)
 Topics: Neural Network Architectures (and backpropagation) · Convolutional Neural Networks · Recurrent Neural Networks · Optimization in Deep Learning · Regularization and Generalization.
 - GANs are owned by Generative AI. Transformers are owned by NLP.
 
-## 15. Reinforcement Learning (`src/reinforcement_learn/`)
+## 15. Reinforcement Learning (`src/15.Reinforcement_Learning/`)
 Topics: Markov Decision Processes · Q-Learning · Policy Gradient Methods · Deep Reinforcement Learning · Applications in Game AI.
 
-## 16. Clustering Theory (`src/clustering/`)
+## 16. Clustering Theory (`src/16.Clustering/`)
 Topics: K-Means Clustering · Hierarchical Clustering · Density-Based Clustering · Model-Based Clustering (Gaussian mixtures, EM) · Cluster Validation.
 
-## 17. Dimensionality Reduction Techniques (`src/dim_reduction/`)
+## 17. Dimensionality Reduction Techniques (`src/17.Dimensionality_Reduction/`)
 Topics: Principal Component Analysis · Low-Rank Approximation with the SVD · t-SNE and UMAP · Feature Selection Methods · Applications in High-Dimensional Data.
 
-## 18. Information Theory (`src/information_theory/`)
+## 18. Information Theory (`src/18.Information_Theory/`)
 Topics: Entropy and Mutual Information · Shannon's Theorems · Data Compression · Information Channels · Applications in Machine Learning (cross-entropy, KL divergence).
 
-## 19. Graph Theory and Network Analysis (`src/graph_theory/`)
+## 19. Graph Theory and Network Analysis (`src/19.Graph_Theory/`)
 Topics: Graph Representations · Graph Algorithms · Centrality Measures · Community Detection · Applications in Network Science.
 
-## 20. Game Theory (`src/game_theory/`)
+## 20. Game Theory (`src/20.Game_Theory/`)
 Topics: Nash Equilibria · Zero-Sum Games · Cooperative Games · Evolutionary Game Theory · Applications in Economics.
 
-## 21. Fourier Analysis (`src/fourier/`)
+## 21. Fourier Analysis (`src/21.Fourier_Analysis/`)
 Topics: Fourier Series · Fourier Transform · Discrete Fourier Transform · Fast Fourier Transform · Applications in Signal Processing.
 
-## 22. Natural Language Processing (`src/nlp/`)
+## 22. Natural Language Processing (`src/22.NLP/`)
 Topics: Text Preprocessing · Word Embeddings · Sequence Models · Transformer Architectures · Applications in NLP.
 - Owns attention and transformers.
 
-## 23. Generative Artificial Intelligence (`src/generative/`)
+## 23. Generative Artificial Intelligence (`src/23.Generative_AI/`)
 Topics: Variational Autoencoders · Generative Adversarial Networks · Diffusion Models · Text-to-Image Models · Ethical Considerations.
 
-## 24. Operations Research (`src/operations_research/`)
+## 24. Operations Research (`src/24.Operations_Research/`)
 Topics: Optimization Models (formulating real problems) · Queuing Theory · Simulation Methods · Supply Chain Optimization · Decision Analysis.
 
-## 25. Scientific Computing (`src/scientific_computing/`)
+## 25. Scientific Computing (`src/25.Scientific_Computing/`)
 Topics: Numerical Simulations · High-Performance Computing · Parallel Algorithms · Visualization Techniques · Applications in Science.
 
-## 26. Applications to Biology and Epidemiology (`src/app_biology/`)
+## 26. Applications to Biology and Epidemiology (`src/26.Applications_Biology/`)
 Topics: Population Dynamics · Disease Modeling · Bioinformatics Algorithms · Statistical Genetics · Computational Neuroscience.
 
-## 27. Applications to Finance (`src/app_finance/`)
+## 27. Applications to Finance (`src/27.Applications_Finance/`)
 Topics: Portfolio Optimization · Risk Management · Option Pricing Models · Algorithmic Trading · Financial Time Series Analysis (volatility, GARCH).
 
-## 28. Applications to Material Science and Physics (`src/app_physics/`)
+## 28. Applications to Material Science and Physics (`src/28.Applications_Physics/`)
 Topics: Molecular Dynamics Simulations · Computational Quantum Mechanics · Finite Element Analysis of Structures · Phase Field Modeling · Applications in Condensed Matter Physics.

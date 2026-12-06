@@ -4,8 +4,9 @@ Technical rules for every topic notebook. `STYLE_GUIDE.md` covers the voice; thi
 
 ## Files and names
 
-- One notebook per topic: `src/<section>/<topic_slug>.ipynb`, with a lowercase slug (`hypothesis_testing.ipynb`).
-- Data files live in `src/<section>/data/`. Images live in `_static/<section>/`.
+- Section folders are numbered in book order: `src/01.Statistics/`, `src/02.Probability/`, …, as listed in each section heading of `BOOK_MAP.md`. Elsewhere (briefs, reviews, `STATUS.yaml`, `_static/<section>/` images) a section keeps its short slug (`statistics`, `probability`), so `<section folder>` below means the numbered folder and `<section>` the slug.
+- One notebook per topic: `src/<section folder>/<topic_slug>.ipynb`, with a lowercase slug (`hypothesis_testing.ipynb`).
+- Data files live in `src/<section folder>/data/`. Images live in `_static/<section>/`.
 - Notebooks use the `appmath` kernel (the `.venv` described in `PLAN.md`).
 
 ## Notebook skeleton
@@ -94,7 +95,7 @@ A callout can have a more specific title after the emoji, for example `🌍 Real
 
 ## Data
 
-- Real datasets with a clear license or in the public domain. Record every dataset in `src/<section>/data/DATA_SOURCES.md`: file, origin URL, author or institution, license, and what the columns mean.
+- Real datasets with a clear license or in the public domain. Record every dataset in `src/<section folder>/data/DATA_SOURCES.md`: file, origin URL, author or institution, license, and what the columns mean.
 - Store files under 1 MB in the repository. Larger data is downloaded at run time from a stable URL.
 - Read data with a relative path from the notebook: `pd.read_csv("./data/<file>.csv")`.
 
@@ -111,8 +112,8 @@ When a section is done, its entry in `_toc.yml` lists the topic notebooks in rea
   - caption: General Statistics
     numbered: true
     chapters:
-      - file: src/statistics/descriptive_statistics
-      - file: src/statistics/inferential_statistics
+      - file: src/01.Statistics/descriptive_statistics
+      - file: src/01.Statistics/inferential_statistics
 ```
 
 The placeholder `sample_notebook.ipynb` of that section is deleted at the same time.

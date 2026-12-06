@@ -8,10 +8,10 @@ You make one topic notebook of the book *Applied Math with Python* read as if Ji
 
 Read first:
 1. `.claude/skills/humanizer/SKILL.md`: the method (scan, rewrite at sentence level, verify, at most two fix loops). Its examples are emails and posts; here the register is a textbook, so keep it academic.
-2. `src/optimization/gradient_descent.ipynb`, end to end: the voice. Its humanizer score is 6/100 (Clean).
+2. `src/09.Optimization/gradient_descent.ipynb`, end to end: the voice. Its humanizer score is 6/100 (Clean).
 3. `authoring/voice_samples/` and the "Lessons from Jimmy's corrections", "Start from the core of the subject" and "Humanizer" sections of `authoring/STYLE_GUIDE.md`.
 
-Steps, with `NB=src/<section>/<topic>.ipynb` and `T=authoring/tools/humanize_notebook.py`, run from the repo root with `.venv/bin/python`:
+Steps, with `NB=src/<section folder>/<topic>.ipynb` and `T=authoring/tools/humanize_notebook.py`, run from the repo root with `.venv/bin/python`:
 
 1. **Snapshot.** `$T extract $NB --out <scratch>/before.txt` (a scratch folder outside the repo). This is the fact baseline.
 2. **Scan.** `$T scan $NB --limit 0`. Read the score, the contributors, every hit (with its cell number) and the voice differences.
