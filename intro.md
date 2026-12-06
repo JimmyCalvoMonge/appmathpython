@@ -4,7 +4,7 @@ Welcome to this learning journey! It seems you are interested in two main topics
 
 ## Why we wrote this book
 
-We are two applied mathematicians who love using Python as a tool to solve applied math problems. Over the years we have studied and used (in our work and research) many wonderful mathematics textbooks, and many wonderful programming tutorials. We have found that not a lot of resources combine the two, and it is not often that you can find one place that covers applied mathematics *comprehensively* and also shows you, with code and real examples, how to use it on problems inspired by real science, engineering and data analysis. With all this in mind we decided to embark on the journey of writing this book, so that it can serve as a knowledge base for all the practitioners interested in strengthening their skills in these very useful subjects.
+We are two applied mathematicians who love using Python as a tool to solve applied math problems. Over the years we have studied and used (in our work and research) many wonderful mathematics textbooks, and many wonderful programming tutorials. We have found that not a lot of resources combine the two, and it is not often that you can find one place that covers applied mathematics *comprehensively* and also shows you, with code and multiple examples, how to use it on problems inspired by real science, engineering and data analysis. With all this in mind we decided to embark on the journey of writing this book, so that it can serve as a knowledge base for all the practitioners interested in strengthening their skills in these very useful subjects.
 
 ::::{grid} 1 1 3 3
 :gutter: 3
@@ -18,7 +18,7 @@ Small, readable Python functions that compute each method by hand, then a compar
 :::
 
 :::{grid-item-card} 🌍 The real world
-Every topic is built around real data and a real question: can we predict, how wrong will we be, is this difference real or just noise, and what happens when the assumptions fail? We asked ourselves: who can use applied mathematics in their daily work? Surprisingly many people, but mainly scientists, engineers and data professionals. So we look for meaningful examples for each path: some interesting from a scientific point of view, some from engineering, and some you may perfectly well find in your real (corporate?) job.
+Every topic is built around real data and real questions that professionals find in their work: data analysis, making predictions, modeling real world phenomena, understanding how systems interact with each other and hot they behave and much more. Who uses applied mathematics in their daily work you may think? Surprisingly many people, mainly scientists, engineers and data professionals, where directly or indirectly these math concepts play a key role in their daily problems and challenges. So we look for meaningful examples for each path: some interesting from a scientific point of view, some from engineering, and some you may perfectly well find in your real (corporate?) job.
 :::
 ::::
 
@@ -28,9 +28,9 @@ Let's be honest: today almost anyone can get a foot into a field that requires m
 
 Someone who masters applied math and coding, and directs an AI to work with these concepts on real-world problems, can do much more. AI, in our opinion, forces us to gain expertise in the subjects we work in: it pushes us to think more critically and to master the context in which we use it. [This article](https://ericbrown.com/trust-but-verify-the-need-for-critical-thinking-with-ai/) resonates with our view, and we recommend you read it!
 
-Even if you don't read the whole book and just want to use it as *context* for your AI coding sessions, that's fine! Another goal of ours is to create easy to follow, human-readable, comprehensive and verified content that can be used by humans and AI agents alike.
+Even if you don't read the whole book and just want to use it as *context* for your AI coding sessions, that's fine! Another goal of ours is to create easy to follow, human-readable, comprehensive and verified content that can be used by humans and AI agents alike!
 
-This book wants to make you an expert, or at least give you the tools to become one. Along the way you will find **🤖 AI tip** boxes that suggest a concrete prompt to try with your favourite assistant, what to look for in its answer, and, most importantly, how to **check** that answer with the code in the notebook. AI is a great colleague. Our job is to teach you enough to know when it is wrong. 😉
+This book wants to make you an expert, or at least give you the tools to become one. Along the way you will find **🤖 AI tip** boxes that suggest a concrete prompt to try with your favourite assistant, what to look for in its answer, and, most importantly, how to **check** that answer with the code in the notebook. AI is a great colleague. Our job is to teach you enough to know when it may be wrong. 😉
 
 ## How to read this book
 

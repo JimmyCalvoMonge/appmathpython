@@ -121,6 +121,7 @@ The code computes things. It is part of the explanation, not decoration.
 - Simple, but not naive: vectorize with numpy when it makes the code clearer and faster; avoid classes, configuration objects and defensive checks the topic does not need.
 - Every plot has a title or labels that say what it shows. Use `np.random.default_rng(seed)` for anything random so the outputs are reproducible.
 - Print results in a readable form (f-strings with sensible rounding), and interpret them in the next markdown cell.
+- **Show the data before summarizing it.** Whenever we load a dataset into a pandas DataFrame, display its first rows (`df.head(10)`, 5 to 10 rows) right after loading it, and say in the text what one row is and what each column means. The reader has to *see* the shape of the data before any formula. Use `df.describe()` at least once in a chapter that works with a table, and compare it with the summaries we compute by hand (Jimmy's request on *Descriptive Statistics*).
 
 ## Real-world material
 
@@ -166,6 +167,7 @@ Jimmy rewrote two of our drafts by hand (`authoring/voice_samples/`: each `*.dra
 8. **Clarifying repetition is fine.** A second, more specific version of a question ("What is the correct measure to use to answer a specific question on our data?") helps the reader. Do not cut it as redundancy.
 9. **Point to outside reading we agree with**, with a link and one line on why ("This article resonates with our opinion on that and we recommend you read it!").
 10. **Applications are applied.** Everything under `## Applications and examples` answers a concrete question someone at work would ask, on real data or a real-world setting, and ends in a decision or a number they would use. A derivation, an approximation law, a generalization of a theorem or a "what if the assumption changes" analysis is theory, even when it uses real data: it goes under `## Let's review the theory`. (Jimmy moved "The square-root law" to the theory and replaced "What if birthdays are not equally likely?" with a business example in *Basic Probability Rules*.)
+11. **Look at the data first.** Display the first rows of every dataset as soon as it is loaded, with a word on why: we want to see the shape of the data, its columns, units and types, before computing anything (see "Code").
 
 **Learn the habits, not the phrases.** Jimmy's exact words ("an important lesson we want to convey in this chapter", "Picture this scenario", "in our opinion") turn into tics when repeated. Use each exact phrasing at most once per chapter and vary the rest, and keep the habits moderate: a chapter with an aside or an opinion in every paragraph reads as a parody.
 
