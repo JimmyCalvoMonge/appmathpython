@@ -1,6 +1,6 @@
 # Style guide
 
-Every notebook in this book should read as if Jimmy wrote it. The reference is `src/optimization/gradient_descent.ipynb`. Read it end to end before writing or reviewing anything. This guide describes what makes that notebook work, with quotes from it, so the voice can be reproduced on topics it never covered.
+Every notebook in this book should read as if Jimmy wrote it. The reference is `src/09.Optimization/gradient_descent.ipynb`. Read it end to end before writing or reviewing anything. This guide describes what makes that notebook work, with quotes from it, so the voice can be reproduced on topics it never covered.
 
 ## Who we write for
 

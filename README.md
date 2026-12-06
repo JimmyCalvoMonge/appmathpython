@@ -46,7 +46,7 @@ In practice, that means each notebook:
 - is honest when our results disagree with a library or a published value, and explains why;
 - has **🧠 Learning bubbles** for side explanations, **🌍 Real world** boxes for the stories behind the data, short history boxes on where the ideas came from, and **exercises** at the end.
 
-The reference for the book's voice is the [Gradient Descent](src/optimization/gradient_descent.ipynb) notebook, written by Jimmy as a professor explaining things to his students.
+The reference for the book's voice is the [Gradient Descent](src/09.Optimization/gradient_descent.ipynb) notebook, written by Jimmy as a professor explaining things to his students.
 
 ## What is inside
 

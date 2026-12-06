@@ -6,7 +6,7 @@
     "words": 4856,
     "sentences": 231,
     "notes": "Measurements only, no sentences from the samples (the most common opening words are the only words kept). Made by scripts/tells.py fingerprint; used by match.",
-    "source": "src/optimization/gradient_descent.ipynb (markdown prose, written by Jimmy before AI tools) + authoring/voice_samples/book_intro.jimmy.md, authoring/voice_samples/descriptive_statistics_opening.jimmy.md"
+    "source": "src/09.Optimization/gradient_descent.ipynb (markdown prose, written by Jimmy before AI tools) + authoring/voice_samples/book_intro.jimmy.md, authoring/voice_samples/descriptive_statistics_opening.jimmy.md"
   },
   "sentence": {
     "mean": 20.0,

@@ -1,7 +1,7 @@
 """Automated checks for a topic notebook (step 3 of the pipeline in PLAN.md).
 
 Usage:
-    .venv/bin/python authoring/tools/check_notebook.py src/statistics/anova.ipynb [--no-execute] [--no-links]
+    .venv/bin/python authoring/tools/check_notebook.py src/01.Statistics/anova.ipynb [--no-execute] [--no-links]
 
 Checks, in order:
   1. Execute every cell in a fresh `appmath` kernel and save the outputs into the notebook.

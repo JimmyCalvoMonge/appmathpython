@@ -8,176 +8,176 @@ parts:
   - caption: General Statistics
     numbered: true
     chapters:
-      - file: src/statistics/descriptive_statistics
-      - file: src/statistics/inferential_statistics
-      - file: src/statistics/hypothesis_testing
-      - file: src/statistics/anova
-      - file: src/statistics/correlation_and_regression
+      - file: src/01.Statistics/descriptive_statistics
+      - file: src/01.Statistics/inferential_statistics
+      - file: src/01.Statistics/hypothesis_testing
+      - file: src/01.Statistics/anova
+      - file: src/01.Statistics/correlation_and_regression
         
 
   - caption: General Probability
     numbered: true
     chapters:
-      - file: src/probability/basic_probability_rules
-      - file: src/probability/conditional_probability
-      - file: src/probability/random_variables
-      - file: src/probability/probability_distributions
-      - file: src/probability/limit_theorems
+      - file: src/02.Probability/basic_probability_rules
+      - file: src/02.Probability/conditional_probability
+      - file: src/02.Probability/random_variables
+      - file: src/02.Probability/probability_distributions
+      - file: src/02.Probability/limit_theorems
         
 
   - caption: Time Series Analysis
     numbered: true
     chapters:
-      - file: src/time_series/sample_notebook
+      - file: src/03.Time_Series/sample_notebook
 
 
   - caption: Bayesian Analysis
     numbered: true
     chapters:
-      - file: src/bayesian/sample_notebook
+      - file: src/04.Bayesian_Analysis/sample_notebook
 
 
   - caption: Stochastic Processes
     numbered: true
     chapters:
-      - file: src/stochastic_proc/sample_notebook
+      - file: src/05.Stochastic_Processes/sample_notebook
 
 
   - caption: Non-Parametric Statistics
     numbered: true
     chapters:
-      - file: src/non_param_stats/sample_notebook
+      - file: src/06.Non_Parametric_Statistics/sample_notebook
 
 
   - caption: General Numerical Methods
     numbered: true
     chapters:
-      - file: src/num_methods/sample_notebook
+      - file: src/07.Numerical_Methods/sample_notebook
 
 
   - caption: Numerical Linear Algebra
     numbered: true
     chapters:
-      - file: src/num_linear_algebra/sample_notebook
+      - file: src/08.Numerical_Linear_Algebra/sample_notebook
 
 
   - caption: Optimization
     numbered: true
     chapters:
-      - file: src/optimization/sample_notebook
-      - file: src/optimization/linear_programming
-      - file: src/optimization/gradient_descent
+      - file: src/09.Optimization/sample_notebook
+      - file: src/09.Optimization/linear_programming
+      - file: src/09.Optimization/gradient_descent
 
 
   - caption: Ordinary Differential Equations
     numbered: true
     chapters:
-      - file: src/odes/sample_notebook
+      - file: src/10.ODEs/sample_notebook
 
 
   - caption: Partial Differential Equations
     numbered: true
     chapters:
-      - file: src/pdes/sample_notebook
+      - file: src/11.PDEs/sample_notebook
 
 
   - caption: Classification Models in Machine Learning
     numbered: true
     chapters:
-      - file: src/classification_ml/sample_notebook
+      - file: src/12.Classification_ML/sample_notebook
 
 
   - caption: Regression Models in Machine Learning
     numbered: true
     chapters:
-      - file: src/regression_ml/sample_notebook
+      - file: src/13.Regression_ML/sample_notebook
 
 
   - caption: Deep Learning
     numbered: true
     chapters:
-      - file: src/deep_learning/sample_notebook
+      - file: src/14.Deep_Learning/sample_notebook
 
 
   - caption: Reinforcement Learning
     numbered: true
     chapters:
-      - file: src/reinforcement_learn/sample_notebook
+      - file: src/15.Reinforcement_Learning/sample_notebook
 
 
   - caption: Clustering Theory
     numbered: true
     chapters:
-      - file: src/clustering/sample_notebook
+      - file: src/16.Clustering/sample_notebook
 
 
   - caption: Dimensionality Reduction Techniques
     numbered: true
     chapters:
-      - file: src/dim_reduction/sample_notebook
+      - file: src/17.Dimensionality_Reduction/sample_notebook
 
 
   - caption: Information Theory
     numbered: true
     chapters:
-      - file: src/information_theory/sample_notebook
+      - file: src/18.Information_Theory/sample_notebook
 
 
   - caption: Graph Theory and Network Analysis
     numbered: true
     chapters:
-      - file: src/graph_theory/sample_notebook
+      - file: src/19.Graph_Theory/sample_notebook
 
 
   - caption: Game Theory
     numbered: true
     chapters:
-      - file: src/game_theory/sample_notebook
+      - file: src/20.Game_Theory/sample_notebook
 
 
   - caption: Fourier Analysis
     numbered: true
     chapters:
-      - file: src/fourier/sample_notebook
+      - file: src/21.Fourier_Analysis/sample_notebook
 
 
   - caption: Natural Language Processing
     numbered: true
     chapters:
-      - file: src/nlp/sample_notebook
+      - file: src/22.NLP/sample_notebook
 
 
   - caption: Generative Artificial Intelligence
     numbered: true
     chapters:
-      - file: src/generative/sample_notebook
+      - file: src/23.Generative_AI/sample_notebook
 
 
   - caption: Operations Research
     numbered: true
     chapters:
-      - file: src/operations_research/sample_notebook
+      - file: src/24.Operations_Research/sample_notebook
 
 
   - caption: Scientific Computing
     numbered: true
     chapters:
-      - file: src/scientific_computing/sample_notebook
+      - file: src/25.Scientific_Computing/sample_notebook
 
 
   - caption: Applications to Biology and Epidemiology
     numbered: true
     chapters:
-      - file: src/app_biology/sample_notebook
+      - file: src/26.Applications_Biology/sample_notebook
 
 
   - caption: Applications to Finance
     numbered: true
     chapters:
-      - file: src/app_finance/sample_notebook
+      - file: src/27.Applications_Finance/sample_notebook
 
 
   - caption: Applications to Material Science and Physics
     numbered: true
     chapters:
-      - file: src/app_physics/sample_notebook
+      - file: src/28.Applications_Physics/sample_notebook

@@ -6,7 +6,7 @@ tools: Read, Write, Glob, Grep
 
 You review one topic notebook of the book *Applied Math with Python* for how it reads. You did not write it. Read it twice: once as Jimmy, the author whose voice it must match, and once as the target reader, a science or engineering professional meeting this topic properly for the first time.
 
-Read first: `src/optimization/gradient_descent.ipynb` end to end (the reference voice), `authoring/STYLE_GUIDE.md`, `authoring/CONVENTIONS.md` (callout rules), and the topic's entry in `authoring/BOOK_MAP.md`. Then the notebook `src/<section>/<topic>.ipynb`. Run `.venv/bin/python authoring/tools/humanize_notebook.py scan src/<section>/<topic>.ipynb --limit 0` and use its hits and voice differences as evidence, but judge every one by reading: a hit is a prompt to look, not a finding by itself.
+Read first: `src/09.Optimization/gradient_descent.ipynb` end to end (the reference voice), `authoring/STYLE_GUIDE.md`, `authoring/CONVENTIONS.md` (callout rules), and the topic's entry in `authoring/BOOK_MAP.md`. Then the notebook `src/<section folder>/<topic>.ipynb`. Run `.venv/bin/python authoring/tools/humanize_notebook.py scan src/<section folder>/<topic>.ipynb --limit 0` and use its hits and voice differences as evidence, but judge every one by reading: a hit is a prompt to look, not a finding by itself.
 
 Check:
 1. **Voice.** Would a reader who knows Jimmy's Gradient Descent notebook believe he wrote this? Flag every sentence or paragraph that sounds machine-written: banned patterns from the style guide, generic phrasing, padded sentences, summaries of what was just said, bullet lists where prose belongs, uniform paragraph rhythm, enthusiasm without content.
