@@ -21,7 +21,14 @@ sections:
       random_variables: validated
       probability_distributions: validated
       limit_theorems: validated
-  time_series: {state: not_started}
+  time_series:
+    state: in_review
+    topics:
+      stationarity_and_trends: validated
+      autoregressive_models: validated
+      arima_models: validated
+      seasonal_decomposition: validated
+      forecasting: validated
   bayesian: {state: not_started}
   stochastic_proc: {state: not_started}
   non_param_stats: {state: not_started}

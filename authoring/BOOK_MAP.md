@@ -74,8 +74,35 @@ Readers arrive here first. Each topic recalls the probability it uses in a learn
 ---
 
 ## 3. Time Series Analysis (`src/03.Time_Series/`)
-Topics: Stationarity and Trends · Autoregressive Models · Moving Average Models (and ARMA/ARIMA) · Seasonal Decomposition · Forecasting Techniques.
-- Owns ARMA/ARIMA and forecasting. Volatility models (GARCH) belong to Applications to Finance.
+
+**Fields covered**: science (Mauna Loa CO₂, temperature records), engineering (electricity load on the grid), data and business (retail sales, bike-share trips, fuel prices, demand forecasting). Each topic's main thread is recent real data; Yule's sunspots, Box and Jenkins' airline passengers and the M competitions are history boxes.
+
+Owns ARMA/ARIMA and forecasting. Volatility models (GARCH) belong to Applications to Finance. Every topic loads a real series and shows its first rows; applications end in a decision or a number (STYLE_GUIDE lessons 10 and 11).
+
+### 3.1 Stationarity and Trends (`stationarity_and_trends.ipynb`)
+- **Prerequisites:** 1.5 (least squares), 2.3 (expectation, variance, covariance).
+- **Owns:** what a time series is, time plots, trend, the autocovariance and autocorrelation functions (ACF), weak stationarity, white noise and the random walk, detrending by regression, differencing, log transforms, unit-root tests (ADF, KPSS) as tools with their hypotheses stated, spurious regression.
+- **Story and data:** main thread from science: the Mauna Loa CO₂ record (NOAA, public domain): is the rise accelerating, and what is left once the trend is removed? A data and business application on a trending economic series (e.g. the e-commerce share of US retail, Census/FRED): is the growth a trend or a random walk, and what does that change for a planner? Spurious regression between two unrelated trending series as the failure mode. Keeling's measurements as a history box.
+
+### 3.2 Autoregressive Models (`autoregressive_models.ipynb`)
+- **Prerequisites:** 3.1.
+- **Owns:** AR(1) and AR(p), the stationarity condition, the ACF and PACF of an AR process, fitting by least squares and Yule–Walker, choosing p (PACF, AIC), residual checks (Ljung–Box), one-step prediction.
+- **Story and data:** main thread from engineering: hourly or daily electricity demand on a US grid (EIA, public domain): how much does today's load tell us about tomorrow's? A data and business application on a persistent series (e.g. weekly unemployment claims, FRED/DOL), ending in a forecast someone would use. Yule's 1927 sunspot model as a history box (the first AR model).
+
+### 3.3 Moving Average Models and ARIMA (`arima_models.ipynb`)
+- **Prerequisites:** 3.2.
+- **Owns:** MA(q) and its ACF, invertibility, ARMA(p, q), integration and ARIMA(p, d, q), the Box–Jenkins cycle (identify, estimate, check, forecast), fitting with `statsmodels`, AIC comparison, residual diagnostics, overfitting.
+- **Story and data:** main thread from data and business: weekly US retail gasoline prices (EIA, public domain): can last weeks' prices and shocks predict next week's, and how sure are we? A science or engineering second application (e.g. a sensor or temperature series with MA structure). Box and Jenkins' airline passengers as a history box.
+
+### 3.4 Seasonal Decomposition (`seasonal_decomposition.ipynb`)
+- **Prerequisites:** 3.1.
+- **Owns:** seasonality and its period, additive vs multiplicative models, classical decomposition with moving averages, STL, seasonal adjustment (and what official agencies do, X-13 as a pointer), multiple seasonalities, structural breaks.
+- **Story and data:** main thread from data and business: NYC Citi Bike monthly or daily trips (NYC open data): how much of the growth is real once summer is removed, and what did 2020 break? Monthly US retail sales (Census) seasonally adjusted vs not, as the official-statistics application. A science example of a seasonal cycle (temperature or the CO₂ annual cycle).
+
+### 3.5 Forecasting Techniques (`forecasting.ipynb`)
+- **Prerequisites:** 3.3, 3.4.
+- **Owns:** baselines (naive, seasonal naive, mean), exponential smoothing (simple, Holt, Holt–Winters), seasonal ARIMA, prediction intervals and their coverage, train/test splits in time, rolling-origin backtesting, error metrics (MAE, RMSE, MAPE, MASE), choosing a model by backtest, why simple methods are hard to beat.
+- **Story and data:** main thread from data and business: forecasting demand (e.g. daily electricity load or retail sales) to decide how much capacity or stock to plan, with the decision and its cost at the end. An engineering application on the grid (day-ahead load forecast and its error). The M competitions (Makridakis; M5 on Walmart sales) as a history box.
 
 ## 4. Bayesian Analysis (`src/04.Bayesian_Analysis/`)
 Topics: Bayes' Theorem as Inference · Priors and Posteriors · Conjugate Priors · Markov Chain Monte Carlo · Bayesian Model Selection.
