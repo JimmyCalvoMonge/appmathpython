@@ -28,7 +28,7 @@ parts:
   - caption: Time Series Analysis
     numbered: true
     chapters:
-      - file: src/03.Time_Series/sample_notebook
+      - file: src/03.Time_Series/autoregressive_models
 
 
   - caption: Bayesian Analysis

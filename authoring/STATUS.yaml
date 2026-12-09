@@ -25,7 +25,7 @@ sections:
     state: in_progress
     topics:
       stationarity_and_trends: planned
-      autoregressive_models: planned
+      autoregressive_models: validated
       arima_models: planned
       seasonal_decomposition: planned
       forecasting: planned
