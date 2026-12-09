@@ -26,7 +26,7 @@ sections:
     topics:
       stationarity_and_trends: planned
       autoregressive_models: validated
-      arima_models: planned
+      arima_models: validated
       seasonal_decomposition: planned
       forecasting: planned
   bayesian: {state: not_started}
