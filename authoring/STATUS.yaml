@@ -22,12 +22,12 @@ sections:
       probability_distributions: validated
       limit_theorems: validated
   time_series:
-    state: in_progress
+    state: in_review
     topics:
       stationarity_and_trends: validated
       autoregressive_models: validated
       arima_models: validated
-      seasonal_decomposition: planned
+      seasonal_decomposition: validated
       forecasting: validated
   bayesian: {state: not_started}
   stochastic_proc: {state: not_started}

@@ -47,6 +47,8 @@
 - Columns: `date` (YYYY-MM-DD); bicycles counted per day (both directions) on `manhattan_bridge_bikes` (counter 100062893), `williamsburg_bridge_bikes` (100009427), `queensboro_bridge_bikes` (100009428, Ed Koch Queensboro shared path), `brooklyn_bridge_promenade_bikes` (100010022, old shared walkway path), `brooklyn_bridge_roadway_lane_bikes` (300020241, protected roadway lane opened 2021-09-14).
 - Cleaning: days with fewer than 96 fifteen-minute records (partial days, outages) set to empty. Nothing else changed.
 
+- **Known gaps:** no rows for 329 days before 2013-12-03 (the Williamsburg counter starts 2013-12-04); the Brooklyn Bridge promenade counter reports exactly 0 every day from 2014-09-14 to 2014-12-01 (an outage, not real zeros); the roadway lane counter's first complete day is 2021-09-15.
+
 ## us_retail_sales_sa_vs_nsa_monthly.csv (topic: seasonal_decomposition)
 - Origin: U.S. Census Bureau, Monthly Retail Trade Survey (MARTS), "Retail sales, total (excluding food services)", via FRED series RSXFSN (not seasonally adjusted) and RSXFS (seasonally adjusted), https://fred.stlouisfed.org/series/RSXFSN , https://fred.stlouisfed.org/series/RSXFS ; Census source https://www.census.gov/retail/index.html . Downloaded 2026-12-09.
 - Author/institution: U.S. Census Bureau.

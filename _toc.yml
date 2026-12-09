@@ -31,6 +31,7 @@ parts:
       - file: src/03.Time_Series/stationarity_and_trends
       - file: src/03.Time_Series/autoregressive_models
       - file: src/03.Time_Series/arima_models
+      - file: src/03.Time_Series/seasonal_decomposition
       - file: src/03.Time_Series/forecasting
 
 
