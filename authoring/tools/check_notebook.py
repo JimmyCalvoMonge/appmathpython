@@ -92,6 +92,18 @@ def check_banned(nb):
     return problems
 
 
+def check_math(nb):
+    """A $$ block with a line break is wrapped by Sphinx in \\begin{split},
+    where MathJax refuses \\tag ("\\tag not allowed in split environment").
+    Such equations go in a bare \\begin{equation*} or \\begin{align*} block."""
+    problems = []
+    for i, src in markdown_text(nb):
+        for m in re.finditer(r"\$\$(.*?)\$\$", src, flags=re.S):
+            if "\\tag" in m.group(1) and "\\\\" in m.group(1):
+                problems.append(f"cell {i}: $$ block with both \\\\ and \\tag; use a bare \\begin{{equation*}} block (CONVENTIONS.md)")
+    return problems
+
+
 def check_links(nb):
     urls = sorted({u.rstrip(".,;:") for _, src in markdown_text(nb) for u in URL_RE.findall(src)})
     failures, unverified = [], []
@@ -173,6 +185,7 @@ def main():
     nb = nbformat.read(nb_path, as_version=4)
     section("skeleton", check_skeleton(nb))
     section("banned patterns", check_banned(nb))
+    section("display math", check_math(nb))
     if not args.no_links:
         failures, unverified, n = check_links(nb)
         section(f"links ({n} checked)", failures)

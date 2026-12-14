@@ -71,6 +71,7 @@ A callout can have a more specific title after the emoji, for example `🌍 Real
 
 - Inline math `$…$`, display math `$$…$$` on its own lines.
 - Equation numbers with `\tag{1}` inside the display block, numbered per notebook, and referred to as "equation (1)".
+- A numbered equation that spans several lines (it contains `\\`) is written without `$$`, as a bare `\begin{equation*} \begin{aligned} … \end{aligned} \tag{n} \end{equation*}` block (or `\begin{align*}` with one `\tag` per line), with blank lines around it. Inside `$$…$$` Sphinx wraps it in `split`, and MathJax shows "\tag not allowed in split environment". Use the starred forms: unstarred ones get a second, automatic number. `check_notebook.py` flags this.
 - Multi-line derivations in `\begin{align*} … \end{align*}` inside `$$…$$`.
 - Follow `NOTATION.md`.
 
