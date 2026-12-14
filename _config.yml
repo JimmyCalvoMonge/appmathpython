@@ -45,3 +45,15 @@ exclude_patterns:
 sphinx:
   config:
     templates_path: ["_templates"]
+
+# MyST extensions: Jupyter Book's defaults plus amsmath, so a multi-line
+# equation with \tag can be written as a bare \begin{equation*} block
+# (inside $$...$$ Sphinx wraps it in split, where MathJax refuses \tag).
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - colon_fence
+    - dollarmath
+    - linkify
+    - substitution
+    - tasklist
