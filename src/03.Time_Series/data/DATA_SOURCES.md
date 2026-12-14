@@ -55,3 +55,29 @@
 - License: U.S. government work, public domain.
 - Coverage: 1992-01 to 2026-10 (418 months). Recent months are revised by Census.
 - Columns: `month` (first day of month), `retail_sales_nsa_musd` (millions of US dollars, not seasonally adjusted), `retail_sales_sa_musd` (millions of US dollars, seasonally adjusted by Census with X-13ARIMA-SEATS, also adjusted for holiday and trading-day differences).
+
+## us_cpi_monthly.csv (shared: economics/finance topics)
+- Origin: U.S. Bureau of Labor Statistics, CPI for All Urban Consumers (CPI-U), all items, U.S. city average, via FRED series CPIAUCNS (not seasonally adjusted) https://fred.stlouisfed.org/series/CPIAUCNS and CPIAUCSL (seasonally adjusted) https://fred.stlouisfed.org/series/CPIAUCSL . Downloaded 2026-12-09.
+- Author/institution: U.S. BLS. License: U.S. government work, public domain (cite BLS).
+- Processing: the two FRED series merged on month; nothing else changed.
+- Columns: `month` (first day of month); `cpi_u_nsa_index_1982_84_eq_100` (index, 1982-84 = 100, not seasonally adjusted); `cpi_u_sa_index_1982_84_eq_100` (same, seasonally adjusted by BLS).
+- Coverage: 1913-01 to 2026-10 (1,366 months). The SA column starts 1947-01 (empty before). Known gap: 2025-10 is empty in both columns (BLS did not collect October 2025 data during the federal government shutdown). Seasonal factors are revised each February, so SA history changes slightly between downloads.
+
+## us_unemployment_rate_monthly.csv (shared: economics topics)
+- Origin: BLS Current Population Survey, civilian unemployment rate, via FRED UNRATENSA https://fred.stlouisfed.org/series/UNRATENSA and UNRATE https://fred.stlouisfed.org/series/UNRATE . Downloaded 2026-12-09.
+- Author/institution: U.S. BLS. License: public domain (U.S. government work).
+- Columns: `month` (first day of month); `unemployment_rate_nsa_pct` (percent of labor force, not seasonally adjusted); `unemployment_rate_sa_pct` (percent, seasonally adjusted).
+- Coverage: 1948-01 to 2026-11 (947 months). Known gap: 2025-10 empty in both columns (no CPS household survey for October 2025, government shutdown). Values are rounded to 0.1 point.
+
+## us_treasury_10y_yield_daily.csv (shared: finance topics)
+- Origin: Federal Reserve Board H.15 Selected Interest Rates, 10-year Treasury constant maturity, via FRED DGS10 https://fred.stlouisfed.org/series/DGS10 . Downloaded 2026-12-09.
+- Author/institution: Board of Governors of the Federal Reserve System (data from U.S. Treasury). License: public domain (U.S. government work; FRED lists no copyright for this series).
+- Columns: `date` (business day); `treasury_10y_yield_pct` (market yield, percent per year, not a decimal).
+- Coverage: 1962-01-02 to 2026-12-07 (16,940 rows). Known gaps: 723 empty values on market holidays (FRED keeps the row, value missing). Drop or forward-fill; do not interpolate across them as data.
+
+## usd_exchange_rates_daily.csv (shared: finance topics)
+- Origin: Federal Reserve Board H.10 Foreign Exchange Rates, via FRED DEXUSEU https://fred.stlouisfed.org/series/DEXUSEU and DTWEXBGS https://fred.stlouisfed.org/series/DTWEXBGS . Downloaded 2026-12-09.
+- Author/institution: Board of Governors of the Federal Reserve System. License: public domain (U.S. government work).
+- Processing: outer merge on date of the two series.
+- Columns: `date`; `usd_per_eur` (U.S. dollars per one euro, noon buying rates in New York); `broad_dollar_index_jan2006_eq_100` (nominal broad trade-weighted dollar index, goods and services, Jan 2006 = 100; higher = stronger dollar).
+- Coverage: 1999-01-04 to 2026-12-04 (7,285 rows). Known gaps: `usd_per_eur` empty on 283 holidays; the broad index starts 2006-01-02, so it is empty for 1999-2005 and on holidays (2,040 empty in total). Note the opposite quoting: a rising `usd_per_eur` means a weaker dollar.
