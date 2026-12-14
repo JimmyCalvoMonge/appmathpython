@@ -29,7 +29,7 @@ sections:
       arima_models: validated
       seasonal_decomposition: revising
       forecasting: revising
-      intro_quantitative_finance: planned
+      intro_quantitative_finance: validated
   bayesian: {state: not_started}
   stochastic_proc: {state: not_started}
   non_param_stats: {state: not_started}
