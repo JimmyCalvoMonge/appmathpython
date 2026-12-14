@@ -6,18 +6,6 @@
 - **Columns:** `week_date` (Monday of survey week, YYYY-MM-DD); `price_usd_per_gallon` (national average retail price, regular gasoline, all formulations, US dollars per gallon incl. taxes).
 - **Coverage:** 1990-08-20 to 2026-12-07, 1889 rows; 6 weeks absent in the early 1990s (gaps on a W-MON grid).
 
-## mauna_loa_co2_monthly.csv
-- Origin: https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.csv (downloaded 2026-12-09; March 1958 to October 2026, 824 months)
-- Author: NOAA Global Monitoring Laboratory (Dr. Xin Lan et al.) and Scripps Institution of Oceanography (Dr. Ralph Keeling).
-- License: US Government work, public domain. NOAA asks users to cite the data and the GML trends page.
-- Columns: `date` (YYYY-MM), `decimal_year` (mid-month, years), `co2_ppm` (monthly mean CO2 mole fraction in dry air, ppm, X2019 scale; months without daily data are interpolated by NOAA), `co2_deseasonalized_ppm` (NOAA's seasonally corrected value, ppm), `days_measured` (days with valid data in the month; empty before 1974 when not reported).
-- Note: Dec 2022 to Jul 4 2023 come from Maunakea (eruption of Mauna Loa cut power).
-
-## mauna_loa_co2_annual_growth.csv
-- Origin: https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_gr_mlo.csv
-- Author / license: as above (NOAA GML, public domain).
-- Columns: `year`, `growth_ppm_per_year` (December-to-January-based annual increase, ppm/yr), `uncertainty_ppm_per_year`.
-
 ## us_ecommerce_share_quarterly.csv
 - Origin: https://fred.stlouisfed.org/series/ECOMPCTSA (series ECOMPCTSA), source US Census Bureau, Quarterly Retail E-Commerce Sales.
 - License: US Census Bureau data, public domain (FRED redistributes it without copyright restrictions for this series).
