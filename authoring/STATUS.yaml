@@ -27,7 +27,7 @@ sections:
       stationarity_and_trends: validated
       autoregressive_models: validated
       arima_models: validated
-      seasonal_decomposition: revising
+      seasonal_decomposition: validated
       forecasting: revising
       intro_quantitative_finance: validated
   bayesian: {state: not_started}
