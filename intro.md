@@ -34,27 +34,71 @@ This book wants to make you an expert, or at least give you the tools to become 
 
 ## What you will find inside
 
-The book has five parts. We ordered them so that each one leans on what came before, from the language of chance all the way to problems in biology, physics and finance.
+The book has five parts. We ordered them so that each one leans on what came before, from the language of chance all the way to problems in biology, physics and finance. Under each part you will find the links to its sections and chapters.
 
 ### Part 1: Uncertainty and data
 
 Almost nothing in real life comes with certainty: measurements are noisy, customers change their minds and prices move. Here we learn to work with that, instead of pretending it is not there. We start with the rules of **probability** and use them to describe data, test ideas and make predictions with **statistics**, both classical and **Bayesian**. Then we let time enter the picture with **time series** and **stochastic processes**. By the end you should be able to look at a dataset and say what it tells you, and also how sure you are about it.
 
+<!-- contents of part 1 -->
+- **General Probability**: [Basic Probability Rules](src/01.Probability/basic_probability_rules.ipynb) · [Conditional Probability](src/01.Probability/conditional_probability.ipynb) · [Random Variables](src/01.Probability/random_variables.ipynb) · [Probability Distributions](src/01.Probability/probability_distributions.ipynb) · [Law of Large Numbers and the Central Limit Theorem](src/01.Probability/limit_theorems.ipynb)
+- **General Statistics**: [Descriptive Statistics](src/02.Statistics/descriptive_statistics.ipynb) · [Inferential Statistics](src/02.Statistics/inferential_statistics.ipynb) · [Hypothesis Testing](src/02.Statistics/hypothesis_testing.ipynb) · [Analysis of Variance](src/02.Statistics/anova.ipynb) · [Correlation and Regression](src/02.Statistics/correlation_and_regression.ipynb)
+- **[Non-Parametric Statistics](src/03.Non_Parametric_Statistics/sample_notebook.ipynb)**
+- **Bayesian Analysis**: [Bayes' Theorem as Inference](src/04.Bayesian_Analysis/bayes_theorem_inference.ipynb) · [Priors and Posteriors](src/04.Bayesian_Analysis/priors_and_posteriors.ipynb) · [Conjugate Priors](src/04.Bayesian_Analysis/conjugate_priors.ipynb) · [Markov Chain Monte Carlo](src/04.Bayesian_Analysis/markov_chain_monte_carlo.ipynb) · [Bayesian Model Selection](src/04.Bayesian_Analysis/bayesian_model_selection.ipynb)
+- **Time Series Analysis**: [Stationarity and Trends](src/05.Time_Series/stationarity_and_trends.ipynb) · [Autoregressive Models](src/05.Time_Series/autoregressive_models.ipynb) · [Moving Average Models and ARIMA](src/05.Time_Series/arima_models.ipynb) · [Seasonal Decomposition](src/05.Time_Series/seasonal_decomposition.ipynb) · [Forecasting Techniques](src/05.Time_Series/forecasting.ipynb) · [Introduction to Quantitative Finance](src/05.Time_Series/intro_quantitative_finance.ipynb)
+- **[Stochastic Processes](src/06.Stochastic_Processes/sample_notebook.ipynb)**
+<!-- end of part 1 -->
+
 ### Part 2: Computing with mathematics
 
 Here we leave chance aside for a while and get our hands on heavy calculations. Many equations that matter in practice can't be solved with pen and paper, so we teach the computer to solve them, and we learn when to trust its answer (it does make mistakes!). We go from **numerical methods** and **linear algebra** to **differential equations** and **Fourier analysis**. Then we use all of it for **mathematical modeling**: taking something from the physical world, like heat moving along a metal bar, and turning it into equations we can solve and compare with reality. And when the calculation gets too big for a simple script, **scientific computing** shows us how to keep going.
+
+<!-- contents of part 2 -->
+- **[General Numerical Methods](src/07.Numerical_Methods/sample_notebook.ipynb)**
+- **[Numerical Linear Algebra](src/08.Numerical_Linear_Algebra/sample_notebook.ipynb)**
+- **[Ordinary Differential Equations](src/09.ODEs/sample_notebook.ipynb)**
+- **[Fourier Analysis](src/10.Fourier_Analysis/sample_notebook.ipynb)**
+- **[Partial Differential Equations](src/11.PDEs/sample_notebook.ipynb)**
+- **[Mathematical Modeling](src/12.Mathematical_Modeling/sample_notebook.ipynb)**
+- **[Scientific Computing](src/13.Scientific_Computing/sample_notebook.ipynb)**
+<!-- end of part 2 -->
 
 ### Part 3: Learning from data
 
 What if we don't know the equation, but we have plenty of examples? Then we can let the computer learn the pattern from them. This is the world of **machine learning**, and we enter it slowly, with models that predict a number or a category and methods that find groups nobody labeled. From there we build up to **deep learning**, **language models** and **generative AI**. If you have ever wondered what is really going on inside the AI tools you use every day, this part is for you. 🤖
 
+<!-- contents of part 3 -->
+- **[Regression Models in Machine Learning](src/14.Regression_ML/sample_notebook.ipynb)**
+- **[Classification Models in Machine Learning](src/15.Classification_ML/sample_notebook.ipynb)**
+- **[Clustering Theory](src/16.Clustering/sample_notebook.ipynb)**
+- **[Dimensionality Reduction Techniques](src/17.Dimensionality_Reduction/sample_notebook.ipynb)**
+- **[Deep Learning](src/18.Deep_Learning/sample_notebook.ipynb)**
+- **[Natural Language Processing](src/19.NLP/sample_notebook.ipynb)**
+- **[Generative Artificial Intelligence](src/20.Generative_AI/sample_notebook.ipynb)**
+<!-- end of part 3 -->
+
 ### Part 4: Decisions and networks
 
 Knowing what will probably happen is useful, but at some point somebody has to decide what to do. How should a company plan its deliveries? What is the best move when your rival is also thinking about theirs? In this part we look for the best choice with **optimization**, **operations research** and **game theory**, and we study how things connect and communicate with **graph theory** and **information theory**. We close with **reinforcement learning**, where a program learns to make good decisions by trying, failing and trying again -pretty much like the rest of us-.
 
+<!-- contents of part 4 -->
+- **[Optimization](src/21.Optimization/sample_notebook.ipynb)**: [Linear Programming](src/21.Optimization/linear_programming.ipynb) · [Gradient Descent](src/21.Optimization/gradient_descent.ipynb)
+- **[Graph Theory and Network Analysis](src/22.Graph_Theory/sample_notebook.ipynb)**
+- **[Information Theory](src/23.Information_Theory/sample_notebook.ipynb)**
+- **[Operations Research](src/24.Operations_Research/sample_notebook.ipynb)**
+- **[Game Theory](src/25.Game_Theory/sample_notebook.ipynb)**
+- **[Reinforcement Learning](src/26.Reinforcement_Learning/sample_notebook.ipynb)**
+<!-- end of part 4 -->
+
 ### Part 5: Applications
 
 Finally, we put everything to work. We take three fields that we find fascinating, **biology**, **physics** and **finance**, and we use the tools of the whole book on their problems: how a disease spreads, how a material behaves, how much risk an investment carries. Real problems rarely tell you which chapter they belong to, and in our opinion learning to choose the right tool is the best part of the job.
+
+<!-- contents of part 5 -->
+- **[Applications to Biology and Epidemiology](src/27.Applications_Biology/sample_notebook.ipynb)**
+- **[Applications to Material Science and Physics](src/28.Applications_Physics/sample_notebook.ipynb)**
+- **[Applications to Finance](src/29.Applications_Finance/sample_notebook.ipynb)**
+<!-- end of part 5 -->
 
 ## How to read this book
 
@@ -97,8 +141,3 @@ Mathematician and data professional.
 We hope you enjoy the journey as much as we enjoy writing it. Suggestions, comments, corrections, or perhaps gifts (?) are always welcome: open an [issue](https://github.com/JimmyCalvoMonge/appmathpython/issues) and tell us.
 
 *San José, Costa Rica.*
-
-## Table of Contents
-
-```{tableofcontents}
-```

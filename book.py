@@ -42,6 +42,7 @@ def tool(name):
 def build(clean=False):
     if clean and (ROOT / "_build").exists():
         shutil.rmtree(ROOT / "_build")
+    subprocess.run([tool("python"), str(ROOT / "authoring" / "tools" / "update_index.py")], cwd=ROOT, check=True)
     print("Building the book (only pages that changed are rebuilt)...")
     result = subprocess.run([tool("jupyter-book"), "build", str(ROOT)], cwd=ROOT,
                             capture_output=True, text=True)
