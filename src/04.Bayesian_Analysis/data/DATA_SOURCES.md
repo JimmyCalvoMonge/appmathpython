@@ -25,7 +25,7 @@
 - Author/institution: Idaho National Laboratory for the U.S. Nuclear Regulatory Commission. License: U.S. government-sponsored report released for unlimited public distribution (OSTI); facts transcribed by hand, nine rows.
 - Columns: `component_code`, `description`; `failures` (events observed 2006-2020); `exposure` with `exposure_unit` (demands or operating hours, fleet total); `n_components`; `distribution` (Beta for per-demand probability, Gamma for per-hour rate); `prior_method` (JNID/IL = Jeffreys noninformative prior updated with industry data, so alpha = failures + 0.5 and beta = exposure; EB/PL/KS = empirical Bayes across plants); `mean`, `alpha`, `beta` (published industry-average distribution; Gamma beta in hours, Beta beta = demands - failures + 0.5 for JNID rows).
 
-## sba504_chargeoffs_by_state_fy.csv (4.1 Bayes' Theorem as Inference)
+## sba504_chargeoffs_by_state_fy.csv (4.1 Bayes' Theorem as Inference, 4.2 Priors and Posteriors)
 - Origin: U.S. Small Business Administration, "7(a) & 504 FOIA" dataset, https://data.sba.gov/dataset/7a-504-foia, file `FOIA_504_FY2010_Present_asof_260930.csv` (loan-level, data as of 2026-09-30). Data dictionary: https://data.sba.gov/sites/default/files/uploaded_resources/7a_504_foia_data_dictionary.xlsx. Downloaded 2026-12-14.
 - Author/institution: U.S. Small Business Administration. License: U.S. Government Works (public domain), as listed on the dataset page.
 - Processing: kept funded loans only (`LoanStatus` in EXEMPT, PIF, CHGOFF; dropped CANCLD, NOT FUNDED, CLOSED); aggregated by approval fiscal year and borrower state. No borrower names or addresses kept. EXEMPT means disbursed and still outstanding (status withheld under FOIA Exemption 4), so it can include loans that are delinquent but not yet charged off.
@@ -48,10 +48,33 @@
 - Author/institution: Open Library (Internet Archive); ratings are given by Open Library users. License: Open Library states that the Internet Archive "does not assert any new copyright or other proprietary rights" over the data (https://openlibrary.org/developers/licensing); the dumps are published for bulk download, and third-party mirrors label them CC0. Aggregated counts are facts; no user identifiers exist in the dump.
 - Processing: ratings counted per work; kept works with 5 or more ratings (19,658 works), sorted by number of ratings.
 - Columns: `work_id` (Open Library work key, page at https://openlibrary.org/works/<work_id>); `title`, `author` (first two authors, `; `-separated), `first_publish_year` (blank for works with fewer than 20 ratings or not found, 42 of 2,707); `n_1_star` ... `n_5_star` (number of ratings with that many stars); `n_ratings` (total ratings); `mean_rating_stars` (average rating, 1 to 5 stars).
-- Caveats: star counts are skewed toward 4 (56% of all ratings in the full dump; 44% of ratings in this file are 5 stars), and some heavily rated works look like campaign or bot activity (e.g. bimodal 1-and-5 profiles). Pooled mean over the file: 4.011 stars.
+- Caveats: in our own count of the full dump of 2026-11-30, 56% of all ratings are 4 stars, for reasons we don't know; in this file 30% are 4 stars and 43% are 5 stars. Some heavily rated works have many 1-star and many 5-star ratings with few in between, and the counts alone cannot explain why. The chapter hides the titles of three works for this reason. Pooled mean over the file: 4.011 stars.
 
 ## efron_morris_1970_batting.csv (4.2 Priors and Posteriors)
 - Origin: B. Efron and C. Morris, "Data Analysis Using Stein's Estimator and its Generalizations", *JASA* 70 (1975) 311-319, Table 1: 18 major-league players after their first 45 at-bats of the 1970 season, and their batting average over the rest of the season. Transcribed via the Stan example-models repository, https://github.com/stan-dev/example-models/blob/master/knitr/pool-binary-trials/efron-morris-75-data.tsv (its season-total columns are dropped: they contain an error for Billy Williams). Spelling corrected to Ron Swoboda.
 - Author/institution: Efron and Morris (Stanford / RAND); the numbers are historical baseball statistics (facts, not copyrightable).
 - Columns: `player`; `at_bats_first` (45 for everyone); `hits_first` (hits in those 45 at-bats); `avg_first` (hits_first/45); `at_bats_rest` (at-bats in the rest of the 1970 season); `avg_rest` (batting average over the rest of the season, the "truth" used to score estimators).
-- Reference results: grand mean of avg_first 0.2654; James-Stein shrinkage factor c = 1 - 15·σ²/Σ(y-ȳ)² = 0.212 with σ² = ȳ(1-ȳ)/45; James-Stein estimate for Clemente 0.294 (paper: .294); total squared error vs avg_rest 0.0857 (raw averages) vs 0.0268 (James-Stein), about 3.2 times smaller.
+- Reference results: grand mean of avg_first 0.2654; James-Stein shrinkage factor c = 1 - 15·σ²/Σ(y-ȳ)² = 0.212 with σ² = ȳ(1-ȳ)/45; James-Stein estimate for Clemente 0.294 on the original scale (0.290 on the arcsine scale of the 1975 paper, our computation); total squared error vs avg_rest 0.0857 (raw averages) vs 0.0268 (James-Stein), about 3.2 times smaller.
+
+## Figure _static/bayesian/prior_likelihood_posterior.png (4.2 Priors and Posteriors)
+Our own figure, with no data behind it: prior Beta(4, 8), rescaled likelihood of 16 successes in 20 trials, posterior Beta(20, 12). Generated from the repository root with:
+
+```python
+import numpy as np, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from scipy import stats
+p = np.linspace(0, 1, 1001)
+fig, ax = plt.subplots(figsize=(8, 4))
+for (a, b), color, label in [((4, 8), "gray", "prior"), ((17, 5), "darkorange", "data (likelihood)"), ((20, 12), "steelblue", "posterior")]:
+    y = stats.beta(a, b).pdf(p)
+    ax.plot(p, y, color=color, lw=2.5)
+    ax.fill_between(p, y, color=color, alpha=0.2)
+    ax.text(p[y.argmax()] + (0.02 if label != "posterior" else 0), y.max() + 0.12, label, color=color,
+            ha="right" if label == "posterior" else "left" if label != "prior" else "center", fontsize=13)
+ax.set_xlabel("parameter")
+ax.set_yticks([])
+ax.set_ylim(0, 5.3)
+ax.spines[["top", "left", "right"]].set_visible(False)
+fig.savefig("_static/bayesian/prior_likelihood_posterior.png", dpi=150, bbox_inches="tight")
+```

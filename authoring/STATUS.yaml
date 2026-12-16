@@ -31,10 +31,10 @@ sections:
       forecasting: validated
       intro_quantitative_finance: validated
   bayesian:
-    state: in_progress
+    state: in_review
     topics:
       bayes_theorem_inference: validated
-      priors_and_posteriors: reviewed
+      priors_and_posteriors: validated
       conjugate_priors: validated
       markov_chain_monte_carlo: validated
       bayesian_model_selection: validated
