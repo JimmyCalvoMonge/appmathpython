@@ -30,7 +30,14 @@ sections:
       seasonal_decomposition: validated
       forecasting: validated
       intro_quantitative_finance: validated
-  bayesian: {state: not_started}
+  bayesian:
+    state: in_progress
+    topics:
+      bayes_theorem_inference: fixed
+      priors_and_posteriors: researched
+      conjugate_priors: validated
+      markov_chain_monte_carlo: fixed
+      bayesian_model_selection: reviewed
   stochastic_proc: {state: not_started}
   non_param_stats: {state: not_started}
   num_methods: {state: not_started}

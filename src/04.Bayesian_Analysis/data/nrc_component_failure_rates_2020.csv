@@ -1,0 +1,10 @@
+component_code,description,failures,exposure,exposure_unit,n_components,distribution,prior_method,mean,alpha,beta
+EDG-FTS,Emergency diesel generator fails to start (standby),136,61363,demands,234,Beta,EB/PL/KS,2.22e-03,23.8,1.07e4
+EDG-FTLR,Emergency diesel generator fails to load and run (early),172,53343,hours,234,Gamma,EB/PL/KS,3.31e-03,3.61,1.09e3
+EDG-FTR,Emergency diesel generator fails to run (late term),155,137584,hours,234,Gamma,EB/PL/KS,1.18e-03,3.83,3.25e3
+HTG-FTS,Hydro turbine generator fails to start,6,6362,demands,2,Beta,JNID/IL,1.02e-03,6.5,6.36e3
+EDP-FTR>1H-AFW,Auxiliary feedwater engine-driven pump fails to run >1 h,2,234,hours,5,Gamma,JNID/IL,1.07e-02,2.5,234
+PDP-FTR<1H,Positive displacement pump fails to run <1 h,1,4045,hours,72,Gamma,JNID/IL,3.71e-04,1.5,4.05e3
+PDP-FTR>1H,Positive displacement pump fails to run >1 h,0,1505,hours,72,Gamma,JNID/IL,3.32e-04,0.5,1.5e3
+CTF-FTS-NR,Cooling tower fan fails to start (normally running),1,2239,demands,20,Beta,JNID/IL,6.70e-04,1.5,2.24e3
+CTF-FTR-NR,Cooling tower fan fails to run (normally running),6,1253930,hours,20,Gamma,JNID/IL,5.18e-06,6.5,1.25e6

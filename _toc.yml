@@ -39,7 +39,7 @@ parts:
   - caption: Bayesian Analysis
     numbered: true
     chapters:
-      - file: src/04.Bayesian_Analysis/sample_notebook
+      - file: src/04.Bayesian_Analysis/conjugate_priors
 
 
   - caption: Stochastic Processes
