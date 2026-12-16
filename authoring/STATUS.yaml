@@ -34,10 +34,10 @@ sections:
     state: in_progress
     topics:
       bayes_theorem_inference: validated
-      priors_and_posteriors: researched
+      priors_and_posteriors: reviewed
       conjugate_priors: validated
       markov_chain_monte_carlo: validated
-      bayesian_model_selection: reviewed
+      bayesian_model_selection: validated
   stochastic_proc: {state: not_started}
   non_param_stats: {state: not_started}
   num_methods: {state: not_started}
