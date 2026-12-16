@@ -4,7 +4,7 @@ A Jupyter Book on applied mathematics with Python, by Jimmy Calvo-Monge and Mich
 
 Everything about writing the book lives in `authoring/`:
 - `PLAN.md`: the process. Read it before doing any content work.
-- `STYLE_GUIDE.md`, `CONVENTIONS.md`, `NOTATION.md`: rules every notebook follows. The voice reference is `src/13.Optimization/gradient_descent.ipynb`.
+- `STYLE_GUIDE.md`, `CONVENTIONS.md`, `NOTATION.md`: rules every notebook follows. The voice reference is `src/21.Optimization/gradient_descent.ipynb`.
 - `BOOK_MAP.md`: sections, topics, and what each topic owns.
 - `STATUS.yaml`: where every section and topic stands.
 

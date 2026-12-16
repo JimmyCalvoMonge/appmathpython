@@ -46,7 +46,7 @@ In practice, that means each notebook:
 - is honest when our results disagree with a library or a published value, and explains why;
 - has **🧠 Learning bubbles** for side explanations, **🌍 Real world** boxes for the stories behind the data, short history boxes on where the ideas came from, and **exercises** at the end.
 
-The reference for the book's voice is the [Gradient Descent](src/13.Optimization/gradient_descent.ipynb) notebook, written by Jimmy as a professor explaining things to his students.
+The reference for the book's voice is the [Gradient Descent](src/21.Optimization/gradient_descent.ipynb) notebook, written by Jimmy as a professor explaining things to his students.
 
 ## What is inside
 
@@ -55,9 +55,9 @@ The book is organized in sections, each made of topic notebooks:
 | Part | Sections |
 |---|---|
 | I. Uncertainty and data | General Probability · General Statistics · Non-Parametric Statistics · Bayesian Analysis · Time Series Analysis · Stochastic Processes |
-| II. Computing with mathematics | General Numerical Methods · Numerical Linear Algebra · Ordinary Differential Equations · Fourier Analysis · Partial Differential Equations · Scientific Computing |
-| III. Decisions and networks | Optimization · Graph Theory and Network Analysis · Operations Research · Game Theory |
-| IV. Learning from data | Information Theory · Regression · Classification · Clustering · Dimensionality Reduction · Deep Learning · Natural Language Processing · Generative AI · Reinforcement Learning |
+| II. Computing with mathematics | General Numerical Methods · Numerical Linear Algebra · Ordinary Differential Equations · Fourier Analysis · Partial Differential Equations · Mathematical Modeling · Scientific Computing |
+| III. Learning from data | Regression · Classification · Clustering · Dimensionality Reduction · Deep Learning · Natural Language Processing · Generative AI |
+| IV. Decisions and networks | Optimization · Graph Theory and Network Analysis · Information Theory · Operations Research · Game Theory · Reinforcement Learning |
 | V. Applications | Biology and Epidemiology · Material Science and Physics · Finance |
 
 **Status:** the book is being written section by section. General Probability, General Statistics, Bayesian Analysis and Time Series Analysis are written. For example, **General Statistics** has:

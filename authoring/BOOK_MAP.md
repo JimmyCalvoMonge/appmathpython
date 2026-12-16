@@ -114,7 +114,7 @@ Bayes' formula itself is owned by 1.2; this section owns inference on parameters
 
 **Fields covered**: economics and finance first (US stock market returns, Treasury yields, CPI inflation, exchange rates, retail sales, unemployment), then engineering and data (electricity load on the Texas grid, NYC bike counts) only as later, shorter applications. **Finance leads each chapter's opening, photo and theory thread, not just its applications** (Jimmy, Dec 2026). Yule's sunspots, Box and Jenkins' airline passengers and the M competitions are history boxes.
 
-Owns ARMA/ARIMA, forecasting and a first introduction to quantitative finance. Volatility models (GARCH), portfolios, option pricing and trading belong to Applications to Finance (section 28); 5.6 points there. Before 5.6, topics define simple and log returns in one line where they need them. Every topic loads a real series and shows its first rows; applications end in a decision or a number (STYLE_GUIDE lessons 10 and 11).
+Owns ARMA/ARIMA, forecasting and a first introduction to quantitative finance. Volatility models (GARCH), portfolios, option pricing and trading belong to Applications to Finance (section 29); 5.6 points there. Before 5.6, topics define simple and log returns in one line where they need them. Every topic loads a real series and shows its first rows; applications end in a decision or a number (STYLE_GUIDE lessons 10 and 11).
 
 Finance data must be redistributable: US government series (Treasury, BLS, BEA, Census, Federal Reserve H.10/H.15, FRED-hosted copies of those) and the Kenneth French Data Library (market and risk-free returns). No Yahoo/Bloomberg prices, no FRED series with third-party copyright (e.g. SP500).
 
@@ -154,7 +154,7 @@ Topics: Markov Chains · Poisson Processes · Brownian Motion · Stochastic Diff
 
 # Part II. Computing with mathematics
 
-The numerical tools, then the equations they solve. Fourier series come before PDEs, which use them.
+The numerical tools, then the equations they solve, then building models with them. Fourier series come before PDEs, which use them.
 
 ## 7. General Numerical Methods (`src/07.Numerical_Methods/`)
 Topics: Root-Finding Techniques · Numerical Integration · Numerical Differentiation · Error Analysis (floating point, conditioning) · Adaptive Algorithms.
@@ -174,71 +174,76 @@ Topics: Fourier Series · Fourier Transform · Discrete Fourier Transform · Fas
 Topics: Classification of PDEs · Analytical Solutions · Finite Difference Methods · Finite Element Methods · Applications of PDEs.
 - Owns FEM. Applications to Physics uses it for structural analysis.
 
-## 12. Scientific Computing (`src/12.Scientific_Computing/`)
+## 12. Mathematical Modeling (`src/12.Mathematical_Modeling/`)
+Topics: Dimensional Analysis and Scaling · Building Models from Conservation Laws · Heat and Diffusion · Oscillations and Waves · Fitting and Validating a Model.
+- Owns how a model is built (assumptions, units, conservation laws), solved with the tools of the sections before it, and checked against data. ODEs and PDEs own the solution methods. Population and disease models belong to Applications to Biology.
+
+## 13. Scientific Computing (`src/13.Scientific_Computing/`)
 Topics: Numerical Simulations · High-Performance Computing · Parallel Algorithms · Visualization Techniques · Applications in Science.
 
-# Part III. Decisions and networks
+# Part III. Learning from data
 
-Optimization first, because Operations Research and Game Theory both use linear programming.
+Regression before Classification, Deep Learning before NLP and Generative AI. Optimization and Information Theory come later, in Part IV: chapters here recall gradient descent, entropy, cross-entropy and KL divergence in a learning bubble and point ahead.
 
-## 13. Optimization (`src/13.Optimization/`)
+## 14. Regression Models in Machine Learning (`src/14.Regression_ML/`)
+Topics: Multiple Linear Regression · Polynomial Regression and Basis Functions · Ridge and Lasso Regression · Nonlinear Regression and Curve Fitting · Model Evaluation Techniques.
+- Simple linear regression and its inference are owned by 2.5.
+
+## 15. Classification Models in Machine Learning (`src/15.Classification_ML/`)
+Topics: Logistic Regression · Decision Trees · Support Vector Machines · Neural Networks for Classification · Ensemble Methods · Performance Metrics.
+- Owns logistic regression as a model (Gradient Descent uses it as an optimization example).
+
+## 16. Clustering Theory (`src/16.Clustering/`)
+Topics: K-Means Clustering · Hierarchical Clustering · Density-Based Clustering · Model-Based Clustering (Gaussian mixtures, EM) · Cluster Validation.
+
+## 17. Dimensionality Reduction Techniques (`src/17.Dimensionality_Reduction/`)
+Topics: Principal Component Analysis · Low-Rank Approximation with the SVD · t-SNE and UMAP · Feature Selection Methods · Applications in High-Dimensional Data.
+
+## 18. Deep Learning (`src/18.Deep_Learning/`)
+Topics: Neural Network Architectures (and backpropagation) · Convolutional Neural Networks · Recurrent Neural Networks · Optimization in Deep Learning · Regularization and Generalization.
+- GANs are owned by Generative AI. Transformers are owned by NLP.
+- Comes before Optimization: recalls gradient descent in a learning bubble and points ahead to the Gradient Descent chapter.
+
+## 19. Natural Language Processing (`src/19.NLP/`)
+Topics: Text Preprocessing · Word Embeddings · Sequence Models · Transformer Architectures · Applications in NLP.
+- Owns attention and transformers.
+
+## 20. Generative Artificial Intelligence (`src/20.Generative_AI/`)
+Topics: Variational Autoencoders · Generative Adversarial Networks · Diffusion Models · Text-to-Image Models · Ethical Considerations.
+
+# Part IV. Decisions and networks
+
+Optimization first, because Operations Research and Game Theory both use linear programming. Reinforcement Learning last: it uses Markov chains (Part I), Deep Learning (Part III) and the ideas of this part.
+
+## 21. Optimization (`src/21.Optimization/`)
 Topics: Linear Programming (complete the existing skeleton) · Nonlinear Programming · Convex Optimization · Integer Programming · Gradient Descent (complete the existing notebook: fix typos and write "Other variations, more algorithms").
 - Gradient Descent owns SGD, mini-batch, momentum, and adaptive methods (AdaGrad, RMSProp, Adam). Deep Learning's optimization topic covers training practice and cross-references these.
 - Owns integer programming. Operations Research owns modeling real problems and cross-references these methods.
 
-## 14. Graph Theory and Network Analysis (`src/14.Graph_Theory/`)
+## 22. Graph Theory and Network Analysis (`src/22.Graph_Theory/`)
 Topics: Graph Representations · Graph Algorithms · Centrality Measures · Community Detection · Applications in Network Science.
 
-## 15. Operations Research (`src/15.Operations_Research/`)
-Topics: Optimization Models (formulating real problems) · Queuing Theory · Simulation Methods · Supply Chain Optimization · Decision Analysis.
-
-## 16. Game Theory (`src/16.Game_Theory/`)
-Topics: Nash Equilibria · Zero-Sum Games · Cooperative Games · Evolutionary Game Theory · Applications in Economics.
-
-# Part IV. Learning from data
-
-Information Theory first, for entropy and KL divergence. Regression before Classification.
-
-## 17. Information Theory (`src/17.Information_Theory/`)
+## 23. Information Theory (`src/23.Information_Theory/`)
 Topics: Entropy and Mutual Information · Shannon's Theorems · Data Compression · Information Channels · Applications in Machine Learning (cross-entropy, KL divergence).
 
-## 18. Regression Models in Machine Learning (`src/18.Regression_ML/`)
-Topics: Multiple Linear Regression · Polynomial Regression and Basis Functions · Ridge and Lasso Regression · Nonlinear Regression and Curve Fitting · Model Evaluation Techniques.
-- Simple linear regression and its inference are owned by 2.5.
+## 24. Operations Research (`src/24.Operations_Research/`)
+Topics: Optimization Models (formulating real problems) · Queuing Theory · Simulation Methods · Supply Chain Optimization · Decision Analysis.
 
-## 19. Classification Models in Machine Learning (`src/19.Classification_ML/`)
-Topics: Logistic Regression · Decision Trees · Support Vector Machines · Neural Networks for Classification · Ensemble Methods · Performance Metrics.
-- Owns logistic regression as a model (Gradient Descent uses it as an optimization example).
+## 25. Game Theory (`src/25.Game_Theory/`)
+Topics: Nash Equilibria · Zero-Sum Games · Cooperative Games · Evolutionary Game Theory · Applications in Economics.
 
-## 20. Clustering Theory (`src/20.Clustering/`)
-Topics: K-Means Clustering · Hierarchical Clustering · Density-Based Clustering · Model-Based Clustering (Gaussian mixtures, EM) · Cluster Validation.
-
-## 21. Dimensionality Reduction Techniques (`src/21.Dimensionality_Reduction/`)
-Topics: Principal Component Analysis · Low-Rank Approximation with the SVD · t-SNE and UMAP · Feature Selection Methods · Applications in High-Dimensional Data.
-
-## 22. Deep Learning (`src/22.Deep_Learning/`)
-Topics: Neural Network Architectures (and backpropagation) · Convolutional Neural Networks · Recurrent Neural Networks · Optimization in Deep Learning · Regularization and Generalization.
-- GANs are owned by Generative AI. Transformers are owned by NLP.
-
-## 23. Natural Language Processing (`src/23.NLP/`)
-Topics: Text Preprocessing · Word Embeddings · Sequence Models · Transformer Architectures · Applications in NLP.
-- Owns attention and transformers.
-
-## 24. Generative Artificial Intelligence (`src/24.Generative_AI/`)
-Topics: Variational Autoencoders · Generative Adversarial Networks · Diffusion Models · Text-to-Image Models · Ethical Considerations.
-
-## 25. Reinforcement Learning (`src/25.Reinforcement_Learning/`)
+## 26. Reinforcement Learning (`src/26.Reinforcement_Learning/`)
 Topics: Markov Decision Processes · Q-Learning · Policy Gradient Methods · Deep Reinforcement Learning · Applications in Game AI.
 
 # Part V. Applications
 
 Each section uses tools from all the previous parts.
 
-## 26. Applications to Biology and Epidemiology (`src/26.Applications_Biology/`)
+## 27. Applications to Biology and Epidemiology (`src/27.Applications_Biology/`)
 Topics: Population Dynamics · Disease Modeling · Bioinformatics Algorithms · Statistical Genetics · Computational Neuroscience.
 
-## 27. Applications to Material Science and Physics (`src/27.Applications_Physics/`)
+## 28. Applications to Material Science and Physics (`src/28.Applications_Physics/`)
 Topics: Molecular Dynamics Simulations · Computational Quantum Mechanics · Finite Element Analysis of Structures · Phase Field Modeling · Applications in Condensed Matter Physics.
 
-## 28. Applications to Finance (`src/28.Applications_Finance/`)
+## 29. Applications to Finance (`src/29.Applications_Finance/`)
 Topics: Portfolio Optimization · Risk Management · Option Pricing Models · Algorithmic Trading · Financial Time Series Analysis (volatility, GARCH).
