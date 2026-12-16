@@ -114,8 +114,35 @@ Finance data must be redistributable: US government series (Treasury, BLS, BEA, 
 - **Story and data:** main thread: a century of US stock market returns from the Kenneth French Data Library (daily and monthly, market and risk-free): what has an investor earned, how bad did it get (1929, 1987, 2008, 2020), and is any of it predictable? Application ending in a number: the historical one-day 99% VaR of a fund that tracks the market, and how much it changes in calm vs stormy years. A history box on Bachelier (1900) and the random walk.
 
 ## 4. Bayesian Analysis (`src/04.Bayesian_Analysis/`)
-Topics: Bayes' Theorem as Inference · Priors and Posteriors · Conjugate Priors · Markov Chain Monte Carlo · Bayesian Model Selection.
-- Bayes' formula itself is owned by 2.2; this section owns inference on parameters. Owns gamma and beta distributions. MCMC uses Markov chains from Stochastic Processes.
+
+**Fields covered**: finance and insurance first where a topic has a natural one (default rates, claim counts), then science, engineering and data and business. Each topic keeps at most two applications plus small checks; every application ends in a decision or a number.
+
+Bayes' formula itself is owned by 2.2; this section owns inference on parameters. Owns the gamma and beta distributions. MCMC needs Markov chains, which Stochastic Processes (section 5, later in the book) owns: 4.4 recalls the few facts it needs in a learning bubble and points ahead. All samplers are written by hand in NumPy/SciPy (no PyMC or Stan); a closing tip may name those libraries.
+
+### 4.1 Bayes' Theorem as Inference (`bayes_theorem_inference.ipynb`)
+- **Prerequisites:** 2.2 (Bayes' formula), 2.3, 2.4, 1.2 (confidence intervals, for the contrast).
+- **Owns:** the parameter as uncertain quantity, likelihood, prior, posterior and evidence, computing a posterior on a grid, posterior summaries (mean, median, MAP), credible intervals and how they differ from confidence intervals, the posterior predictive distribution, how the posterior concentrates as data grow.
+- **Story and data:** main thread from finance: SBA 504 small-business loans (public domain), Indiana FY2016, 152 loans and none charged off: the frequentist estimate is 0%, and a bank cannot use that. Ends in a default rate with an upper bound and the chance of several losses in the next 150 loans. Second, short application from science: Laplace and the Paris births (1781), is the excess of boys real?
+
+### 4.2 Priors and Posteriors (`priors_and_posteriors.ipynb`)
+- **Prerequisites:** 4.1.
+- **Owns:** choosing a prior (informative, weakly informative, flat, Jeffreys), prior predictive checks, sequential updating, prior sensitivity, how prior and data compromise (shrinkage), the normal model with known variance, when the prior does and does not matter.
+- **Story and data:** main thread from data and business: ranking products or sellers with few ratings (a 5.0 with 3 reviews vs a 4.7 with 2,000; real public ratings data with a redistributable license), ending in a ranking. Second application: early-season batting averages and the Efron–Morris shrinkage example (1975), or another real shrinkage case. History box: Pfizer's 2020 vaccine trial and its published Beta prior (pointing to 1.x where the trial is used, without repeating it).
+
+### 4.3 Conjugate Priors (`conjugate_priors.ipynb`)
+- **Prerequisites:** 4.2.
+- **Owns:** conjugacy, beta–binomial, gamma–Poisson, normal–normal (and the normal with unknown variance as a pointer), the beta and gamma distributions, posterior predictive in closed form (beta-binomial, negative binomial), credibility weighting.
+- **Story and data:** main thread from insurance and finance: claim frequency with gamma–Poisson, and actuarial credibility (how much should a small fleet's own claims history move its premium?), ending in a premium. Second application from engineering: failure rates of components from few failures (e.g. NRC/INL public-domain reliability data). Thompson sampling for A/B tests as a short pointer to Reinforcement Learning.
+
+### 4.4 Markov Chain Monte Carlo (`markov_chain_monte_carlo.ipynb`)
+- **Prerequisites:** 4.3; 2.5 (Monte Carlo); Markov chains recalled in a bubble (owned by 5.1).
+- **Owns:** why we need sampling (non-conjugate posteriors, the evidence integral), Metropolis and Metropolis–Hastings, Gibbs sampling, proposal tuning and acceptance rate, burn-in, trace plots, autocorrelation and effective sample size, several chains and R-hat, what can go wrong (multimodality, bad scaling).
+- **Story and data:** main thread from engineering: the 1986 Challenger O-ring data, a Bayesian logistic regression fitted by a hand-written Metropolis sampler, ending in the probability of O-ring damage at 31°F with its uncertainty. Second application from finance or science, short. History box: Metropolis et al. (1953) at Los Alamos on the MANIAC.
+
+### 4.5 Bayesian Model Selection (`bayesian_model_selection.ipynb`)
+- **Prerequisites:** 4.3, 4.4.
+- **Owns:** the marginal likelihood (evidence), Bayes factors and how to read them, sensitivity of Bayes factors to the prior (Lindley's paradox), BIC as an approximation, posterior predictive checks, predictive model comparison (WAIC, leave-one-out), model averaging.
+- **Story and data:** main thread from insurance or finance: claim counts or default counts, Poisson vs negative binomial (is there extra variation between policyholders?), ending in which model prices the risk. Second application from science. History box: Jeffreys' scale of evidence, or the Jahn PEAR experiment and Lindley's paradox.
 
 ## 5. Stochastic Processes (`src/05.Stochastic_Processes/`)
 Topics: Markov Chains · Poisson Processes · Brownian Motion · Stochastic Differential Equations · Applications of Stochastic Models.
