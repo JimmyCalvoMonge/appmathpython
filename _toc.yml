@@ -39,6 +39,7 @@ parts:
   - caption: Bayesian Analysis
     numbered: true
     chapters:
+      - file: src/04.Bayesian_Analysis/bayes_theorem_inference
       - file: src/04.Bayesian_Analysis/conjugate_priors
 
 
