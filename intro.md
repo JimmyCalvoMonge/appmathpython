@@ -32,6 +32,30 @@ Even if you don't read the whole book and just want to use it as *context* for y
 
 This book wants to make you an expert, or at least give you the tools to become one. Along the way you will find **🤖 AI tip** boxes that suggest a concrete prompt to try with your favourite assistant, what to look for in its answer, and, most importantly, how to **check** that answer with the code in the notebook. AI is a great colleague. Our job is to teach you enough to know when it may be wrong. 😉
 
+## What you will find inside
+
+The book has five parts. We ordered them so that each one leans on what came before, from the language of chance all the way to problems in biology, physics and finance.
+
+### Part 1: Uncertainty and data
+
+Almost nothing in real life comes with certainty: measurements are noisy, customers change their minds and prices move. Here we learn to work with that, instead of pretending it is not there. We start with the rules of **probability** and use them to describe data, test ideas and make predictions with **statistics**, both classical and **Bayesian**. Then we let time enter the picture with **time series** and **stochastic processes**. By the end you should be able to look at a dataset and say what it tells you, and also how sure you are about it.
+
+### Part 2: Computing with mathematics
+
+Here we leave chance aside for a while and get our hands on heavy calculations. Many equations that matter in practice can't be solved with pen and paper, so we teach the computer to solve them, and we learn when to trust its answer (it does make mistakes!). We go from **numerical methods** and **linear algebra** to **differential equations** and **Fourier analysis**. Then we use all of it for **mathematical modeling**: taking something from the physical world, like heat moving along a metal bar, and turning it into equations we can solve and compare with reality. And when the calculation gets too big for a simple script, **scientific computing** shows us how to keep going.
+
+### Part 3: Learning from data
+
+What if we don't know the equation, but we have plenty of examples? Then we can let the computer learn the pattern from them. This is the world of **machine learning**, and we enter it slowly, with models that predict a number or a category and methods that find groups nobody labeled. From there we build up to **deep learning**, **language models** and **generative AI**. If you have ever wondered what is really going on inside the AI tools you use every day, this part is for you. 🤖
+
+### Part 4: Decisions and networks
+
+Knowing what will probably happen is useful, but at some point somebody has to decide what to do. How should a company plan its deliveries? What is the best move when your rival is also thinking about theirs? In this part we look for the best choice with **optimization**, **operations research** and **game theory**, and we study how things connect and communicate with **graph theory** and **information theory**. We close with **reinforcement learning**, where a program learns to make good decisions by trying, failing and trying again -pretty much like the rest of us-.
+
+### Part 5: Applications
+
+Finally, we put everything to work. We take three fields that we find fascinating, **biology**, **physics** and **finance**, and we use the tools of the whole book on their problems: how a disease spreads, how a material behaves, how much risk an investment carries. Real problems rarely tell you which chapter they belong to, and in our opinion learning to choose the right tool is the best part of the job.
+
 ## How to read this book
 
 Each topic is a notebook that you can read on this site or download and run. Inside you will find:

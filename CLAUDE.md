@@ -4,7 +4,7 @@ A Jupyter Book on applied mathematics with Python, by Jimmy Calvo-Monge and Mich
 
 Everything about writing the book lives in `authoring/`:
 - `PLAN.md`: the process. Read it before doing any content work.
-- `STYLE_GUIDE.md`, `CONVENTIONS.md`, `NOTATION.md`: rules every notebook follows. The voice reference is `src/09.Optimization/gradient_descent.ipynb`.
+- `STYLE_GUIDE.md`, `CONVENTIONS.md`, `NOTATION.md`: rules every notebook follows. The voice reference is `src/21.Optimization/gradient_descent.ipynb`.
 - `BOOK_MAP.md`: sections, topics, and what each topic owns.
 - `STATUS.yaml`: where every section and topic stands.
 
@@ -12,7 +12,7 @@ Everything about writing the book lives in `authoring/`:
 
 The main session orchestrates; each step runs in its own agent from `.claude/agents/`:
 
-Section folders under `src/` are numbered in book order (`src/01.Statistics/`, `src/02.Probability/`, …); the section slug (`statistics`) is still used for briefs, reviews, `STATUS.yaml` and images. See `authoring/CONVENTIONS.md`.
+Section folders under `src/` are numbered in book order (`src/01.Probability/`, `src/02.Statistics/`, …); the section slug (`statistics`) is still used for briefs, reviews, `STATUS.yaml` and images. See `authoring/CONVENTIONS.md`.
 
 1. `topic-researcher` → `authoring/briefs/<section>/<topic>.md`
 2. `topic-writer` → `src/<section folder>/<topic>.ipynb`, executed and passing `authoring/tools/check_notebook.py`

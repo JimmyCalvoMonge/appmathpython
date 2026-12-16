@@ -4,9 +4,10 @@
     page shows the book's default logo (`logo:` in _config.yml).
     To give a section its own logo, add the image to _static and its folder name here. -#}
 {%- set section_logos = {
-    "01.Statistics": "_static/logo_statistics.png",
-    "02.Probability": "_static/logo_probability.png",
-    "03.Time_Series": "_static/logo_time_series.png",
+    "01.Probability": "_static/logo_probability.png",
+    "02.Statistics": "_static/logo_statistics.png",
+    "04.Bayesian_Analysis": "_static/logo_bayesian.png",
+    "05.Time_Series": "_static/logo_time_series.png",
 } -%}
 {%- set parts = pagename.split("/") -%}
 {%- set section = parts[1] if parts|length > 2 and parts[0] == "src" else "" -%}

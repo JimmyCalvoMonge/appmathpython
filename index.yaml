@@ -223,3 +223,11 @@ chapters:
       - Finite Element Analysis
       - Phase Field Modeling
       - Applications in Condensed Matter Physics
+  - title: "Mathematical Modeling"
+    short_title: "math_modeling"
+    sections:
+      - Dimensional Analysis and Scaling
+      - Building Models from Conservation Laws
+      - Heat and Diffusion
+      - Oscillations and Waves
+      - Fitting and Validating a Model
