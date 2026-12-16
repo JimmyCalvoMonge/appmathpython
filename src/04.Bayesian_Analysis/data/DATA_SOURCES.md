@@ -7,7 +7,7 @@
 - Processing: whitespace file converted to CSV, columns reordered; values unchanged. The UCI "erosion only" variant differs only in flight 21 (0 instead of 2); we keep "erosion or blowby" (thermal distress), the variable used by Dalal et al.
 - Columns: `flight_order` (temporal order of the flight, 1-23, launches 1981-1986); `launch_temperature_F` (temperature at launch, °F); `leak_check_pressure_psi` (pressure of the field-joint leak check, psi: 50, 100 or 200); `field_joints_at_risk` (always 6: three field joints per booster, two boosters); `field_joints_with_distress` (number of the 6 primary O-rings with erosion or blowby).
 
-## usd_exchange_rates_daily.csv (shared copy from 03.Time_Series)
+## usd_exchange_rates_daily.csv (shared copy from 05.Time_Series)
 - Origin: Federal Reserve Board H.10 via FRED, DEXUSEU https://fred.stlouisfed.org/series/DEXUSEU and DTWEXBGS https://fred.stlouisfed.org/series/DTWEXBGS. Downloaded 2026-12-09.
 - Author/institution: Board of Governors of the Federal Reserve System. License: public domain (U.S. government work).
 - Columns: `date`; `usd_per_eur` (U.S. dollars per euro, noon buying rate in New York); `broad_dollar_index_jan2006_eq_100` (nominal broad dollar index, Jan 2006 = 100).

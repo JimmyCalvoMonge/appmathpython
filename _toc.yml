@@ -5,35 +5,30 @@ format: jb-book
 root: intro
 parts:
 
-  - caption: General Statistics
-    numbered: true
-    chapters:
-      - file: src/01.Statistics/descriptive_statistics
-      - file: src/01.Statistics/inferential_statistics
-      - file: src/01.Statistics/hypothesis_testing
-      - file: src/01.Statistics/anova
-      - file: src/01.Statistics/correlation_and_regression
-        
-
   - caption: General Probability
     numbered: true
     chapters:
-      - file: src/02.Probability/basic_probability_rules
-      - file: src/02.Probability/conditional_probability
-      - file: src/02.Probability/random_variables
-      - file: src/02.Probability/probability_distributions
-      - file: src/02.Probability/limit_theorems
-        
+      - file: src/01.Probability/basic_probability_rules
+      - file: src/01.Probability/conditional_probability
+      - file: src/01.Probability/random_variables
+      - file: src/01.Probability/probability_distributions
+      - file: src/01.Probability/limit_theorems
 
-  - caption: Time Series Analysis
+
+  - caption: General Statistics
     numbered: true
     chapters:
-      - file: src/03.Time_Series/stationarity_and_trends
-      - file: src/03.Time_Series/autoregressive_models
-      - file: src/03.Time_Series/arima_models
-      - file: src/03.Time_Series/seasonal_decomposition
-      - file: src/03.Time_Series/forecasting
-      - file: src/03.Time_Series/intro_quantitative_finance
+      - file: src/02.Statistics/descriptive_statistics
+      - file: src/02.Statistics/inferential_statistics
+      - file: src/02.Statistics/hypothesis_testing
+      - file: src/02.Statistics/anova
+      - file: src/02.Statistics/correlation_and_regression
+
+
+  - caption: Non-Parametric Statistics
+    numbered: true
+    chapters:
+      - file: src/03.Non_Parametric_Statistics/sample_notebook
 
 
   - caption: Bayesian Analysis
@@ -46,16 +41,21 @@ parts:
       - file: src/04.Bayesian_Analysis/bayesian_model_selection
 
 
+  - caption: Time Series Analysis
+    numbered: true
+    chapters:
+      - file: src/05.Time_Series/stationarity_and_trends
+      - file: src/05.Time_Series/autoregressive_models
+      - file: src/05.Time_Series/arima_models
+      - file: src/05.Time_Series/seasonal_decomposition
+      - file: src/05.Time_Series/forecasting
+      - file: src/05.Time_Series/intro_quantitative_finance
+
+
   - caption: Stochastic Processes
     numbered: true
     chapters:
-      - file: src/05.Stochastic_Processes/sample_notebook
-
-
-  - caption: Non-Parametric Statistics
-    numbered: true
-    chapters:
-      - file: src/06.Non_Parametric_Statistics/sample_notebook
+      - file: src/06.Stochastic_Processes/sample_notebook
 
 
   - caption: General Numerical Methods
@@ -70,18 +70,16 @@ parts:
       - file: src/08.Numerical_Linear_Algebra/sample_notebook
 
 
-  - caption: Optimization
-    numbered: true
-    chapters:
-      - file: src/09.Optimization/sample_notebook
-      - file: src/09.Optimization/linear_programming
-      - file: src/09.Optimization/gradient_descent
-
-
   - caption: Ordinary Differential Equations
     numbered: true
     chapters:
-      - file: src/10.ODEs/sample_notebook
+      - file: src/09.ODEs/sample_notebook
+
+
+  - caption: Fourier Analysis
+    numbered: true
+    chapters:
+      - file: src/10.Fourier_Analysis/sample_notebook
 
 
   - caption: Partial Differential Equations
@@ -90,88 +88,90 @@ parts:
       - file: src/11.PDEs/sample_notebook
 
 
-  - caption: Classification Models in Machine Learning
+  - caption: Scientific Computing
     numbered: true
     chapters:
-      - file: src/12.Classification_ML/sample_notebook
+      - file: src/12.Scientific_Computing/sample_notebook
 
 
-  - caption: Regression Models in Machine Learning
+  - caption: Optimization
     numbered: true
     chapters:
-      - file: src/13.Regression_ML/sample_notebook
-
-
-  - caption: Deep Learning
-    numbered: true
-    chapters:
-      - file: src/14.Deep_Learning/sample_notebook
-
-
-  - caption: Reinforcement Learning
-    numbered: true
-    chapters:
-      - file: src/15.Reinforcement_Learning/sample_notebook
-
-
-  - caption: Clustering Theory
-    numbered: true
-    chapters:
-      - file: src/16.Clustering/sample_notebook
-
-
-  - caption: Dimensionality Reduction Techniques
-    numbered: true
-    chapters:
-      - file: src/17.Dimensionality_Reduction/sample_notebook
-
-
-  - caption: Information Theory
-    numbered: true
-    chapters:
-      - file: src/18.Information_Theory/sample_notebook
+      - file: src/13.Optimization/sample_notebook
+      - file: src/13.Optimization/linear_programming
+      - file: src/13.Optimization/gradient_descent
 
 
   - caption: Graph Theory and Network Analysis
     numbered: true
     chapters:
-      - file: src/19.Graph_Theory/sample_notebook
-
-
-  - caption: Game Theory
-    numbered: true
-    chapters:
-      - file: src/20.Game_Theory/sample_notebook
-
-
-  - caption: Fourier Analysis
-    numbered: true
-    chapters:
-      - file: src/21.Fourier_Analysis/sample_notebook
-
-
-  - caption: Natural Language Processing
-    numbered: true
-    chapters:
-      - file: src/22.NLP/sample_notebook
-
-
-  - caption: Generative Artificial Intelligence
-    numbered: true
-    chapters:
-      - file: src/23.Generative_AI/sample_notebook
+      - file: src/14.Graph_Theory/sample_notebook
 
 
   - caption: Operations Research
     numbered: true
     chapters:
-      - file: src/24.Operations_Research/sample_notebook
+      - file: src/15.Operations_Research/sample_notebook
 
 
-  - caption: Scientific Computing
+  - caption: Game Theory
     numbered: true
     chapters:
-      - file: src/25.Scientific_Computing/sample_notebook
+      - file: src/16.Game_Theory/sample_notebook
+
+
+  - caption: Information Theory
+    numbered: true
+    chapters:
+      - file: src/17.Information_Theory/sample_notebook
+
+
+  - caption: Regression Models in Machine Learning
+    numbered: true
+    chapters:
+      - file: src/18.Regression_ML/sample_notebook
+
+
+  - caption: Classification Models in Machine Learning
+    numbered: true
+    chapters:
+      - file: src/19.Classification_ML/sample_notebook
+
+
+  - caption: Clustering Theory
+    numbered: true
+    chapters:
+      - file: src/20.Clustering/sample_notebook
+
+
+  - caption: Dimensionality Reduction Techniques
+    numbered: true
+    chapters:
+      - file: src/21.Dimensionality_Reduction/sample_notebook
+
+
+  - caption: Deep Learning
+    numbered: true
+    chapters:
+      - file: src/22.Deep_Learning/sample_notebook
+
+
+  - caption: Natural Language Processing
+    numbered: true
+    chapters:
+      - file: src/23.NLP/sample_notebook
+
+
+  - caption: Generative Artificial Intelligence
+    numbered: true
+    chapters:
+      - file: src/24.Generative_AI/sample_notebook
+
+
+  - caption: Reinforcement Learning
+    numbered: true
+    chapters:
+      - file: src/25.Reinforcement_Learning/sample_notebook
 
 
   - caption: Applications to Biology and Epidemiology
@@ -180,13 +180,13 @@ parts:
       - file: src/26.Applications_Biology/sample_notebook
 
 
-  - caption: Applications to Finance
-    numbered: true
-    chapters:
-      - file: src/27.Applications_Finance/sample_notebook
-
-
   - caption: Applications to Material Science and Physics
     numbered: true
     chapters:
-      - file: src/28.Applications_Physics/sample_notebook
+      - file: src/27.Applications_Physics/sample_notebook
+
+
+  - caption: Applications to Finance
+    numbered: true
+    chapters:
+      - file: src/28.Applications_Finance/sample_notebook

@@ -46,21 +46,21 @@ In practice, that means each notebook:
 - is honest when our results disagree with a library or a published value, and explains why;
 - has **🧠 Learning bubbles** for side explanations, **🌍 Real world** boxes for the stories behind the data, short history boxes on where the ideas came from, and **exercises** at the end.
 
-The reference for the book's voice is the [Gradient Descent](src/09.Optimization/gradient_descent.ipynb) notebook, written by Jimmy as a professor explaining things to his students.
+The reference for the book's voice is the [Gradient Descent](src/13.Optimization/gradient_descent.ipynb) notebook, written by Jimmy as a professor explaining things to his students.
 
 ## What is inside
 
 The book is organized in sections, each made of topic notebooks:
 
-| Area | Sections |
+| Part | Sections |
 |---|---|
-| Statistics and probability | General Statistics · General Probability · Time Series Analysis · Bayesian Analysis · Stochastic Processes · Non-Parametric Statistics |
-| Numerical mathematics | General Numerical Methods · Numerical Linear Algebra · Optimization · Ordinary Differential Equations · Partial Differential Equations · Scientific Computing |
-| Machine learning and AI | Classification · Regression · Deep Learning · Reinforcement Learning · Clustering · Dimensionality Reduction · Natural Language Processing · Generative AI |
-| Other mathematical fields | Information Theory · Graph Theory and Network Analysis · Game Theory · Fourier Analysis · Operations Research |
-| Applications | Biology and Epidemiology · Finance · Material Science and Physics |
+| I. Uncertainty and data | General Probability · General Statistics · Non-Parametric Statistics · Bayesian Analysis · Time Series Analysis · Stochastic Processes |
+| II. Computing with mathematics | General Numerical Methods · Numerical Linear Algebra · Ordinary Differential Equations · Fourier Analysis · Partial Differential Equations · Scientific Computing |
+| III. Decisions and networks | Optimization · Graph Theory and Network Analysis · Operations Research · Game Theory |
+| IV. Learning from data | Information Theory · Regression · Classification · Clustering · Dimensionality Reduction · Deep Learning · Natural Language Processing · Generative AI · Reinforcement Learning |
+| V. Applications | Biology and Epidemiology · Material Science and Physics · Finance |
 
-**Status:** the book is being written section by section. **General Statistics** is complete:
+**Status:** the book is being written section by section. General Probability, General Statistics, Bayesian Analysis and Time Series Analysis are written. For example, **General Statistics** has:
 
 - **Descriptive Statistics**: a $250 air-quality sensor next to an EPA reference monitor
 - **Inferential Statistics**: how the CDC knows the average height of US adults, and how a lab accepts a batch of ceramic parts
