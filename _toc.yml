@@ -41,6 +41,7 @@ parts:
     chapters:
       - file: src/04.Bayesian_Analysis/bayes_theorem_inference
       - file: src/04.Bayesian_Analysis/conjugate_priors
+      - file: src/04.Bayesian_Analysis/markov_chain_monte_carlo
 
 
   - caption: Stochastic Processes

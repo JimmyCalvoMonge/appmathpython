@@ -36,7 +36,7 @@ sections:
       bayes_theorem_inference: validated
       priors_and_posteriors: researched
       conjugate_priors: validated
-      markov_chain_monte_carlo: fixed
+      markov_chain_monte_carlo: validated
       bayesian_model_selection: reviewed
   stochastic_proc: {state: not_started}
   non_param_stats: {state: not_started}
