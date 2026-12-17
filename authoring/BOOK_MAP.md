@@ -97,7 +97,7 @@ Comes right after General Probability. Each topic still recalls the probability 
 - **Prerequisites:** 3.1, 1.4 (Q-Q plots, Kolmogorov–Smirnov distance as a yardstick).
 - **Owns:** goodness-of-fit tests (Kolmogorov–Smirnov, Cramér–von Mises, Anderson–Darling), why estimated parameters break their tables and the Lilliefors correction, normality tests (Shapiro–Wilk), goodness of fit by parametric bootstrap, two-sample homogeneity tests, permutation calibration, what large samples do to these tests.
 - **Reference:** 6.1, 6.2.1, 6.2.3.
-- **Story and data:** insurance: Danish fire losses 1980–1990, which model may price a reinsurance layer. Data and business: drift in Texas mortgage applications (HMDA) 2018, 2019 and 2023, refit the model or not?
+- **Story and data:** insurance: Danish fire losses 1980–1990, which model may price a reinsurance layer, and how a reporting threshold in the records looks like a change over time. Data and business: drift in Texas mortgage applications (HMDA) 2018, 2019 and 2023, refit the loan-size model or not?
 
 ### 3.4 Kernel Density Estimation (`kernel_density_estimation.ipynb`)
 - **Prerequisites:** 2.1 (histograms), 1.3 (densities), 3.1.

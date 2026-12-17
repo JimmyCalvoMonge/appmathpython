@@ -24,10 +24,10 @@ sections:
   non_param_stats:
     state: in_progress
     topics:
-      resampling_methods: reviewed
+      resampling_methods: validated
       rank_based_tests: validated
-      comparing_distributions: drafted
-      kernel_density_estimation: researched
+      comparing_distributions: fixed
+      kernel_density_estimation: reviewed
       multivariate_density_estimation: researched
       kernel_regression: researched
   bayesian:

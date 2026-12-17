@@ -39,6 +39,7 @@
 - Processing: R dates converted to ISO dates, losses rounded to 6 decimals; no row removed.
 - Columns: `date` (day of the fire); `loss_million_dkk_1985` (total loss of the event: building, contents and profits, million Danish kroner at 1985 prices).
 - 2,167 rows; 11 are exactly 1. McNeil uses the 2,156 losses strictly above 1. Smaller losses are not in the data (truncation at 1 million).
+- Caution: the smallest loss of each year is 1.449 (1980), 1.311 (1981), 1.189 (1982), 1.112 (1983), 1.047 (1984) and 1.000 (1985), and between 1.000 and 1.020 from 1986 to 1990. This looks like a reporting limit of 1 million DKK in current prices, converted later to 1985 prices (our inference from the data, not documented in the source). Only losses above about 1.45 million are comparable across all years. The chapter uses 1.5 million. Each year's losses are round amounts in current kroner times one factor, which can be recovered from the data (value of 1 million current DKK at 1985 prices: 1.464, 1.311, 1.189, 1.112, 1.047, 1.000, 0.964, 0.928, 0.887, 0.847, 0.825 for 1980 to 1990). From 1986 the file is also cut at 1 million DKK of 1985.
 
 ## hmda_tx_loan_to_income_counts.csv and hmda_tx_mortgage_applications_sample.csv (3.3 Comparing Distributions)
 - Origin: HMDA Data Browser API, https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=TX&years=2018&loan_purposes=1&actions_taken=1,3 (same for 2019 and 2023). Field definitions: https://ffiec.cfpb.gov/documentation/publications/loan-level-datasets/lar-data-fields . Downloaded 2026-12-16.
