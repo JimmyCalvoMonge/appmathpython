@@ -28,7 +28,12 @@ parts:
   - caption: Non-Parametric Statistics
     numbered: true
     chapters:
-      - file: src/03.Non_Parametric_Statistics/sample_notebook
+      - file: src/03.Non_Parametric_Statistics/resampling_methods
+      - file: src/03.Non_Parametric_Statistics/rank_based_tests
+      - file: src/03.Non_Parametric_Statistics/comparing_distributions
+      - file: src/03.Non_Parametric_Statistics/kernel_density_estimation
+      - file: src/03.Non_Parametric_Statistics/multivariate_density_estimation
+      - file: src/03.Non_Parametric_Statistics/kernel_regression
 
 
   - caption: Bayesian Analysis
