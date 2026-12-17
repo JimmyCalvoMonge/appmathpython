@@ -28,8 +28,8 @@ sections:
       rank_based_tests: validated
       comparing_distributions: validated
       kernel_density_estimation: validated
-      multivariate_density_estimation: researched
-      kernel_regression: researched
+      multivariate_density_estimation: fixed
+      kernel_regression: validated
   bayesian:
     state: in_review
     topics:
