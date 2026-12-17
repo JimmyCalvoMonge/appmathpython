@@ -74,8 +74,48 @@ Comes right after General Probability. Each topic still recalls the probability 
 - **Boundary:** multiple regression as a prediction tool, train/test evaluation, and regularization belong to Regression Models in Machine Learning. Gradient descent for regression belongs to Optimization.
 
 ## 3. Non-Parametric Statistics (`src/03.Non_Parametric_Statistics/`)
-Topics: Rank-Based Tests · Kernel Density Estimation · Non-Parametric Regression · Resampling Methods (bootstrap, permutation tests) · Applications in Non-Normal Data.
-- Owns the bootstrap.
+
+**Main reference:** Eduardo García-Portugués, *Nonparametric Statistics* (UC3M), https://egarpor.github.io/NP-UC3M/index.html. Jimmy wants this section to lean on it as much as possible. Each topic below names the parts it follows. **License: CC BY-NC-ND 4.0, so no adaptations.** We follow its choice of topics, its order and its results (mathematics is free to use), and we send the reader to the exact section for proofs and further detail. We do not copy or translate its sentences, reproduce its figures, port its R code line by line, or reuse its exercises. Every topic credits it under Useful links and in the references, and points to specific sections where the reader gains from them.
+
+**Notation:** where `NOTATION.md` has no symbol, use the reference's (kernel $K$, bandwidth $h$, bandwidth matrix $\mathbf{H}$, $\hat f(x;h)$, $\hat m(x;p,h)$, empirical CDF $F_n$), so both can be read side by side.
+
+**Fields covered**: finance and economics, science, engineering, and data and business, across the six topics. Each topic keeps at most two applications plus small checks, and every application ends in a decision or a number.
+
+### 3.1 Resampling Methods (`resampling_methods.ipynb`)
+- **Prerequisites:** 2.2 (sampling distribution, confidence intervals), 2.3 (p-values), 1.5 (Monte Carlo).
+- **Owns:** what "non-parametric" means and what it costs, the empirical CDF as an estimate of $F$ (Glivenko–Cantelli, DKW band), the plug-in principle, the bootstrap (standard errors, percentile, basic and bootstrap-t intervals, BCa through scipy), parametric bootstrap, permutation tests and exchangeability, bootstrap against permutation, when the bootstrap fails (the maximum, heavy tails, dependent data; the block bootstrap in short).
+- **Reference:** 1.6, 6.1.3, 6.2.3.
+- **Story and data:** first application from finance: an interval around a one-day 99% Value at Risk, the question that *Introduction to Quantitative Finance* (5.6) leaves for this chapter (same French data, downloaded at run time). Second, from economics: the National Supported Work job-training experiment (722 men, CC BY-NC), did it raise earnings and did it pay for itself? Small check: Fisher's permutation test on Darwin's maize.
+
+### 3.2 Rank-Based Tests (`rank_based_tests.ipynb`)
+- **Prerequisites:** 3.1 (permutation tests), 2.3 (t-test), 2.4 (ANOVA), 2.5 (Spearman's correlation, which it owns).
+- **Owns:** ranks and why they give distribution-free tests, sign test, Wilcoxon–Mann–Whitney (what it really tests: $P(X<Y)$, not medians), Wilcoxon signed-rank, Kruskal–Wallis, ties, Hodges–Lehmann estimate, efficiency against the t-test, Kendall's tau, tests of no concordance, distance correlation for dependence that ranks miss.
+- **Reference:** 6.2.2, 6.3.
+- **Story and data:** main thread from business: 2023 arrival delays LaGuardia to St. Louis, American against Southwest, where the t-test and the rank test point in opposite directions. Second, from engineering: Maryland residential electricity against temperature, a dependence that ranks miss. Known-answer check: Wilcoxon's 1945 examples.
+
+### 3.3 Comparing Distributions (`comparing_distributions.ipynb`)
+- **Prerequisites:** 3.1, 1.4 (Q-Q plots, Kolmogorov–Smirnov distance as a yardstick).
+- **Owns:** goodness-of-fit tests (Kolmogorov–Smirnov, Cramér–von Mises, Anderson–Darling), why estimated parameters break their tables and the Lilliefors correction, normality tests (Shapiro–Wilk), goodness of fit by parametric bootstrap, two-sample homogeneity tests, permutation calibration, what large samples do to these tests.
+- **Reference:** 6.1, 6.2.1, 6.2.3.
+- **Story and data:** insurance: Danish fire losses 1980–1990, which model may price a reinsurance layer. Data and business: drift in Texas mortgage applications (HMDA) 2018, 2019 and 2023, refit the model or not?
+
+### 3.4 Kernel Density Estimation (`kernel_density_estimation.ipynb`)
+- **Prerequisites:** 2.1 (histograms), 1.3 (densities), 3.1.
+- **Owns:** the histogram as an estimator and its dependence on the origin, the moving histogram, the kernel density estimator, kernels, bias and variance, MISE and AMISE, the optimal bandwidth and the $n^{-4/5}$ rate, bandwidth selection (normal reference rule, Sheather–Jones plug-in, least-squares cross-validation), boundary bias and transformations, sampling from a KDE.
+- **Reference:** 2.1–2.5, Appendix A.
+- **Story and data:** economics: entry-level lawyer salaries (DOL filings, FY2025), two groups and nobody at the mean, ending in a salary to budget a loan on. Second, from public health: serum cotinine in NHANES, a smoking cut-off from the valley of a log-scale density.
+
+### 3.5 Multivariate Density Estimation (`multivariate_density_estimation.ipynb`)
+- **Prerequisites:** 3.4.
+- **Owns:** the multivariate KDE, bandwidth matrices, the curse of dimensionality, highest density regions, density level sets for support estimation and outlier detection, mean shift, kernel classification by Bayes' rule (a first look; Classification owns classifiers, and Clustering owns clustering).
+- **Reference:** 3.1, 3.3–3.5.
+- **Story and data:** science: Oregon wildfires 2010–2024, where to base five crews. Engineering: pump leaks on a hydraulic test rig (UCI), flagged cycles and false-alarm rate.
+
+### 3.6 Kernel Regression (`kernel_regression.ipynb`)
+- **Prerequisites:** 3.4, 2.5 (least squares).
+- **Owns:** the regression function $m(x)=\mathbb{E}[Y\mid X=x]$, regressogram, Nadaraya–Watson, local linear and local polynomial regression, bias and variance, boundary bias, bandwidth by cross-validation, effective degrees of freedom, pointwise confidence bands, several predictors in short, local likelihood in short. Splines and regularized regression belong to Regression Models in Machine Learning.
+- **Reference:** 4.1–4.4, 5.1–5.4, Appendix B.
+- **Story and data:** finance leads: the US yield curve from the New York Fed's Treasury purchases of 19 March 2020. Engineering: the power curve of a wind turbine at La Haute Borne, and the energy lost while it stood still.
 
 ## 4. Bayesian Analysis (`src/04.Bayesian_Analysis/`)
 
