@@ -42,11 +42,12 @@ chapters:
   - title: "Non-Parametric Statistics"
     short_title: "non_param_stats"
     sections:
-      - Rank-Based Tests
-      - Kernel Density Estimation
-      - Non-Parametric Regression
       - Resampling Methods
-      - Applications in Non-Normal Data
+      - Rank-Based Tests
+      - Comparing Distributions
+      - Kernel Density Estimation
+      - Multivariate Density Estimation
+      - Kernel Regression
   - title: "General Numerical Methods"
     short_title: "num_methods"
     sections:

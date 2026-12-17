@@ -21,7 +21,15 @@ sections:
       hypothesis_testing: validated
       anova: validated
       correlation_and_regression: validated
-  non_param_stats: {state: not_started}
+  non_param_stats:
+    state: in_review
+    topics:
+      resampling_methods: validated
+      rank_based_tests: validated
+      comparing_distributions: validated
+      kernel_density_estimation: validated
+      multivariate_density_estimation: validated
+      kernel_regression: validated
   bayesian:
     state: in_review
     topics:
