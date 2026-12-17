@@ -27,7 +27,7 @@ sections:
       resampling_methods: validated
       rank_based_tests: validated
       comparing_distributions: validated
-      kernel_density_estimation: reviewed
+      kernel_density_estimation: validated
       multivariate_density_estimation: researched
       kernel_regression: researched
   bayesian:
